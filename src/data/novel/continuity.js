@@ -1,0 +1,283 @@
+/**
+ * AETHERIA — VOLUME ONE: THE UNWRITTEN ABSOLUTE
+ * OFFICIAL CONTINUITY & PROGRESSION LEDGER
+ * Tracks Aetherion-Zero's level progression, physical condition, Anchor Covenant status,
+ * recovered knowledge, and world interactions chronologically across published chapters.
+ */
+
+export const NOVEL_CONTINUITY_LEDGER = {
+  volumeTitle: 'Volume One: The Unwritten Absolute',
+  currentHistoricalEraId: 'rune',
+  currentCanonicalYear: '1492 AE',
+  protagonistId: 'tr-aeth-1',
+  currentProtagonistLevel: 5,
+  chronologyOrder: [
+    {
+      chapterId: 1,
+      arcId: 'arc-1',
+      displayLabel: 'Chapter 1',
+      title: 'Chapter 1: The Fracture Above Nine-Nine-Nine',
+      dateAnchor: '1492 AE — Pre-Dawn to Sunrise (Day 1)',
+      location: 'Subterranean Zero-Vault -> Halo Monolithic Commonwealth Promenade (Astraveth / k-aeth-4)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute',
+          location: 'Halo Monolithic Commonwealth Upper Avenue (k-aeth-4)',
+          injuries: 'Two hairline cracked left ribs (from micro-Horizon Nullification backlash), split lip, minor cavern abrasions',
+          knowledgeAcquired: [
+            'The boundary between Level 999 and Level 1000 contains a deliberate counter-script lock tied to Ouroboros’s Genesis Balance Covenant.',
+            'Calling upon higher-order laws inside a Level 1 mortal vessel causes immediate skeletal & aura-channel trauma.',
+            'Transgression dropped him into Era III (1492 AE) Runepunk civilization as Halo Arch-Scholar Aurelia Sunforge locks down Southern Quarry Vault Three.',
+            'Subterranean Zero-Tablets beneath Halo record an ancient prophecy of Nine-Nine-Nine fracturing before six flames converge.'
+          ],
+          powerState: 'Lv 1 Ordinary Human Vessel • Intact Original Knowledge & Immortal Source • Zero Mortal Followers',
+        },
+        {
+          leaderId: 'hid-3',
+          name: 'Ouroboros the World-Eater',
+          location: 'Planetary Core Abyss (Dormant Cycle)',
+          injuries: 'Dormant',
+          knowledgeAcquired: [
+            'Stirred by half a heartbeat at the exact moment Aetherion-Zero’s Lv 999→1000 Axiom fractured against the Balance Lock.'
+          ],
+          powerState: 'Lv 990 Primordial-Tier (Dormant)',
+        },
+      ],
+      plotConsequences: [
+        'Aetherion-Zero condenses a vulnerable Level 1 mortal vessel beneath Halo Monolithic Commonwealth after bore-fracturing 40 fathoms of basalt.',
+        'Halo Quarry Vault Three suffers a mysterious primer-dead breach; Arch-Scholar Aurelia Sunforge orders a dawn survey lockdown.',
+        'Armed only with a surveyor’s cloak, brass Astraveth compass, and wax map, Aetherion-Zero enters 1492 AE mortal society to trace the secret of Level 1000.'
+      ],
+    },
+    {
+      chapterId: 2,
+      arcId: 'arc-1',
+      displayLabel: 'Chapter 2',
+      title: 'Chapter 2: The Iron Price of Breath',
+      dateAnchor: '1492 AE — Morning to Noon (Day 1)',
+      location: 'Halo Lower Artisans’ Quarter — Bram’s Remedies -> Archive Annex Arch (k-aeth-4)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute',
+          location: 'Approaching Archive Annex Seven in borrowed ink-smock',
+          injuries: 'Left ribs bound tightly in willow-paste linen; healing normally',
+          knowledgeAcquired: [
+            'Discovered Grand Scholar Vane’s 500 BCE public rune-circuit schematics deliberately or corruptively bleed 30–40% refraction energy as heat.',
+            'Learned Halo Wardens hunt the "Quarry Vault Phantom" across Tiers Two through Five.',
+            'Formed pragmatic alliance with Apothecary Bram (Lv 3) and Apprentice Scribe Lyra Vance (Lv 6).'
+          ],
+          powerState: 'Lv 1 Ordinary Human Vessel • 2 copper coins, ink-smock disguise',
+        },
+      ],
+      plotConsequences: [
+        'Aetherion-Zero resolves Vane’s Fifth Circuit heat-bleed paradox on a domestic Lux-lamp coil.',
+        'Apprentice Lyra Vance escorts him past Tier Two halberdiers into Archive Annex Seven.'
+      ],
+    },
+    {
+      chapterId: 3,
+      arcId: 'arc-1',
+      displayLabel: 'Chapter 3',
+      title: 'Chapter 3: Margins of the Broken Slate',
+      dateAnchor: '1492 AE — Noon to Dusk (Day 1)',
+      location: 'Archive Annex Seven -> Halo Exterior Sub-Foundry Ledges (k-aeth-4)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute',
+          location: 'Sub-Foundry Ledge above Sub-Chute Four',
+          injuries: 'Rib fractures knitting cleanly under crystalline coherence',
+          knowledgeAcquired: [
+            'Observed High Scholar Aurelia Sunforge (Lv 81) and confirmed Zarathune / Vulkrath war instability coincides with his fall.',
+            'Decoded the Pre-Genesis Meridian Tuning Ratio carved onto the lower bevel of Vault Three’s Zero-Tablet.',
+            'Overheard rogue smugglers extracting violet Null-quartz splinters beneath Sub-Chute Four for an Astral Prism broker.'
+          ],
+          powerState: 'Lv 2 Trained Mortal Baseline • Nine-Step Meridian Rhythm active',
+        },
+      ],
+      plotConsequences: [
+        'Aetherion-Zero safely advances from Level 1 to Level 2 without triggering aura-vessel backlash.',
+        'High Scholar Aurelia Sunforge locks down Halo’s east sky-bridges; Lyra passes Aetherion-Zero her cellar workshop address.'
+      ],
+    },
+    {
+      chapterId: 4,
+      arcId: 'arc-1',
+      displayLabel: 'Chapter 4',
+      title: 'Chapter 4: Wait Beneath the Copper Arc',
+      dateAnchor: '1492 AE — Nightfall to Midnight (Day 1)',
+      location: 'Sub-Chute Four Catwalk -> Lyra’s Clocktower Print-Cellar (k-aeth-4)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute',
+          location: 'Basement Print-Cellar East of Bram’s Remedies',
+          injuries: 'Left ribs fully stabilized; zero aura-channel damage',
+          knowledgeAcquired: [
+            'Captured a fresh black wax double-arc courier seal matching the Level 999→1000 counter-script.',
+            'Learned an unnamed Astral Prism factor predicted the exact 40-fathom basalt breach beneath Vault Three three nights BEFORE the fall occurred.',
+            'Refined trace fracture-quartz using the Nine-Step ground-loop without marrow calcification.'
+          ],
+          powerState: 'Lv 2 Trained Mortal (Upper Threshold) • Alias "Zero"',
+        },
+      ],
+      plotConsequences: [
+        'Citadel patrols capture three stunned Null-quartz smugglers in Sub-Chute Four, inadvertently clearing Tier Four street watch.',
+        'Proof established that Aetherion-Zero’s transgression to Halo Vault Three was pre-calculated—pointing directly toward a conspiracy inside Astraveth’s Astral Prism.'
+      ],
+    },
+    {
+      chapterId: 5,
+      arcId: 'arc-1',
+      displayLabel: 'Chapter 5',
+      title: 'Chapter 5: The Ledger of Three Continents',
+      dateAnchor: '1492 AE — Dawn to 11:30 AM (Day 2)',
+      location: 'Bram’s Remedies -> Halo Telegraph Plazas -> East Cableway Pylon Four (k-aeth-4)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute',
+          location: 'East Suspension Cableway Pylon Four Catwalk',
+          injuries: 'Healed left ribs; resting well on Level 2 frame',
+          knowledgeAcquired: [
+            'Matched three planetary coordinates on Vault Three slates to Noxmourn Abyss, Zarathune’s Aethelgard, and Halo’s northern quarry.',
+            'Learned the captured Sub-Chute Four smugglers were silenced by an Astral Prism tongue-rot hex inside Citadel cells before dawn.',
+            'Confronted Senior Proctor M. Korr and two Prism enforcers (Lv 14 & Lv 18) loading salvaged shards onto Gray Kestrel.'
+          ],
+          powerState: 'Lv 2 Trained Mortal • Accompanied by Lyra Vance (Lv 6)',
+        },
+      ],
+      plotConsequences: [
+        'Aetherion-Zero repays Old Bram’s help with a nerve-pressure therapy chart and doorway Lux-shunt coil.',
+        'Global 1492 AE war dispatches reach Halo plazas ahead of High Scholar Aurelia Sunforge’s noon bridge lockdown.'
+      ],
+    },
+    {
+      chapterId: 6,
+      arcId: 'arc-1',
+      displayLabel: 'Chapter 6',
+      title: 'Chapter 6: Ash on the Tramway Cables',
+      dateAnchor: '1492 AE — Noon to Late Afternoon (Day 2)',
+      location: 'East Cableway Pylon Four -> Lyra’s Clocktower Print-Cellar (k-aeth-4)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute',
+          location: 'Clocktower Basement Print-Cellar (Preparing Midnight Departure)',
+          injuries: 'Minor soot singe along left sleeve',
+          knowledgeAcquired: [
+            'Recovered Korr’s salvage ledger linking Vault Three shards to Astral Prism Treasury Account #12 and a Zarathune transfer cipher.',
+            'Obtained a silver winged-prism key of Prism-Plateau Holy Monarchy (k-aeth-5) and Lyra’s heirloom Nimbus Commercial Passage Slip.'
+          ],
+          powerState: 'Lv 3 Trained Mortal • Unlocked via kinetic combat compression',
+        },
+      ],
+      plotConsequences: [
+        'Senior Proctor Korr and both Prism enforcers captured cleanly on Pylon Four; High Scholar Aurelia seizes the manifest ledger personally.',
+        'Scribe Lyra Vance earns Citadel praise for tripping the telegraph horn and gifts Aetherion-Zero safe harbor passage.'
+      ],
+    },
+    {
+      chapterId: 7,
+      arcId: 'arc-1',
+      displayLabel: 'Chapter 7',
+      title: 'Chapter 7: What Sunforge Refused to Ink',
+      dateAnchor: '1492 AE — 9:00 PM to Midnight (Day 2)',
+      location: 'Halo Southern Gondola Moorings -> Aboard Freighter Amber Wind descending toward Aetherion',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute',
+          location: 'Cedar Timber Hold aboard Freighter Amber Wind (Airborne Southbound)',
+          injuries: 'Shallow 4-inch laceration along left outer forearm from Level 22 Watch short-blade (linen-bound)',
+          knowledgeAcquired: [
+            'Experienced first-hand combat acceleration gap against a Level 22 Elite Mortal of Ethereal Anchor Sovereign Watch (k-aeth-6).',
+            'Confirmed High Scholar Aurelia called Lord Warden Helena Sunstrider’s border interceptors to seal Halo’s southern docks.'
+          ],
+          powerState: 'Lv 3 Trained Mortal • Escaping Halo airspace toward Aetherion / Cloud-Crest lanes',
+        },
+      ],
+      plotConsequences: [
+        'Captain Marek accepts five lines of Lux-coil shunt math and hides Aetherion-Zero aboard Amber Wind.',
+        'Ethereal Anchor Sovereign Watch flags an unindexed Level 3 fugitive heading south toward Aetherion sky-lanes.'
+      ],
+    },
+    {
+      chapterId: 14,
+      arcId: 'arc-1',
+      displayLabel: 'Chapters 8–18 (Prism-Plateau Detour)',
+      title: 'Chapters 8–18: Cloud-Crest Inspection & Pier Nine Conspiracy',
+      dateAnchor: '1492 AE — Days 3–4 (Aboard Amber Wind & Prism City)',
+      location: 'Cloud-Crest Lanes -> Prism City, Prism-Plateau Holy Monarchy (k-aeth-5)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute',
+          location: 'Scaling Prism City’s upper aqueducts toward Eastbound ore barges',
+          injuries: 'Forearm cut healing cleanly; shoulder strain cleared',
+          knowledgeAcquired: [
+            'Confirmed Vault Pier Nine held 12 Zero-Tablet cradles whose Null-quartz shipped back up toward underground Halo labs.',
+            'Learned from blind artisan Master Garin (Lv 19) that Astral Sanctum prelates tampered with deep viewing lenses decades ago.',
+            'Intercepted bore-coordinates targeting Monolith Academy’s eastern Terra-Geo anchor pylon.'
+          ],
+          powerState: 'Lv 4 Trained Mortal • Unlocked inside Pier Nine mirror skirmish',
+        },
+      ],
+      plotConsequences: [
+        'King Lucius Voidwalker’s royal guard sweeps Prism City following Pier Nine’s vault breach.',
+        'Aetherion-Zero boards an ore-barge northeast through Starlight Ring Sanctuary back toward Halo.'
+      ],
+    },
+    {
+      chapterId: 30,
+      arcId: 'arc-1',
+      displayLabel: 'Chapters 19–33 (Deep Bore & Level 5)',
+      title: 'Chapters 19–33: Starlight Ring Return & The Fifty-Fathom Bore',
+      dateAnchor: '1492 AE — Days 5–6 (Starlight Ring -> Halo Subterranean Flues)',
+      location: 'Ring-Hold Alpha -> Halo Monolithic Commonwealth Fathom Fifty (k-aeth-4)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute',
+          location: 'Eastern Academy Geothermal Shafts (Fathom Fifty)',
+          injuries: 'Clean conditioning across bone and meridians',
+          knowledgeAcquired: [
+            'Located the illegal Null-Frequency Bore (3 Ignis boilers + 12 Null-quartz prongs) beneath Lower Gallery Two.',
+            'Observed High Scholar Aurelia Sunforge act quietly on his anonymous schematic—confirming her innocence while corrupt Prism contractors rush early ignition.'
+          ],
+          powerState: 'Lv 5 Trained Mortal • Unlocked during Quarry Steam Pipe-Breach',
+        },
+      ],
+      plotConsequences: [
+        'Corrupt Prism contractors pull firing time twelve hours ahead of midnight above sixteen working apprentices.'
+      ],
+    },
+    {
+      chapterId: 45,
+      arcId: 'arc-1',
+      displayLabel: 'Chapters 34–45 (Arc I Climax & Descent)',
+      title: 'Chapters 34–45: Subterranean Collapse & Descent to Aetherion',
+      dateAnchor: '1492 AE — Days 7–8 (End of Arc I)',
+      location: 'Halo Citadel Infirmary -> Southbound Sky-Skiff over Azure Great Basin',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute (Alias: "Zero")',
+          location: 'Descending toward Aero-Nadir, Aetherion (Start of Arc II)',
+          injuries: 'Torn shoulder muscles from keystone rescue fully knitted under Citadel care',
+          knowledgeAcquired: [
+            'Saved all 16 Halo apprentices (including Lyra Vance) using Nine-Step structural deflection against a falling 3-ton keystone.',
+            'High Scholar Aurelia Sunforge (Lv 81) burned his fugitive warrant, confirmed Zarathune war escalations, and granted sealed transit papers under the alias "Zero, Guildless Cartographer".'
+          ],
+          powerState: 'Lv 5 Trained Mortal • Equipped with Bram’s brass-shod dagger & Aurelia’s sealed pass',
+        },
+      ],
+      plotConsequences: [
+        'Arc I (Chapters 1–45) concludes completely; Lyra Vance joins Halo’s vault restoration team to decode remaining Zero-Tablets.',
+        'Aetherion-Zero descends toward Aetherion’s brass cloud harbors, entering Arc II: Awakening in the Mortal Realm.'
+      ],
+    },
+  ],
+};

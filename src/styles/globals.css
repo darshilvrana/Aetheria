@@ -1,0 +1,602 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Cinzel+Decorative:wght@700;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #030407;
+  --foreground: #f8fafc;
+  --card-bg: #060911;
+  --border-color: #1e293b;
+  --accent-gold: #f59e0b;
+}
+
+/* ==========================================================================
+   LIGHT MODE — PREMIUM RED, WHITE & BLACK DESIGN SYSTEM
+   Strictly scoped to html.light so Dark Mode remains 100% untouched.
+   Excludes .banner-preserve containers to protect 3D scenes & banners.
+   ========================================================================== */
+
+html.light {
+  --background: #FFFFFF;
+  --surface-soft: #F7F7F7;
+  --surface-muted: #E8E8E8;
+  --foreground: #171717;
+  --text-secondary: #555555;
+  --card-bg: #FFFFFF;
+  --border-color: #DDDDDD;
+  --primary-red: #C8102E;
+  --accent-red: #E32636;
+  --primary-black: #111111;
+  --secondary-black: #242424;
+  --accent-gold: #C8102E;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Base Light Surface */
+html.light body,
+html.light main.bg-void-950,
+html.light section.bg-void-950:not(.banner-preserve),
+html.light footer.bg-void-950 {
+  background-color: #FFFFFF !important;
+  color: #171717 !important;
+}
+
+/* Alternating Soft White Band Sections */
+html.light section.bg-void-900:not(.banner-preserve),
+html.light .bg-void-900:not(.banner-preserve):not(.banner-preserve *) {
+  background-color: #F7F7F7 !important;
+  color: #171717 !important;
+}
+
+/* Card Containers & Elevated Surfaces */
+html.light .bg-void-950:not(main):not(section):not(footer):not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-950\/98:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-950\/95:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-950\/92:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-950\/90:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-950\/88:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-950\/85:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-950\/80:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-950\/75:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-950\/70:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-950\/60:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-950\/50:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-950\/40:not(.banner-preserve):not(.banner-preserve *) {
+  background-color: #FFFFFF !important;
+  color: #171717 !important;
+}
+
+html.light .bg-void-900\/95:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/90:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/85:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/80:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/75:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/70:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/60:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/55:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/50:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/45:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/40:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-800:not(.banner-preserve):not(.banner-preserve *) {
+  background-color: #FFFFFF !important;
+  color: #171717 !important;
+  box-shadow: 0 4px 18px rgba(17, 17, 17, 0.05) !important;
+}
+
+/* Nested Surface Depth (Inset boxes inside White cards sit on Soft White #F7F7F7) */
+html.light .bg-void-900 .bg-void-950:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/90 .bg-void-950:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/85 .bg-void-950:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/80 .bg-void-950:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/75 .bg-void-950:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-900\/70 .bg-void-950:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-void-950 .bg-void-950:not(.banner-preserve):not(.banner-preserve *) {
+  background-color: #F7F7F7 !important;
+  box-shadow: none !important;
+}
+
+html.light section.bg-void-900 .bg-void-950:not(.banner-preserve):not(.banner-preserve *),
+html.light section.bg-void-900 .bg-void-950\/90:not(.banner-preserve):not(.banner-preserve *) {
+  background-color: #FFFFFF !important;
+  box-shadow: 0 4px 16px rgba(17, 17, 17, 0.05) !important;
+}
+
+html.light section.bg-void-900 .bg-void-950 .bg-void-900:not(.banner-preserve):not(.banner-preserve *),
+html.light section.bg-void-900 .bg-void-950\/90 .bg-void-900:not(.banner-preserve):not(.banner-preserve *) {
+  background-color: #F7F7F7 !important;
+  box-shadow: none !important;
+}
+
+/* Dark Custom Hex & Slate/Gray/Purple Overrides */
+html.light .bg-\[\#0B0F19\]:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-\[\#101218\]\/90:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-\[\#101218\]:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-\[\#1a1612\]\/90:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-\[\#1a1612\]:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-\[\#05080F\]\/85:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-\[\#060A13\]\/95:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-\[\#080D18\]\/92:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-purple-950\/60:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-purple-950\/40:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-purple-950\/30:not(.banner-preserve):not(.banner-preserve *) {
+  background-color: #F7F7F7 !important;
+  color: #171717 !important;
+}
+
+html.light .bg-gray-800:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-gray-700:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-gray-600:not(.banner-preserve):not(.banner-preserve *) {
+  background-color: #E8E8E8 !important;
+  color: #171717 !important;
+}
+
+/* Strip Decorative Gold/Emerald/Cyan/Purple Card & Section Gradients (Keep Banners & Avatars) */
+html.light [class*="bg-gradient-"]:not(a):not(button):not(.h-1):not(.h-1\.5):not(.h-2):not(.h-3\.5):not(.h-full):not(.w-14):not(.w-16):not(.w-20):not(.w-24):not(.w-28):not(.w-36):not(.banner-preserve):not(.banner-preserve *) {
+  --tw-gradient-from: #FFFFFF !important;
+  --tw-gradient-via: #F7F7F7 !important;
+  --tw-gradient-to: #F7F7F7 !important;
+  background-image: linear-gradient(135deg, #FFFFFF 0%, #F7F7F7 100%) !important;
+  color: #171717 !important;
+}
+
+/* Subtle crimson atmospheric hover tint inside Portal cards (HomePage) */
+html.light a.group:hover > div[class*="bg-gradient-"],
+html.light button[class*="bg-gradient-"]:not(.text-void-950):not(.from-gold-500):not(.from-amber-500):not(.from-emerald-500):not(.from-red-500):not(.from-red-600):not(.banner-preserve):not(.banner-preserve *) {
+  --tw-gradient-from: rgba(200, 16, 46, 0.05) !important;
+  --tw-gradient-via: #FFFFFF !important;
+  --tw-gradient-to: #F7F7F7 !important;
+  background-image: linear-gradient(135deg, rgba(200, 16, 46, 0.06) 0%, #FFFFFF 60%, #F7F7F7 100%) !important;
+  color: #171717 !important;
+}
+
+/* Neutralize pastel/dark ambient radial blur blobs */
+html.light .blur-3xl:not(.banner-preserve *),
+html.light .blur-2xl:not(.banner-preserve *),
+html.light .blur-\[140px\]:not(.banner-preserve *),
+html.light .blur-\[150px\]:not(.banner-preserve *) {
+  background-color: rgba(200, 16, 46, 0.06) !important;
+  background-image: none !important;
+}
+
+/* Headings & Gradient Text -> Sharp Primary Black */
+html.light .bg-clip-text.text-transparent:not(.banner-preserve):not(.banner-preserve *) {
+  background: none !important;
+  -webkit-text-fill-color: #111111 !important;
+  color: #111111 !important;
+  text-shadow: none !important;
+}
+
+/* Typography Hierarchy */
+html.light .text-white:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-slate-100:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-slate-200:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-gray-100:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-gray-200:not(.banner-preserve):not(.banner-preserve *) {
+  color: #171717 !important;
+}
+
+html.light h1:not(.banner-preserve *),
+html.light h2:not(.banner-preserve *),
+html.light h3:not(.banner-preserve *),
+html.light h4:not(.banner-preserve *) {
+  color: #111111 !important;
+}
+
+html.light .text-gray-300:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-gray-300\/90:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-slate-300:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-slate-300\/90:not(.banner-preserve):not(.banner-preserve *) {
+  color: #242424 !important;
+}
+
+html.light .text-gray-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-slate-400:not(.banner-preserve):not(.banner-preserve *) {
+  color: #555555 !important;
+}
+
+html.light .text-gray-500:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-gray-600:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-gray-700:not(.banner-preserve):not(.banner-preserve *) {
+  color: #555555 !important;
+}
+
+/* Replace Decorative Gold / Emerald / Blue / Purple Accents with Deep Crimson & Black */
+html.light .text-gold-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-gold-400\/80:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-gold-300:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-gold-200:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-amber-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-amber-300:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-amber-300\/90:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-amber-300\/85:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-amber-300\/80:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-amber-200:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-amber-700:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-yellow-300:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-red-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-red-300:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-rose-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-rose-300:not(.banner-preserve):not(.banner-preserve *) {
+  color: #C8102E !important;
+}
+
+html.light .text-emerald-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-emerald-400\/90:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-emerald-300:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-teal-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-cyan-300:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-sky-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-sky-300:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-sky-300\/90:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-purple-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-purple-300:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-purple-200:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-purple-100:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-indigo-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-fuchsia-300:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-orange-300:not(.banner-preserve):not(.banner-preserve *) {
+  color: #C8102E !important;
+}
+
+html.light .h-\[2px\][style*="background-color"]:not(.banner-preserve *),
+html.light .h-\[2px\][style*="background"]:not(.banner-preserve *) {
+  background: #C8102E !important;
+  background-color: #C8102E !important;
+}
+
+html.light button.rounded-2xl[style*="border-color"]:not(.banner-preserve):not(.banner-preserve *),
+html.light div.rounded-3xl[style*="border-color"]:not(.banner-preserve):not(.banner-preserve *),
+html.light div.rounded-2xl[style*="border-color"]:not(.banner-preserve):not(.banner-preserve *) {
+  border-color: rgba(200, 16, 46, 0.45) !important;
+  box-shadow: 0 8px 24px rgba(200, 16, 46, 0.1) !important;
+}
+
+/* Override Inline Neon Colors on Tier / Continent / Era Badges in Light Mode */
+html.light span[style*="color"]:not(.banner-preserve):not(.banner-preserve *),
+html.light div[style*="color"]:not(.banner-preserve):not(.banner-preserve *) {
+  color: #C8102E !important;
+}
+
+html.light [style*="background-color"][style*="color"]:not(.banner-preserve):not(.banner-preserve *) {
+  background-color: rgba(200, 16, 46, 0.08) !important;
+  border-color: rgba(200, 16, 46, 0.32) !important;
+  color: #C8102E !important;
+}
+
+/* Translucent Badge & Chip Backgrounds -> Clean Soft White or Restrained Crimson Tint */
+html.light .bg-gold-500\/5:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-gold-500\/10:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-gold-500\/15:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-gold-500\/20:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-gold-500\/25:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-amber-500\/10:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-amber-500\/15:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-amber-500\/20:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-amber-400\/20:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-red-500\/10:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-red-500\/15:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-red-500\/20:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-rose-500\/10:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-rose-500\/15:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-rose-500\/20:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-rose-500\/25:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-yellow-500\/20:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-orange-500\/15:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-orange-500\/20:not(.banner-preserve):not(.banner-preserve *) {
+  background-color: rgba(200, 16, 46, 0.08) !important;
+  color: #C8102E !important;
+}
+
+html.light .bg-emerald-500\/10:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-emerald-500\/15:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-emerald-500\/20:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-purple-500\/10:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-purple-500\/15:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-purple-500\/20:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-purple-500\/25:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-purple-600\/20:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-purple-600\/30:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-sky-500\/15:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-sky-500\/20:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-cyan-500\/20:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-indigo-600\/20:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-fuchsia-500\/15:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-slate-500\/15:not(.banner-preserve):not(.banner-preserve *) {
+  background-color: #F7F7F7 !important;
+  color: #171717 !important;
+}
+
+/* Primary Buttons, Active Tab Pills & Action CTAs -> Crimson Fill + White Text */
+html.light .bg-gold-500:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-gold-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-emerald-500:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-emerald-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-purple-500:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-purple-600:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-red-500:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-indigo-600:not(.banner-preserve):not(.banner-preserve *),
+html.light a[class*="bg-gradient-to-r"][class*="from-gold-"]:not(.banner-preserve):not(.banner-preserve *),
+html.light a[class*="bg-gradient-to-r"][class*="from-amber-"]:not(.banner-preserve):not(.banner-preserve *),
+html.light button[class*="bg-gradient-to-r"][class*="from-gold-"]:not(.banner-preserve):not(.banner-preserve *),
+html.light button[class*="bg-gradient-to-r"][class*="from-amber-"]:not(.banner-preserve):not(.banner-preserve *),
+html.light .text-void-950:not(.banner-preserve):not(.banner-preserve *) {
+  background: linear-gradient(135deg, #C8102E 0%, #E32636 100%) !important;
+  background-color: #C8102E !important;
+  border-color: #C8102E !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 4px 14px rgba(200, 16, 46, 0.22) !important;
+}
+
+html.light a[class*="bg-gradient-to-r"][class*="from-gold-"]:hover:not(.banner-preserve):not(.banner-preserve *),
+html.light a[class*="bg-gradient-to-r"][class*="from-amber-"]:hover:not(.banner-preserve):not(.banner-preserve *),
+html.light button[class*="bg-gradient-to-r"][class*="from-gold-"]:hover:not(.banner-preserve):not(.banner-preserve *),
+html.light button[class*="bg-gradient-to-r"][class*="from-amber-"]:hover:not(.banner-preserve):not(.banner-preserve *),
+html.light .bg-gold-500:hover:not(.banner-preserve):not(.banner-preserve *) {
+  background: linear-gradient(135deg, #A30C24 0%, #C8102E 100%) !important;
+  box-shadow: 0 6px 20px rgba(200, 16, 46, 0.32) !important;
+}
+
+/* Keep White Text Inside Primary Crimson Buttons & Portrait Crests */
+html.light .bg-gold-500 *:not(.banner-preserve *),
+html.light .bg-emerald-500 *:not(.banner-preserve *),
+html.light a[class*="from-gold-"] *:not(.banner-preserve *),
+html.light a[class*="from-amber-"] *:not(.banner-preserve *),
+html.light button[class*="from-gold-"] *:not(.banner-preserve *),
+html.light button[class*="from-amber-"] *:not(.banner-preserve *) {
+  color: #FFFFFF !important;
+}
+
+/* Leader & Rank Crest Portrait Boxes (Preserve Crisp Dark-Crimson Contrast with White Text) */
+html.light [class*="bg-gradient-"].w-14:not(.banner-preserve):not(.banner-preserve *),
+html.light [class*="bg-gradient-"].w-16:not(.banner-preserve):not(.banner-preserve *),
+html.light [class*="bg-gradient-"].w-20:not(.banner-preserve):not(.banner-preserve *),
+html.light [class*="bg-gradient-"].w-24:not(.banner-preserve):not(.banner-preserve *),
+html.light [class*="bg-gradient-"].w-28:not(.banner-preserve):not(.banner-preserve *),
+html.light [class*="bg-gradient-"].w-36:not(.banner-preserve):not(.banner-preserve *) {
+  background-image: linear-gradient(135deg, #111111 0%, #C8102E 100%) !important;
+  color: #FFFFFF !important;
+  border-color: #C8102E !important;
+}
+
+html.light [class*="bg-gradient-"].w-14 *,
+html.light [class*="bg-gradient-"].w-16 *,
+html.light [class*="bg-gradient-"].w-20 *,
+html.light [class*="bg-gradient-"].w-24 *,
+html.light [class*="bg-gradient-"].w-28 *,
+html.light [class*="bg-gradient-"].w-36 * {
+  color: #FFFFFF !important;
+}
+
+/* Progress Bar Fills */
+html.light .h-full[class*="bg-gradient-"],
+html.light .h-1\.5.bg-gold-400,
+html.light .h-1.bg-gold-400,
+html.light .h-1.bg-emerald-400 {
+  background-image: linear-gradient(90deg, #C8102E 0%, #E32636 100%) !important;
+  background-color: #C8102E !important;
+}
+
+/* Status Dots & Bullet Indicators */
+html.light .w-1\.5.h-1\.5,
+html.light .w-2.h-2,
+html.light .w-2\.5.h-2\.5 {
+  background-color: #C8102E !important;
+  box-shadow: 0 0 6px rgba(200, 16, 46, 0.35) !important;
+}
+
+/* Borders & Dividers */
+html.light .border-gray-800:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gray-900:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gray-700:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gray-700\/80:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gray-800\/90:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gray-800\/80:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gray-800\/70:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gray-800\/60:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-slate-800:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-slate-700\/80:not(.banner-preserve):not(.banner-preserve *) {
+  border-color: #DDDDDD !important;
+}
+
+html.light .border-gold-500\/15:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gold-500\/20:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gold-500\/25:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gold-500\/30:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gold-500\/35:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gold-500\/40:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gold-500\/50:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gold-500\/60:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-emerald-500\/25:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-emerald-500\/30:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-emerald-500\/35:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-emerald-500\/40:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-purple-500\/25:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-purple-500\/30:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-purple-500\/35:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-purple-500\/40:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-amber-500\/30:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-amber-500\/35:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-amber-500\/40:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-red-500\/25:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-red-500\/30:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-red-500\/35:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-red-500\/40:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-rose-500\/30:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-rose-500\/35:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-rose-500\/40:not(.banner-preserve):not(.banner-preserve *) {
+  border-color: rgba(200, 16, 46, 0.35) !important;
+}
+
+/* Active Selection Rings & Active Borders */
+html.light .border-gold-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-gold-500:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-emerald-400:not(.banner-preserve):not(.banner-preserve *),
+html.light .border-red-500:not(.banner-preserve):not(.banner-preserve *) {
+  border-color: #C8102E !important;
+}
+
+html.light .ring-gold-400\/40,
+html.light .ring-gold-400\/50,
+html.light .ring-gold-400 {
+  --tw-ring-color: rgba(200, 16, 46, 0.3) !important;
+}
+
+/* Card Hover Highlights */
+html.light .group:hover.border-gray-800,
+html.light a.rounded-2xl:hover,
+html.light button.rounded-2xl:hover:not(.text-void-950) {
+  border-color: rgba(200, 16, 46, 0.45) !important;
+  box-shadow: 0 8px 26px rgba(200, 16, 46, 0.1) !important;
+}
+
+/* Protect 3D/Radar Banner Frames with clean Light border */
+html.light .banner-preserve {
+  border-color: #DDDDDD !important;
+}
+
+/* Navigation Bar & Menus (Original Dark Mode Styles Preserved Above html.light) */
+.nav-header {
+  background-color: rgba(3, 4, 7, 0.86);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.75);
+}
+
+.nav-header-scrolled {
+  background-color: rgba(3, 4, 7, 0.96);
+  box-shadow: 0 14px 36px -10px rgba(0, 0, 0, 0.9);
+}
+
+html.light .nav-header {
+  background-color: rgba(255, 255, 255, 0.94) !important;
+  border-bottom: 1px solid #DDDDDD !important;
+  box-shadow: 0 4px 20px -4px rgba(17, 17, 17, 0.08) !important;
+}
+
+html.light .nav-header-scrolled {
+  background-color: rgba(255, 255, 255, 0.98) !important;
+}
+
+html.light .nav-brand-title {
+  background: none !important;
+  -webkit-text-fill-color: #111111 !important;
+  color: #111111 !important;
+  text-shadow: none !important;
+}
+
+html.light .nav-brand-sub,
+html.light .nav-drawer-heading {
+  color: #C8102E !important;
+}
+
+html.light .nav-crest,
+html.light .nav-control-group,
+html.light .nav-control-btn,
+html.light .nav-drawer-icon {
+  background-color: #F7F7F7 !important;
+  border-color: #DDDDDD !important;
+}
+
+html.light .nav-dropdown-panel,
+html.light .nav-mobile-drawer {
+  background-color: #FFFFFF !important;
+  border-color: #DDDDDD !important;
+  box-shadow: 0 18px 42px rgba(17, 17, 17, 0.12) !important;
+}
+
+html.light .nav-link-inactive {
+  color: #242424 !important;
+}
+
+html.light .nav-link-inactive:hover {
+  color: #C8102E !important;
+  background-color: rgba(200, 16, 46, 0.06) !important;
+}
+
+html.light .nav-link-active {
+  background-color: rgba(200, 16, 46, 0.09) !important;
+  color: #C8102E !important;
+  border-color: rgba(200, 16, 46, 0.35) !important;
+}
+
+html.light .nav-active-bar {
+  background: linear-gradient(90deg, transparent, #C8102E, transparent) !important;
+  box-shadow: 0 0 8px rgba(200, 16, 46, 0.45) !important;
+}
+
+/* Chapter Reader Article Surface */
+html.light article {
+  background-color: #FFFFFF !important;
+  border-color: #DDDDDD !important;
+  box-shadow: 0 8px 30px rgba(17, 17, 17, 0.06) !important;
+}
+
+html.light article p {
+  color: #171717 !important;
+}
+
+html.light article h2 {
+  color: #C8102E !important;
+  border-color: #E8E8E8 !important;
+}
+
+/* Forms & Inputs */
+html.light input,
+html.light select,
+html.light textarea {
+  background-color: #FFFFFF !important;
+  color: #171717 !important;
+  border-color: #DDDDDD !important;
+}
+
+html.light input:focus,
+html.light select:focus,
+html.light textarea:focus {
+  border-color: #C8102E !important;
+  outline: none !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+  border: 1px solid var(--accent-gold);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-gold);
+}
+
+/* Low-End Performance Mode Overrides (reduces expensive compositor blurs & GPU fill passes) */
+html.perf-low .backdrop-blur-md,
+html.perf-low .backdrop-blur-xl,
+html.perf-low .backdrop-blur-2xl {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html.perf-low .custom-cursor-layer {
+  display: none !important;
+}
+
+html.perf-low .animate-ping,
+html.perf-low .animate-bounce {
+  animation: none !important;
+}
