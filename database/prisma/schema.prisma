@@ -1,0 +1,143 @@
+// AETHERIA — POSTGRESQL PRISMA SCHEMA
+// Compatible with Neon, Supabase, Railway, or local PostgreSQL.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           Int                @id @default(autoincrement())
+  username     String             @unique
+  email        String             @unique
+  passwordHash String             @map("password_hash")
+  role         String             @default("reader")
+  createdAt    DateTime           @default(now()) @map("created_at")
+  progress     ReadingProgress[]
+  bookmarks    Bookmark[]
+  progression  PlayerProgression?
+  comments     ChapterComment[]
+
+  @@map("users")
+}
+
+model Arc {
+  id                 String    @id
+  arcNumber          Int       @unique @map("arc_number")
+  title              String
+  chapterStart       Int       @map("chapter_start")
+  chapterEnd         Int       @map("chapter_end")
+  plannedCount       Int       @map("planned_count")
+  levelRange         String    @map("level_range")
+  powerTier          String    @map("power_tier")
+  primaryContinents  Json      @map("primary_continents")
+  primaryKingdoms    Json      @map("primary_kingdoms")
+  coreTheme          String    @map("core_theme")
+  narrativeSpan      Json      @map("narrative_span")
+  worldConsequences  String    @map("world_consequences")
+  chapters           Chapter[]
+
+  @@map("arcs")
+}
+
+model Chapter {
+  id                Int               @id
+  slug              String            @unique
+  arcId             String            @map("arc_id")
+  arcTitle          String            @map("arc_title")
+  chapterLabel      String            @map("chapter_label")
+  title             String
+  subtitle          String
+  year              String
+  eraId             String            @map("era_id")
+  protagonistLevel  Int               @default(1) @map("protagonist_level")
+  status            String            @default("drafted")
+  canonStatus       String            @map("canon_status")
+  releaseDate       String            @map("release_date")
+  wordCount         Int               @map("word_count")
+  readTime          String            @map("read_time")
+  summary           String
+  content           Json
+  sections          Json
+  continentIds      Json              @map("continent_ids")
+  kingdomIds        Json              @map("kingdom_ids")
+  characterIds      Json              @map("character_ids")
+  runeIds           Json              @map("rune_ids")
+  warIds            Json              @map("war_ids")
+  frontlineIds      Json              @map("frontline_ids")
+  artifactNames     Json              @map("artifact_names")
+  precedingEventIds Json              @map("preceding_event_ids")
+  createdAt         DateTime          @default(now()) @map("created_at")
+  updatedAt         DateTime          @updatedAt @map("updated_at")
+  arc               Arc               @relation(fields: [arcId], references: [id], onDelete: Cascade)
+  progress          ReadingProgress[]
+  bookmarks         Bookmark[]
+  comments          ChapterComment[]
+
+  @@index([arcId, status])
+  @@map("chapters")
+}
+
+model NovelMeta {
+  key       String   @id
+  payload   Json
+  updatedAt DateTime @default(now()) @map("updated_at")
+
+  @@map("novel_meta")
+}
+
+model ReadingProgress {
+  userId    Int      @map("user_id")
+  chapterId Int      @map("chapter_id")
+  percent   Int      @default(0)
+  updatedAt DateTime @default(now()) @map("updated_at")
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  chapter   Chapter  @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+
+  @@id([userId, chapterId])
+  @@map("reading_progress")
+}
+
+model Bookmark {
+  userId       Int      @map("user_id")
+  chapterId    Int      @map("chapter_id")
+  scrollY      Int      @default(0) @map("scroll_y")
+  percent      Int      @default(0)
+  sectionTitle String?  @map("section_title")
+  savedAt      DateTime @default(now()) @map("saved_at")
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  chapter      Chapter  @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+
+  @@id([userId, chapterId])
+  @@map("bookmarks")
+}
+
+model PlayerProgression {
+  userId             Int      @id @map("user_id")
+  currentRankIndex   Int      @default(0) @map("current_rank_index")
+  currentXP          BigInt   @default(0) @map("current_xp")
+  battlesWon         Int      @default(0) @map("battles_won")
+  territoriesClaimed Int      @default(0) @map("territories_claimed")
+  updatedAt          DateTime @default(now()) @map("updated_at")
+  user               User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([currentXP(sort: Desc)])
+  @@map("player_progression")
+}
+
+model ChapterComment {
+  id        Int      @id @default(autoincrement())
+  chapterId Int      @map("chapter_id")
+  userId    Int      @map("user_id")
+  body      String
+  createdAt DateTime @default(now()) @map("created_at")
+  chapter   Chapter  @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([chapterId, createdAt(sort: Desc)])
+  @@map("chapter_comments")
+}

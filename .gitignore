@@ -1,19 +1,26 @@
 # Dependencies
 node_modules/
+**/node_modules/
 .pnp
 .pnp.js
 
 # Build & Cache Outputs
 dist/
+**/dist/
 build/
 .next/
 .agent-cache/
 .vite/
+**/.vite/
+database/local_pglite/
 
 # Environment & Secrets
 .env
+**/.env
 .env.local
+**/.env.local
 .env.*.local
+**/.env.*.local
 
 # OS & Editor
 .DS_Store

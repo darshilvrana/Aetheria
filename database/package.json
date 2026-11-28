@@ -1,0 +1,16 @@
+{
+  "name": "aetheria-database",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "export-seed": "node exportSeedSnapshot.js",
+    "migrate": "node migrate.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.2.17",
+    "dotenv": "^16.4.7",
+    "pg": "^8.13.1"
+  }
+}

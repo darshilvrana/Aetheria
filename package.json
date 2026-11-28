@@ -1,33 +1,19 @@
 {
-  "name": "wargame",
-  "version": "0.1.0",
+  "name": "aetheria-fullstack",
+  "version": "2.0.0",
   "private": true,
-  "type": "module",
+  "description": "Aetheria: OneWar Universe & Volume One (The Unwritten Absolute) — Separated Frontend / Backend / Database workspace",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
-  },
-  "dependencies": {
-    "@gsap/react": "^2.1.1",
-    "@react-three/drei": "^10.7.9",
-    "@react-three/fiber": "^9.8.2",
-    "clsx": "^2.1.1",
-    "framer-motion": "^12.4.7",
-    "gsap": "^3.12.7",
-    "howler": "^2.2.4",
-    "lucide-react": "^0.475.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-router-dom": "^7.18.4",
-    "tailwind-merge": "^3.0.1",
-    "three": "^0.173.0"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^6.1.2",
-    "autoprefixer": "^10.4.20",
-    "postcss": "^8.5.2",
-    "tailwindcss": "^3.4.17",
-    "vite": "^8.3.5"
+    "install:all": "npm --prefix frontend install && npm --prefix backend install && npm --prefix database install",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "start:backend": "npm --prefix backend start",
+    "build:frontend": "npm --prefix frontend run build",
+    "db:export-seed": "npm --prefix database run export-seed",
+    "db:migrate": "npm --prefix database run migrate",
+    "db:seed": "npm --prefix database run seed",
+    "validate": "node frontend/src/utils/validateWorldData.js",
+    "test:backend": "npm --prefix backend test",
+    "test": "node frontend/src/utils/validateWorldData.js && npm --prefix backend test"
   }
 }
