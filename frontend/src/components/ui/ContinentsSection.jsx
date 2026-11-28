@@ -98,18 +98,20 @@ export function ContinentsSection() {
         {/* Grid: 3D Globe + Active Continent Details Card */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left: 3D Interactive World Globe */}
-          <div className="banner-preserve lg:col-span-7 bg-void-950/80 rounded-2xl border border-gray-800 p-4 relative shadow-2xl overflow-hidden">
-            <div className="absolute top-4 left-4 z-10 flex items-center gap-2 bg-void-900/90 px-3 py-1.5 rounded-full border border-gray-800 text-xs font-mono text-gray-300">
-              <Globe className="w-3.5 h-3.5 text-emerald-400 animate-spin" /> Interactive WebGL Globe
-            </div>
+          <div className="banner-preserve lg:col-span-7 bg-void-950/80 rounded-2xl border border-gray-800 p-3 sm:p-4 relative shadow-2xl overflow-hidden">
+            <div className="absolute top-3 left-3 right-3 z-10 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
+              <div className="flex items-center gap-2 bg-void-900/90 px-3 py-1 rounded-full border border-gray-800 text-[11px] font-mono text-gray-300">
+                <Globe className="w-3.5 h-3.5 text-emerald-400 animate-spin" /> Interactive WebGL Globe
+              </div>
 
-            <div className="absolute top-4 right-4 z-10 flex items-center gap-2 bg-void-900/90 px-3 py-1.5 rounded-full border border-gray-800 text-xs font-mono text-gold-400">
-              <Crown className="w-3.5 h-3.5 text-gold-400" /> 52 Canonical Kingdoms
+              <div className="hidden sm:flex items-center gap-2 bg-void-900/90 px-3 py-1 rounded-full border border-gray-800 text-[11px] font-mono text-gold-400">
+                <Crown className="w-3.5 h-3.5 text-gold-400" /> 52 Canonical Kingdoms
+              </div>
             </div>
 
             <Suspense
               fallback={
-                <div className="w-full h-[500px] md:h-[620px] flex items-center justify-center text-xs font-mono text-gold-400">
+                <div className="w-full h-[380px] sm:h-[480px] md:h-[580px] flex items-center justify-center text-xs font-mono text-gold-400">
                   Loading 3D World Globe...
                 </div>
               }
@@ -269,20 +271,22 @@ export function ContinentsSection() {
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-void-950/90 backdrop-blur-md">
           <div className="w-full max-w-5xl max-h-[90vh] bg-void-900 border border-gray-800 rounded-2xl p-6 md:p-8 flex flex-col shadow-2xl overflow-hidden">
             {/* Header */}
-            <div className="flex items-center justify-between pb-4 border-b border-gray-800 mb-6">
+            <div className="flex flex-wrap items-start justify-between gap-3 pb-4 border-b border-gray-800 mb-6">
               <div>
-                <h3 className="font-serif font-bold text-2xl text-white flex items-center gap-2">
-                  <Crown className="w-6 h-6 text-gold-400" />
-                  {scopeFilter === 'current'
-                    ? `Sovereign Kingdoms of ${selectedContinent.name} (${filteredKingdoms.length})`
-                    : `Complete World Registry — All 52 Sovereign Kingdoms (${filteredKingdoms.length})`}
+                <h3 className="font-serif font-bold text-xl sm:text-2xl text-white flex items-center gap-2">
+                  <Crown className="w-5 h-5 sm:w-6 sm:h-6 text-gold-400 shrink-0" />
+                  <span>
+                    {scopeFilter === 'current'
+                      ? `Sovereign Kingdoms of ${selectedContinent.name} (${filteredKingdoms.length})`
+                      : `Complete World Registry — All 52 Sovereign Kingdoms (${filteredKingdoms.length})`}
+                  </span>
                 </h3>
                 <p className="text-xs font-mono text-emerald-400 mt-1">
                   Canonical geopolitical data • 7 Continents • 7 Empires
                 </p>
               </div>
 
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-2.5 ml-auto">
                 <button
                   onClick={() => {
                     playClick();
@@ -293,6 +297,8 @@ export function ContinentsSection() {
                   {scopeFilter === 'current' ? 'Switch to All 52' : `Switch to ${selectedContinent.name}`}
                 </button>
                 <button
+                  type="button"
+                  aria-label="Close Kingdom Registry"
                   onClick={() => {
                     playClick();
                     setShowKingdomsDrawer(false);

@@ -20,8 +20,8 @@ export function Footer() {
   };
 
   return (
-    <footer className="relative bg-void-950 text-white border-t border-gray-900 pt-20 pb-12 px-4 md:px-12 overflow-hidden">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+    <footer className="relative bg-void-950 text-white border-t border-gray-900 pt-14 md:pt-20 pb-12 px-4 md:px-12 overflow-hidden">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 md:gap-12 mb-12 md:mb-16">
         {/* Brand Column */}
         <div className="lg:col-span-2 space-y-4">
           <div className="flex items-center gap-3">
@@ -66,6 +66,7 @@ export function Footer() {
             <li><Link to="/empires" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">7 Imperial Hegemonies</Link></li>
             <li><Link to="/timeline" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">4 Eras Timeline</Link></li>
             <li><Link to="/runes" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">Rune Matrix System</Link></li>
+            <li><Link to="/reliquary" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">The Grand Reliquary</Link></li>
             <li><Link to="/supremes" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">World Leaders & Powers</Link></li>
             <li><Link to="/wars" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">Continental War Map</Link></li>
             <li><Link to="/progression" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">16 Player Ranks</Link></li>
@@ -107,6 +108,7 @@ export function Footer() {
               />
               <button
                 type="submit"
+                aria-label="Subscribe to Chapter Dispatch"
                 onMouseEnter={playHover}
                 className="absolute right-1 top-1 bottom-1 px-3 rounded-md bg-gold-500 text-void-950 font-bold text-xs hover:bg-gold-400 transition-colors cursor-pointer"
               >

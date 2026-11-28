@@ -304,7 +304,7 @@ export function PlayerProgressionSection() {
       className="relative py-16 md:py-24 px-4 md:px-10 bg-void-950 border-b border-gray-900 overflow-hidden"
     >
       {/* Background Ambience */}
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[450px] bg-gold-500/5 blur-[150px] pointer-events-none rounded-full" />
+      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] max-w-full h-[450px] bg-gold-500/5 blur-[150px] pointer-events-none rounded-full" />
 
       <div className="max-w-7xl mx-auto relative z-10 space-y-10">
         {/* Section Header */}
@@ -350,9 +350,9 @@ export function PlayerProgressionSection() {
             </div>
           </div>
 
-          <div className="p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+          <div className="p-5 sm:p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center relative z-10">
             {/* Left: Rank Crest & Title */}
-            <div className="lg:col-span-5 flex items-center gap-5">
+            <div className="lg:col-span-5 flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-5">
               <div
                 className={`w-24 h-24 shrink-0 rounded-2xl bg-gradient-to-br ${currentRank.badgeGradient} flex flex-col items-center justify-center text-white border border-white/25 shadow-2xl relative`}
               >

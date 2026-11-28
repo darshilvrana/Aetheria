@@ -166,7 +166,7 @@ export function HomePage() {
       ) : (
         <>
           {/* Section 1: Hero 3D Cinematic Scene */}
-          <section className="banner-preserve relative w-full h-screen overflow-hidden bg-void-950">
+          <section className="banner-preserve relative w-full min-h-[600px] h-[100dvh] overflow-hidden bg-void-950">
             <Suspense fallback={<HeroCanvasFallback />}>
               <HeroCanvas onSelectionChange={setIsInspectingMap} />
             </Suspense>
@@ -200,7 +200,7 @@ export function HomePage() {
                       onClick={playClick}
                       className={`p-6 rounded-2xl bg-void-950 border border-gray-800 ${portal.borderColor} transition-all duration-300 group relative overflow-hidden flex flex-col justify-between hover:shadow-[0_0_30px_rgba(245,158,11,0.2)]`}
                     >
-                      <div className={`absolute inset-0 bg-gradient-to-br ${portal.color} opacity-0 group-hover:opacity-100 transition-opacity`} />
+                      <div className={`absolute inset-0 bg-gradient-to-br ${portal.color} opacity-25 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity`} />
 
                       <div className="relative z-10">
                         <div className="flex items-center justify-between mb-4">

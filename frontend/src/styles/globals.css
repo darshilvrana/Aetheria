@@ -37,7 +37,7 @@ body {
   background-color: var(--background);
   color: var(--foreground);
   font-family: 'Inter', sans-serif;
-  overflow-x: hidden;
+  overflow-x: clip;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
@@ -599,4 +599,16 @@ html.perf-low .custom-cursor-layer {
 html.perf-low .animate-ping,
 html.perf-low .animate-bounce {
   animation: none !important;
+}
+
+/* Honor OS Reduced Motion accessibility preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .animate-ping,
+  .animate-bounce,
+  .animate-pulse {
+    animation: none !important;
+  }
 }

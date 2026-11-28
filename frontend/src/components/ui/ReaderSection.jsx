@@ -147,6 +147,8 @@ export function ReaderSection() {
                 </h3>
               </div>
               <button
+                type="button"
+                aria-label="Close chapter reader"
                 onClick={() => {
                   playClick();
                   setActiveChapter(null);

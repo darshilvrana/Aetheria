@@ -1,5 +1,5 @@
 import React, { useRef, useState, useMemo, useEffect } from 'react';
-import { Canvas, useFrame } from '@react-three/fiber';
+import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { OrbitControls, PerspectiveCamera, Html } from '@react-three/drei';
 import * as THREE from 'three';
 import { RUNES_DATA } from '../../data/runes.js';
@@ -1021,6 +1021,20 @@ function RuneMatrixWheel({ particleFactor = 1, isLow = false }) {
   );
 }
 
+// Responsive camera helper so all 6 Sanctums & lower labels stay framed cleanly on 320px–430px screens
+function ResponsiveRuneCamera() {
+  const { camera, size } = useThree();
+
+  useEffect(() => {
+    const isNarrow = size.width < 520;
+    camera.position.set(0, isNarrow ? 5.1 : 4.7, isNarrow ? 9.2 : 7.6);
+    camera.fov = isNarrow ? 46 : 43;
+    camera.updateProjectionMatrix();
+  }, [camera, size.width]);
+
+  return null;
+}
+
 // ============================================================================
 // 8. EXPORTED CANVAS CONTAINER WITH CONTROLS
 // ============================================================================
@@ -1068,7 +1082,7 @@ export function RuneCircleCanvas({ isAutoCycle = false, onToggleAutoCycle }) {
   return (
     <div
       ref={containerRef}
-      className="w-full h-[430px] sm:h-[490px] lg:h-[540px] relative select-none bg-gradient-to-b from-[#02050D] via-[#040B1A] to-[#02050D] rounded-2xl overflow-hidden"
+      className="w-full h-[380px] sm:h-[470px] lg:h-[540px] relative select-none bg-gradient-to-b from-[#02050D] via-[#040B1A] to-[#02050D] rounded-2xl overflow-hidden"
     >
       <Canvas
         shadows={quality.shadows}
@@ -1077,6 +1091,7 @@ export function RuneCircleCanvas({ isAutoCycle = false, onToggleAutoCycle }) {
         gl={{ antialias: !isLow, alpha: true, powerPreference: 'high-performance' }}
       >
         <PerspectiveCamera makeDefault position={[0, 4.7, 7.6]} fov={43} />
+        <ResponsiveRuneCamera />
 
         {/* Three-point cinematic forge + astral lighting */}
         <ambientLight intensity={0.62} />
@@ -1108,6 +1123,7 @@ export function RuneCircleCanvas({ isAutoCycle = false, onToggleAutoCycle }) {
       <div className="absolute top-3.5 right-3.5 z-10 flex items-center gap-2 pointer-events-auto">
         <button
           type="button"
+          aria-label={cycleActive ? 'Pause auto-cycle through elemental sanctums' : 'Start auto-cycle through elemental sanctums'}
           onClick={toggleCycle}
           className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-mono backdrop-blur-md border transition-all cursor-pointer ${
             cycleActive
@@ -1122,6 +1138,7 @@ export function RuneCircleCanvas({ isAutoCycle = false, onToggleAutoCycle }) {
 
         <button
           type="button"
+          aria-label="Reset 3D Reactor View"
           onClick={handleResetCamera}
           className="flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-void-950/85 border border-gray-800 text-gray-300 hover:text-gold-400 hover:border-gold-500/40 text-[11px] font-mono backdrop-blur-md transition-all cursor-pointer"
           title="Reset 3D Reactor View"
@@ -1132,8 +1149,10 @@ export function RuneCircleCanvas({ isAutoCycle = false, onToggleAutoCycle }) {
       </div>
 
       {/* Bottom Interaction Hint */}
-      <div className="absolute bottom-3 left-1/2 -translate-x-1/2 z-10 flex items-center gap-1.5 text-[9.5px] font-mono text-gray-400 uppercase tracking-widest bg-void-950/85 px-3.5 py-1 rounded-full border border-gray-800/90 pointer-events-none whitespace-nowrap">
-        <Compass className="w-2.5 h-2.5 text-gold-400" /> Drag to orbit • Scroll to zoom • Click sanctums
+      <div className="absolute bottom-3 left-1/2 -translate-x-1/2 z-10 flex items-center justify-center gap-1.5 text-[9.5px] font-mono text-gray-400 uppercase tracking-widest bg-void-950/85 px-3 py-1 rounded-full border border-gray-800/90 pointer-events-none max-w-[calc(100%-1.5rem)] text-center sm:whitespace-nowrap">
+        <Compass className="w-2.5 h-2.5 text-gold-400 shrink-0" />
+        <span className="sm:hidden">Drag • Zoom • Tap sanctum</span>
+        <span className="hidden sm:inline">Drag to orbit • Scroll to zoom • Click sanctums</span>
       </div>
     </div>
   );

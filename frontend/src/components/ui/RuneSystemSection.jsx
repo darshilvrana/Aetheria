@@ -97,7 +97,7 @@ export function RuneSystemSection() {
 
             <Suspense
               fallback={
-                <div className="w-full h-[430px] sm:h-[490px] lg:h-[540px] flex items-center justify-center text-xs font-mono text-gold-400">
+                <div className="w-full h-[380px] sm:h-[470px] lg:h-[540px] flex items-center justify-center text-xs font-mono text-gold-400">
                   Initializing 3D Elemental Reactor...
                 </div>
               }

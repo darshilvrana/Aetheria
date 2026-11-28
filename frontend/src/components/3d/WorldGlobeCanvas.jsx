@@ -616,7 +616,13 @@ function PlanetScene({
   const [hoveredKingdom, setHoveredKingdom] = useState(null);
   const { playClick } = useAudioContext();
   const { quality } = usePerformance();
-  const { camera } = useThree();
+  const { camera, size } = useThree();
+
+  useEffect(() => {
+    const isNarrow = size.width < 460;
+    camera.fov = isNarrow ? 47 : 42;
+    camera.updateProjectionMatrix();
+  }, [camera, size.width]);
 
   const isLow = quality.tier === 'low';
   const texW = isLow ? 512 : 1024;
@@ -857,7 +863,7 @@ export function WorldGlobeCanvas({ onSelectKingdom }) {
   };
 
   return (
-    <div ref={containerRef} className="w-full h-[500px] md:h-[620px] relative isolate">
+    <div ref={containerRef} className="w-full h-[380px] sm:h-[480px] md:h-[580px] relative isolate">
       <div className="absolute inset-0 z-0 isolate">
         <Canvas
           dpr={quality.dpr}
@@ -908,11 +914,12 @@ export function WorldGlobeCanvas({ onSelectKingdom }) {
       <div className="absolute bottom-3 left-1/2 -translate-x-1/2 z-20 flex flex-wrap items-center justify-center gap-1.5 px-3 py-1.5 rounded-full bg-void-950/92 border border-gold-500/35 backdrop-blur-md text-[10px] font-mono text-gray-300 shadow-2xl max-w-[95%]">
         <button
           type="button"
+          aria-label={autoSpin ? 'Pause planetary rotation' : 'Enable planetary rotation'}
           onClick={() => {
             playClick();
             setAutoSpin((prev) => !prev);
           }}
-          className={`flex items-center gap-1 px-2 py-0.5 rounded-full cursor-pointer transition-colors ${
+          className={`flex items-center gap-1 px-2 py-1 rounded-full cursor-pointer transition-colors ${
             autoSpin ? 'text-emerald-400 bg-emerald-500/15' : 'text-gray-400 hover:text-white'
           }`}
           title="Toggle Planetary Rotation"
@@ -925,8 +932,9 @@ export function WorldGlobeCanvas({ onSelectKingdom }) {
 
         <button
           type="button"
+          aria-label="Cycle kingdom markers visibility"
           onClick={cycleKingdomMode}
-          className={`flex items-center gap-1 px-2 py-0.5 rounded-full cursor-pointer transition-colors ${
+          className={`flex items-center gap-1 px-2 py-1 rounded-full cursor-pointer transition-colors ${
             kingdomMode !== 'off'
               ? 'text-gold-400 bg-gold-500/15'
               : 'text-gray-400 hover:text-white'
@@ -945,50 +953,53 @@ export function WorldGlobeCanvas({ onSelectKingdom }) {
 
         {quality.tier !== 'low' && (
           <>
-            <span className="text-gray-700 hidden sm:inline">|</span>
+            <span className="text-gray-700">|</span>
             <button
               type="button"
+              aria-label="Toggle atmospheric clouds"
               onClick={() => {
                 playClick();
                 setShowClouds((prev) => !prev);
               }}
-              className={`hidden sm:flex items-center gap-1 px-2 py-0.5 rounded-full cursor-pointer transition-colors ${
+              className={`flex items-center gap-1 px-2 py-1 rounded-full cursor-pointer transition-colors ${
                 showClouds ? 'text-sky-300 bg-sky-500/15' : 'text-gray-400 hover:text-white'
               }`}
               title="Toggle Cloud Layer"
             >
               <Cloud className="w-3 h-3" />
-              <span>Clouds</span>
+              <span className="hidden xs:inline sm:inline">Clouds</span>
             </button>
           </>
         )}
 
-        <span className="text-gray-700 hidden sm:inline">|</span>
+        <span className="text-gray-700">|</span>
 
         <button
           type="button"
+          aria-label="Toggle continent labels"
           onClick={() => {
             playClick();
             setShowLabels((prev) => !prev);
           }}
-          className={`hidden sm:flex items-center gap-1 px-2 py-0.5 rounded-full cursor-pointer transition-colors ${
+          className={`flex items-center gap-1 px-2 py-1 rounded-full cursor-pointer transition-colors ${
             showLabels ? 'text-gray-200 bg-white/10' : 'text-gray-400 hover:text-white'
           }`}
           title="Toggle Continent Name Labels"
         >
           <Eye className="w-3 h-3" />
-          <span>Labels</span>
+          <span className="hidden xs:inline sm:inline">Labels</span>
         </button>
 
         <span className="text-gray-700">|</span>
 
         <button
           type="button"
+          aria-label="Reset globe camera angle"
           onClick={() => {
             playClick();
             setResetSignal((n) => n + 1);
           }}
-          className="flex items-center gap-1 px-2 py-0.5 rounded-full text-gold-400 hover:text-white cursor-pointer transition-colors"
+          className="flex items-center gap-1 px-2 py-1 rounded-full text-gold-400 hover:text-white cursor-pointer transition-colors"
           title="Reset Camera Angle"
         >
           <RotateCcw className="w-3 h-3" />

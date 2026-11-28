@@ -13,13 +13,14 @@ export function HeroOverlay({ isInspecting = false }) {
   return (
     <div className="absolute inset-0 w-full h-full flex flex-col justify-between px-4 md:px-10 pt-[84px] pb-3 z-20 pointer-events-none select-none">
       {/* Top-Right Action Button (aligned cleanly beside Layers button at right-4) */}
-      <div className="absolute top-[84px] right-[62px] sm:right-[116px] z-30 pointer-events-auto">
+      <div className="absolute top-[84px] right-[66px] sm:right-[118px] z-30 pointer-events-auto">
         <button
           type="button"
           onClick={() => {
             playClick();
             setIsMapFocused((prev) => !prev);
           }}
+          aria-label={isMapFocused ? 'Show Title and Lore Overlay' : 'Focus 3D Map'}
           className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-void-950/92 border border-gold-500/40 text-gold-400 hover:text-white hover:bg-gold-500/20 text-xs font-mono backdrop-blur-md shadow-lg transition-all cursor-pointer"
           title={isMapFocused ? 'Show Title & Lore Overlay' : 'Focus 3D Map (Minimize Overlay)'}
         >
@@ -45,7 +46,7 @@ export function HeroOverlay({ isInspecting = false }) {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -12, scale: 0.96 }}
             transition={{ duration: 0.25 }}
-            className="max-w-lg mx-auto w-full text-center mt-10 sm:mt-1 mb-auto pointer-events-none"
+            className="max-w-lg mx-auto w-full text-center mt-12 sm:mt-2 mb-auto pointer-events-none"
           >
             <div className="px-4 py-3.5 sm:px-5 sm:py-4 rounded-2xl bg-void-950/88 border border-gold-500/35 backdrop-blur-xl shadow-[0_14px_42px_rgba(0,0,0,0.85)] pointer-events-auto transition-all">
               {/* Tagline */}

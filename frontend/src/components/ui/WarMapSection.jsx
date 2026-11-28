@@ -185,7 +185,7 @@ export function WarMapSection() {
         {/* Main Strategic Interface: 8-Col Battlefield Map + 4-Col Intelligence Briefing */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-stretch">
           {/* LEFT: Tactical Battlefield Radar Map */}
-          <div className="banner-preserve lg:col-span-8 rounded-2xl border border-gold-500/25 bg-[#040812] relative min-h-[430px] sm:min-h-[490px] lg:h-[520px] shadow-[0_20px_50px_rgba(0,0,0,0.75)] overflow-hidden select-none">
+          <div className="banner-preserve lg:col-span-8 rounded-2xl border border-gold-500/25 bg-[#040812] relative min-h-[340px] sm:min-h-[460px] lg:h-[520px] shadow-[0_20px_50px_rgba(0,0,0,0.75)] overflow-hidden select-none">
             {/* Cartographic Grid & Subtle Vignette */}
             <div
               className="absolute inset-0 opacity-25 pointer-events-none"
@@ -311,6 +311,7 @@ export function WarMapSection() {
                   onMouseLeave={() => setHoveredId(null)}
                   onClick={() => handleSelectFrontline(front)}
                   aria-pressed={isSelected}
+                  aria-label={`${front.region} (${front.category}) frontline marker`}
                   style={{
                     left: `${front.coords.x}%`,
                     top: `${front.coords.y}%`,

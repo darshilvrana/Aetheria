@@ -415,6 +415,7 @@ export function ReliquaryPage() {
                 </button>
                 <button
                   type="button"
+                  aria-label="Close artifact comparison"
                   onClick={() => setCompareOpen(false)}
                   className="p-1.5 rounded-lg bg-void-950 border border-gray-800 text-gray-400 hover:text-white cursor-pointer"
                 >
@@ -525,6 +526,7 @@ export function ReliquaryPage() {
 
                     <button
                       type="button"
+                      aria-label={`Compare ${art.name || 'relic'} side-by-side`}
                       onClick={() => toggleCompare(art.id)}
                       className={`py-2.5 px-3 rounded-xl border text-[11px] font-mono cursor-pointer transition-colors ${
                         isCompared

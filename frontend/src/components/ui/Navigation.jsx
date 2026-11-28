@@ -130,7 +130,7 @@ export function Navigation() {
       {/* Top subtle emerald-to-gold micro shimmer */}
       <div className="h-[1px] w-full bg-gradient-to-r from-transparent via-emerald-400/25 to-transparent pointer-events-none" />
 
-      <div className="w-full max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8 h-16 lg:h-[72px] flex items-center justify-between gap-4">
+      <div className="w-full max-w-[1560px] mx-auto px-3 sm:px-6 lg:px-8 h-16 lg:h-[72px] flex items-center justify-between gap-2 sm:gap-4">
         {/* Left: Brand Identity */}
         <Link
           to="/"
@@ -140,7 +140,7 @@ export function Navigation() {
             setIsMobileMenuOpen(false);
             setOpenDropdown(null);
           }}
-          className="flex items-center gap-3 group flex-shrink-0 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400/70"
+          className="flex items-center gap-2 sm:gap-3 group flex-shrink-0 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400/70"
         >
           <div className="nav-crest relative w-9 h-9 rounded-lg bg-void-900/95 border border-gold-500/40 flex items-center justify-center shadow-[0_0_14px_rgba(245,158,11,0.18)] group-hover:border-gold-400/80 group-hover:shadow-[0_0_20px_rgba(245,158,11,0.35)] transition-all duration-300 overflow-hidden">
             <span className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 via-transparent to-gold-400/15 opacity-60 group-hover:opacity-100 transition-opacity" />

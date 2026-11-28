@@ -1104,12 +1104,14 @@ export function WorldMapCanvas({ onSelectionChange }) {
         </button>
 
         {isLayersOpen && (
-          <div className="mt-2 bg-void-950/95 border border-gold-500/40 rounded-xl p-3.5 backdrop-blur-xl shadow-2xl flex flex-col gap-2.5 text-xs min-w-[225px]">
+          <div className="mt-2 bg-void-950/95 border border-gold-500/40 rounded-xl p-3.5 backdrop-blur-xl shadow-2xl flex flex-col gap-2.5 text-xs min-w-[215px] max-w-[calc(100vw-2rem)]">
             <div className="flex items-center justify-between font-serif font-bold text-gold-400 border-b border-gray-800 pb-1.5">
               <span>Atlas Layers</span>
               <button
+                type="button"
+                aria-label="Close Atlas Layers"
                 onClick={() => setIsLayersOpen(false)}
-                className="text-gray-400 hover:text-white"
+                className="text-gray-400 hover:text-white p-1 rounded"
               >
                 <X className="w-3.5 h-3.5" />
               </button>
@@ -1286,8 +1288,10 @@ export function WorldMapCanvas({ onSelectionChange }) {
                   </p>
                 </div>
                 <button
+                  type="button"
+                  aria-label="Close Kingdom Dossier"
                   onClick={() => setSelectedKingdom(null)}
-                  className="text-gray-400 hover:text-white p-1 rounded-lg hover:bg-void-900 transition-colors"
+                  className="text-gray-400 hover:text-white p-1.5 rounded-lg hover:bg-void-900 transition-colors cursor-pointer"
                 >
                   <X className="w-4 h-4" />
                 </button>

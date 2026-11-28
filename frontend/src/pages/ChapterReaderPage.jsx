@@ -827,7 +827,7 @@ export function ChapterReaderPage() {
 
             {/* Reading Article Body */}
             <article
-              className={`space-y-6 font-serif tracking-wide p-6 md:p-12 rounded-2xl border shadow-2xl transition-colors duration-200 ${activeTheme.articleClass} ${activeFontStep.textClass} ${activeSpacing.className}`}
+              className={`space-y-6 font-serif tracking-wide p-5 sm:p-6 md:p-12 rounded-2xl border shadow-2xl transition-colors duration-200 overflow-x-hidden break-words ${activeTheme.articleClass} ${activeFontStep.textClass} ${activeSpacing.className}`}
             >
               {chapterLoading && (
                 <div className="py-16 text-center space-y-3">
@@ -1078,26 +1078,28 @@ export function ChapterReaderPage() {
       </div>
 
       {/* MOBILE FIXED BOTTOM READER BAR */}
-      <div className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-void-900/95 backdrop-blur-md border-t border-gray-800 px-3 py-2.5 shadow-[0_-8px_30px_rgba(0,0,0,0.6)]">
-        <div className="max-w-xl mx-auto flex items-center justify-between gap-2">
+      <div className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-void-900/95 backdrop-blur-md border-t border-gray-800 px-2.5 sm:px-4 py-2.5 shadow-[0_-8px_30px_rgba(0,0,0,0.6)]">
+        <div className="max-w-xl mx-auto flex items-center justify-between gap-1.5 sm:gap-2">
           {/* Progress Pill */}
-          <span className="px-2.5 py-1.5 rounded-lg bg-void-950 border border-gray-800 text-[11px] font-mono text-emerald-400 font-bold shrink-0">
-            {readPercent}% Read
+          <span className="px-2 sm:px-2.5 py-1.5 rounded-lg bg-void-950 border border-gray-800 text-[11px] font-mono text-emerald-400 font-bold shrink-0">
+            {readPercent}%<span className="hidden sm:inline"> Read</span>
           </span>
 
           {/* Quick Text Size - / + */}
-          <div className="flex items-center gap-1 bg-void-950 border border-gray-800 rounded-lg p-0.5">
+          <div className="flex items-center gap-0.5 sm:gap-1 bg-void-950 border border-gray-800 rounded-lg p-0.5">
             <button
               type="button"
+              aria-label="Decrease reading text size"
               onClick={() => adjustFontSize(-1)}
               disabled={prefs.fontSizeIndex === 0}
               className="px-2 py-1 rounded text-xs font-mono text-gray-200 disabled:opacity-35 cursor-pointer"
             >
               A-
             </button>
-            <span className="text-[10px] font-mono text-gold-400 px-1">{activeFontStep.label}</span>
+            <span className="hidden sm:inline text-[10px] font-mono text-gold-400 px-1">{activeFontStep.label}</span>
             <button
               type="button"
+              aria-label="Increase reading text size"
               onClick={() => adjustFontSize(1)}
               disabled={prefs.fontSizeIndex === FONT_SIZE_STEPS.length - 1}
               className="px-2 py-1 rounded text-xs font-mono text-gray-200 disabled:opacity-35 cursor-pointer"
@@ -1109,9 +1111,10 @@ export function ChapterReaderPage() {
           {/* Bookmark Quick Button */}
           <button
             type="button"
+            aria-label={bookmark ? 'Update saved bookmark' : 'Save reading bookmark'}
             onClick={handleSaveBookmark}
             title="Save reading spot"
-            className={`p-2 rounded-lg border cursor-pointer ${
+            className={`p-2 rounded-lg border cursor-pointer shrink-0 ${
               bookmark
                 ? 'bg-gold-500/15 border-gold-500/40 text-gold-400'
                 : 'bg-void-950 border-gray-800 text-gray-300'
@@ -1123,11 +1126,12 @@ export function ChapterReaderPage() {
           {/* Open Contents & Settings Drawer */}
           <button
             type="button"
+            aria-label="Open reader controls and sections"
             onClick={() => {
               playClick();
               setMobileDrawerOpen(true);
             }}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold-500 text-void-950 font-mono font-bold text-xs cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-gold-500 text-void-950 font-mono font-bold text-xs cursor-pointer shrink-0"
           >
             <ListOrdered className="w-3.5 h-3.5" />
             <span>Controls</span>
@@ -1160,6 +1164,7 @@ export function ChapterReaderPage() {
                 </div>
                 <button
                   type="button"
+                  aria-label="Close reader controls drawer"
                   onClick={() => setMobileDrawerOpen(false)}
                   className="p-1.5 rounded-full bg-void-950 border border-gray-800 text-gray-400 hover:text-white cursor-pointer"
                 >
@@ -1190,6 +1195,8 @@ export function ChapterReaderPage() {
               className="w-full max-w-md p-6 rounded-2xl bg-void-900 border border-gold-500/50 shadow-2xl relative"
             >
               <button
+                type="button"
+                aria-label="Close lore quick-inspector"
                 onClick={() => setActiveLoreRef(null)}
                 className="absolute top-4 right-4 p-1.5 rounded-full bg-void-950 text-gray-400 hover:text-white cursor-pointer"
               >
