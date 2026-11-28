@@ -14,12 +14,13 @@ import { asyncHandler, errorHandler } from './middleware/errorHandler.js';
 
 export function createApp(db, options = {}) {
   const app = express();
+  app.set('trust proxy', 1);
 
   app.use(helmet({ crossOriginResourcePolicy: false }));
 
   const allowedOrigins = (process.env.FRONTEND_URL || 'http://localhost:3000,http://localhost:5173')
     .split(',')
-    .map((o) => o.trim())
+    .map((o) => o.trim().replace(/\/+$/, ''))
     .filter(Boolean);
 
   app.use(
