@@ -57,22 +57,31 @@ test.after(async () => {
   if (pg) await pg.close();
 });
 
-test('Health check & seeded 45 chapters + 12 arcs metadata list without prose bloat', async () => {
+test('Health check & seeded 50 chapters + 12 arcs metadata list without prose bloat', async () => {
   const health = await reqJson('GET', '/api/health');
   assert.equal(health.status, 200);
   assert.equal(health.data.ok, true);
 
   const overview = await reqJson('GET', '/api/novel/overview');
   assert.equal(overview.status, 200);
-  assert.equal(overview.data.stats.publishedChapters, 45);
-  assert.equal(overview.data.stats.totalWords, 202021);
+  assert.equal(overview.data.stats.publishedChapters, 50);
+  assert.equal(overview.data.stats.totalWords, 221150);
   assert.equal(overview.data.roadmap.length, 12);
+  const arc2 = overview.data.roadmap.find((a) => a.id === 'arc-2');
+  assert.equal(arc2?.publishedCount, 5);
 
   const list = await reqJson('GET', '/api/chapters?limit=15&page=1');
   assert.equal(list.status, 200);
   assert.equal(list.data.items.length, 15);
-  assert.equal(list.data.pagination.total, 45);
+  assert.equal(list.data.pagination.total, 50);
   assert.equal(list.data.items[0].content, undefined, 'List endpoint must NOT include full prose');
+
+  const ch46 = await reqJson('GET', '/api/chapters/46');
+  assert.equal(ch46.status, 200);
+  assert.equal(ch46.data.chapter.arcId, 'arc-2');
+  assert.ok(ch46.data.chapter.wordCount >= 3000);
+  assert.equal(ch46.data.prevChapter.id, 45);
+  assert.equal(ch46.data.nextChapter.id, 47);
 
   const ch1 = await reqJson('GET', '/api/chapters/1');
   assert.equal(ch1.status, 200);

@@ -10,7 +10,7 @@ export const VOLUME_ONE_SERIES_BIBLE = {
     legacyArcIBaselineMinimum: 3000,
     targetStandardPerChapter: 5000,
     publishedChaptersMeeting5k: 10,
-    publishedChaptersAtLegacy3kTo4999: 35,
+    publishedChaptersAtLegacy3kTo4999: 40,
     policy: 'Maintain 1,000+ chapter scope with honest word counts; expand earlier batches toward 5,000+ words cleanly without synthetic filler.',
   },
   singleVolumeMandate:

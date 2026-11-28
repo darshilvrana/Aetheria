@@ -10,7 +10,7 @@ export const NOVEL_CONTINUITY_LEDGER = {
   currentHistoricalEraId: 'rune',
   currentCanonicalYear: '1492 AE',
   protagonistId: 'tr-aeth-1',
-  currentProtagonistLevel: 5,
+  currentProtagonistLevel: 7,
   chronologyOrder: [
     {
       chapterId: 1,
@@ -277,6 +277,58 @@ export const NOVEL_CONTINUITY_LEDGER = {
       plotConsequences: [
         'Arc I (Chapters 1–45) concludes completely; Lyra Vance joins Halo’s vault restoration team to decode remaining Zero-Tablets.',
         'Aetherion-Zero descends toward Aetherion’s brass cloud harbors, entering Arc II: Awakening in the Mortal Realm.'
+      ],
+    },
+    {
+      chapterId: 46,
+      arcId: 'arc-2',
+      displayLabel: 'Chapters 46–48 (Aero-Nadir Arrival & Level 6)',
+      title: 'Chapters 46–48: Brass Harbors, Vane’s Choke-Loop & Vertical Tether Cranes',
+      dateAnchor: '1492 AE — Days 8–10 (Opening of Arc II)',
+      location: 'Aero-Nadir Tier Four Harbor -> Nimbus Berth Twelve -> Vertical Reach (Aetherion / k-nad-1 & k-nad-4)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute (Alias: "Zero")',
+          location: 'Nimbus Wind-Docks Free Republic waterfront',
+          injuries: 'Minor rope-callouses on palms treated with Old Bram’s willow-salve; shoulders & clavicle strong',
+          knowledgeAcquired: [
+            'Locked the Sixth Meridian Ring cleanly using storm-ozone grounding above Aero-Nadir Harbor (Lv 6 Trained Mortal).',
+            'Confirmed Grand Scholar Vane’s 500 BCE public schematics conceal a deliberate harmonic governor choke-loop burning 35–40% energy as waste heat.',
+            'Halted a parted 3.5-ton Zephyr-crystal tether sling on Vertical Reach Cradle Four via capstan impulse redirection without triggering cosmic law backlash.'
+          ],
+          powerState: 'Lv 6 Trained Mortal • Guildless Cartographer autonomy preserved (declined Nimbus Guild indenture)',
+        },
+      ],
+      plotConsequences: [
+        'Freight Crane Three efficiency jumps cleanly on Berth Twelve, catching Nimbus Dockmaster Vespera’s quiet notice.',
+        'Stormhaven corsair rumors and Zarathune rifle-brass demand surge across lower Aetherion harbors.'
+      ],
+    },
+    {
+      chapterId: 50,
+      arcId: 'arc-2',
+      displayLabel: 'Chapters 49–50 (Serpent’s Ring Quay & Level 7)',
+      title: 'Chapters 49–50: Twin Arcs on Nimbus Quay & Departure for Stormhaven',
+      dateAnchor: '1492 AE — Days 11–12',
+      location: 'Nimbus Quay -> Sky-Barge Gale-Marrow over Azure Great Basin toward Strato-Haven (k-nad-4 -> k-nad-3)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute (Alias: "Zero")',
+          location: 'Eastbound aboard cargo sky-barge Gale-Marrow approaching Stormhaven wind-lanes',
+          injuries: 'Clean physical conditioning across all seven tuned rings',
+          knowledgeAcquired: [
+            'Identified the double interlocking arcs (Serpent’s Ring) stamped on black-market Astral Prism crates passing through Nimbus Foundry Row.',
+            'Overheard masked brokers supplying stripped, overloaded anti-grav capacitor cores to corsair wolf-packs hunting Stormhaven wind-lanes.',
+            'Seated the Seventh Meridian Ring cleanly during rain-static grounding on Nimbus jetty (Lv 7 Trained Mortal).'
+          ],
+          powerState: 'Lv 7 Trained Mortal • Signed aboard Gale-Marrow as ballast trimmer & coil mechanic',
+        },
+      ],
+      plotConsequences: [
+        'Aero-Nadir port dispatchers log Zero’s Halo Aurelia-countersigned transit slip, seeding a trace toward Grand Admiral Tariq Al-Nadir’s coastal intelligence desk.',
+        'Commander Caelus Stratos impounds a dark-running decoy barge off Reef Three as corsairs gather near Stormhaven squalls.'
       ],
     },
   ],

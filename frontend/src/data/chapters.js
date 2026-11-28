@@ -3444,6 +3444,443 @@ export const CHAPTERS_DATA = [
       "art-ldr-hid-3"
     ],
     "meetsExpanded5kStandard": false
+  },
+  {
+    "id": 46,
+    "slug": "chapter-46",
+    "arcId": "arc-2",
+    "arcTitle": "Arc II — Awakening in the Mortal Realm",
+    "status": "published",
+    "chapterLabel": "Chapter 46",
+    "title": "Chapter 46: Brass Harbors of the Lower Sky",
+    "subtitle": "1492 AE • Aero-Nadir Tier Four Brass Harbor & Nimbus Berth Four (Aetherion)",
+    "year": "1492 AE",
+    "eraId": "rune",
+    "protagonistLevel": 6,
+    "canonStatus": "Volume One Canon • Published",
+    "releaseDate": "November 29, 2026",
+    "continentIds": [
+      "nadirah",
+      "aethelheim"
+    ],
+    "kingdomIds": [
+      "k-nad-1",
+      "k-nad-4",
+      "k-nad-3",
+      "k-aeth-4"
+    ],
+    "characterIds": [
+      "tr-aeth-1",
+      "ldr-nad-1",
+      "ldr-nad-4",
+      "ldr-nad-7"
+    ],
+    "runeIds": [
+      "zephyr-tempest",
+      "lux-celestia"
+    ],
+    "warIds": [
+      "war-5th-continental",
+      "war-ascension-convergence"
+    ],
+    "frontlineIds": [
+      "front-2"
+    ],
+    "artifactNames": [
+      "Zero's Survey Field Satchel",
+      "Old Bram's Brass-Shod Walking Dagger",
+      "Halo Survey Mana-Caliper & Brass Compass",
+      "Nimbus Harbor Valve Calibration Ledger"
+    ],
+    "precedingEventIds": [
+      "era3-skyfleet-era",
+      "era3-present-1492ae"
+    ],
+    "summary": "Docking at Aero-Nadir Tier Four Brass Harbor aboard the packet skiff Copper Lark, Aetherion-Zero clears port customs under High Scholar Aurelia Sunforge's transit seal, takes copper-bench ballast work under Foreman Maren Tide-Wrench, hears growing Stormhaven corsair rumors, and locks his sixth meridian ring into Level 6 Trained Mortal endurance.",
+    "wordCount": 3893,
+    "readTime": "18 min read",
+    "sections": [
+      {
+        "id": "sec-0",
+        "paragraphIndex": 0,
+        "title": "Section I — Mooring Chains of Aero-Nadir"
+      },
+      {
+        "id": "sec-22",
+        "paragraphIndex": 22,
+        "title": "Section II — Dockside Salt and Graphite"
+      },
+      {
+        "id": "sec-45",
+        "paragraphIndex": 45,
+        "title": "Section III — Low-Density Breathing"
+      },
+      {
+        "id": "sec-66",
+        "paragraphIndex": 66,
+        "title": "Section IV — Rumors Along the Sky-Pier"
+      },
+      {
+        "id": "sec-87",
+        "paragraphIndex": 87,
+        "title": "Section V — The Sixth Ring Locks Home"
+      }
+    ],
+    "meetsMinimumWordCount": true,
+    "artifactIds": [
+      "art-mort-zero-field-satchel",
+      "art-mort-bram-dagger",
+      "art-enh-zero-compass",
+      "art-mort-k-nad-1-a",
+      "art-mort-k-nad-4-a"
+    ],
+    "meetsExpanded5kStandard": false
+  },
+  {
+    "id": 47,
+    "slug": "chapter-47",
+    "arcId": "arc-2",
+    "arcTitle": "Arc II — Awakening in the Mortal Realm",
+    "status": "published",
+    "chapterLabel": "Chapter 47",
+    "title": "Chapter 47: The Governor Choke in Vane's Coil",
+    "subtitle": "1492 AE • Nimbus Berth Twelve & Lower Brass Viaducts (Aetherion)",
+    "year": "1492 AE",
+    "eraId": "rune",
+    "protagonistLevel": 6,
+    "canonStatus": "Volume One Canon • Published",
+    "releaseDate": "November 29, 2026",
+    "continentIds": [
+      "nadirah"
+    ],
+    "kingdomIds": [
+      "k-nad-1",
+      "k-nad-4",
+      "k-nad-2"
+    ],
+    "characterIds": [
+      "tr-aeth-1",
+      "ldr-nad-1",
+      "ldr-nad-2",
+      "ldr-nad-4"
+    ],
+    "runeIds": [
+      "zephyr-tempest",
+      "lux-celestia",
+      "ignis-prime"
+    ],
+    "warIds": [
+      "war-5th-continental"
+    ],
+    "frontlineIds": [
+      "front-2"
+    ],
+    "artifactNames": [
+      "Nimbus Berth Twelve Lift-Capacitor",
+      "Halo Survey Mana-Caliper & Brass Compass"
+    ],
+    "precedingEventIds": [
+      "era3-vane-engine",
+      "era3-skyfleet-era"
+    ],
+    "summary": "Inspecting Freight Crane Three's overheating Zephyr/Lux lift-capacitor at Nimbus Berth Twelve, Aetherion-Zero identifies the deliberate Era III harmonic governor choke inside Grand Scholar Vane's schematics, stabilizes full tonnage lift with twin thin mica shims, and declines an exclusive Guild indenture to guard his anonymity.",
+    "wordCount": 3599,
+    "readTime": "16 min read",
+    "sections": [
+      {
+        "id": "sec-0",
+        "paragraphIndex": 0,
+        "title": "Section I — Dawn Shift at Berth Twelve"
+      },
+      {
+        "id": "sec-23",
+        "paragraphIndex": 23,
+        "title": "Section II — Fracture Lines in Copper and Mica"
+      },
+      {
+        "id": "sec-49",
+        "paragraphIndex": 49,
+        "title": "Section III — Two Thin Mica Shims"
+      },
+      {
+        "id": "sec-73",
+        "paragraphIndex": 73,
+        "title": "Section IV — The Guild Factor's Ledger"
+      },
+      {
+        "id": "sec-92",
+        "paragraphIndex": 92,
+        "title": "Section V — Echoes Under the Cloud Shelf"
+      }
+    ],
+    "meetsMinimumWordCount": true,
+    "artifactIds": [
+      "art-enh-zero-compass",
+      "art-mort-k-nad-4-a",
+      "art-mort-k-nad-2-a"
+    ],
+    "meetsExpanded5kStandard": false
+  },
+  {
+    "id": 48,
+    "slug": "chapter-48",
+    "arcId": "arc-2",
+    "arcTitle": "Arc II — Awakening in the Mortal Realm",
+    "status": "published",
+    "chapterLabel": "Chapter 48",
+    "title": "Chapter 48: Tether Cranes of the Vertical Reach",
+    "subtitle": "1492 AE • Aero-Nadir Northern Vertical Reach & Astraveth Tether Piers",
+    "year": "1492 AE",
+    "eraId": "rune",
+    "protagonistLevel": 6,
+    "canonStatus": "Volume One Canon • Published",
+    "releaseDate": "November 29, 2026",
+    "continentIds": [
+      "nadirah",
+      "aethelheim"
+    ],
+    "kingdomIds": [
+      "k-nad-1",
+      "k-nad-2",
+      "k-aeth-5"
+    ],
+    "characterIds": [
+      "tr-aeth-1",
+      "ldr-nad-2",
+      "ldr-aeth-5"
+    ],
+    "runeIds": [
+      "terra-monolith",
+      "zephyr-tempest"
+    ],
+    "warIds": [
+      "war-5th-continental"
+    ],
+    "frontlineIds": [
+      "front-2",
+      "front-5"
+    ],
+    "artifactNames": [
+      "Old Bram's Brass-Shod Walking Dagger",
+      "Vertical Reach Capstan Hemp Snatch-Line"
+    ],
+    "precedingEventIds": [
+      "era3-skyfleet-era"
+    ],
+    "summary": "Conditioning sinew and breath along Aero-Nadir's vertical tether crane piers linking Prism-Plateau buoys to Aetherion below, Aetherion-Zero halts a runaway three-and-a-half-ton Zephyr-crystal sling during a violent thermal squall using pure capstan leverage—saving three dock riggers without leaking cosmic law.",
+    "wordCount": 3578,
+    "readTime": "16 min read",
+    "sections": [
+      {
+        "id": "sec-0",
+        "paragraphIndex": 0,
+        "title": "Section I — Beneath Astraveth's Anchors"
+      },
+      {
+        "id": "sec-18",
+        "paragraphIndex": 18,
+        "title": "Section II — Iron Work Without Shortcuts"
+      },
+      {
+        "id": "sec-54",
+        "paragraphIndex": 54,
+        "title": "Section III — A Parted Hawser in Cross-Shear"
+      },
+      {
+        "id": "sec-73",
+        "paragraphIndex": 73,
+        "title": "Section IV — Leverage Over Law"
+      },
+      {
+        "id": "sec-106",
+        "paragraphIndex": 106,
+        "title": "Section V — Quiet Salt and Starlight"
+      }
+    ],
+    "meetsMinimumWordCount": true,
+    "artifactIds": [
+      "art-mort-bram-dagger",
+      "art-mort-k-nad-1-a",
+      "art-mort-k-nad-2-b"
+    ],
+    "meetsExpanded5kStandard": false
+  },
+  {
+    "id": 49,
+    "slug": "chapter-49",
+    "arcId": "arc-2",
+    "arcTitle": "Arc II — Awakening in the Mortal Realm",
+    "status": "published",
+    "chapterLabel": "Chapter 49",
+    "title": "Chapter 49: Twin Arcs on Nimbus Quay",
+    "subtitle": "1492 AE • Nimbus Wind-Docks Free Republic & Foundry Row Vaults",
+    "year": "1492 AE",
+    "eraId": "rune",
+    "protagonistLevel": 7,
+    "canonStatus": "Volume One Canon • Published",
+    "releaseDate": "November 29, 2026",
+    "continentIds": [
+      "nadirah",
+      "aethelheim"
+    ],
+    "kingdomIds": [
+      "k-nad-4",
+      "k-nad-3",
+      "k-nad-6",
+      "k-aeth-2"
+    ],
+    "characterIds": [
+      "tr-aeth-1",
+      "ldr-nad-4",
+      "ldr-nad-6",
+      "ldr-aeth-2"
+    ],
+    "runeIds": [
+      "zephyr-tempest",
+      "umbra-abyss",
+      "lux-celestia"
+    ],
+    "warIds": [
+      "war-5th-continental",
+      "war-ascension-convergence"
+    ],
+    "frontlineIds": [
+      "front-2"
+    ],
+    "artifactNames": [
+      "Stripped Anti-Grav Capacitor Core",
+      "Broken Gull Courier Pennant"
+    ],
+    "precedingEventIds": [
+      "era3-present-1492ae",
+      "era3-skyfleet-era"
+    ],
+    "summary": "Meeting veteran sky-barge captain Tessa Vance-Rye on Nimbus Quay, Aetherion-Zero spots the Serpent's Ring twin-arc emblem on an Astral Prism transfer crate, shadows masked smugglers transferring overloaded anti-grav capacitors bound for Stormhaven corsairs, and anchors his seventh meridian ring at Level 7 Trained Mortal.",
+    "wordCount": 3939,
+    "readTime": "18 min read",
+    "sections": [
+      {
+        "id": "sec-0",
+        "paragraphIndex": 0,
+        "title": "Section I — Salt-Glass & Cargo Berth Nine"
+      },
+      {
+        "id": "sec-29",
+        "paragraphIndex": 29,
+        "title": "Section II — The Double-Arc Crate"
+      },
+      {
+        "id": "sec-55",
+        "paragraphIndex": 55,
+        "title": "Section III — Alleyways Under Bronze Pipes"
+      },
+      {
+        "id": "sec-72",
+        "paragraphIndex": 72,
+        "title": "Section IV — Overloaded Capacitors for Stormhaven"
+      },
+      {
+        "id": "sec-101",
+        "paragraphIndex": 101,
+        "title": "Section V — The Seventh Meridian Turn"
+      }
+    ],
+    "meetsMinimumWordCount": true,
+    "artifactIds": [
+      "art-mort-zero-field-satchel",
+      "art-prim-zero-horizon-seal",
+      "art-mort-k-nad-6-a"
+    ],
+    "meetsExpanded5kStandard": false
+  },
+  {
+    "id": 50,
+    "slug": "chapter-50",
+    "arcId": "arc-2",
+    "arcTitle": "Arc II — Awakening in the Mortal Realm",
+    "status": "published",
+    "chapterLabel": "Chapter 50",
+    "title": "Chapter 50: Casting Off for Stormhaven",
+    "subtitle": "1492 AE • Aero-Nadir Customs Wharf -> Eastbound Sky-Lanes Above the Azure Basin",
+    "year": "1492 AE",
+    "eraId": "rune",
+    "protagonistLevel": 7,
+    "canonStatus": "Volume One Canon • Published",
+    "releaseDate": "November 29, 2026",
+    "continentIds": [
+      "nadirah",
+      "solaria",
+      "ashenfell"
+    ],
+    "kingdomIds": [
+      "k-nad-1",
+      "k-nad-3",
+      "k-nad-4",
+      "k-nad-7"
+    ],
+    "characterIds": [
+      "tr-aeth-1",
+      "ldr-nad-1",
+      "ldr-nad-3",
+      "ldr-nad-7"
+    ],
+    "runeIds": [
+      "zephyr-tempest",
+      "lux-celestia"
+    ],
+    "warIds": [
+      "war-5th-continental"
+    ],
+    "frontlineIds": [
+      "front-1",
+      "front-2"
+    ],
+    "artifactNames": [
+      "Gale-Marrow Ballast Trim Log",
+      "Cloud-Crest Patrol Impound Dispatch"
+    ],
+    "precedingEventIds": [
+      "era3-skyfleet-era",
+      "era3-present-1492ae"
+    ],
+    "summary": "Signing aboard Captain Tessa Vance-Rye's cargo sky-barge Gale-Marrow bound east toward Strato-Haven Guild Fleetland, Aetherion-Zero draws a quiet harbor-ledger cross-check pointing toward Grand Admiral Tariq Al-Nadir's intelligence bureau while sailing straight into Stormhaven's corsair-haunted squall lines.",
+    "wordCount": 4120,
+    "readTime": "19 min read",
+    "sections": [
+      {
+        "id": "sec-0",
+        "paragraphIndex": 0,
+        "title": "Section I — Harbor Clearance & Admiral Watch"
+      },
+      {
+        "id": "sec-29",
+        "paragraphIndex": 29,
+        "title": "Section II — The Hull of the Gale-Marrow"
+      },
+      {
+        "id": "sec-59",
+        "paragraphIndex": 59,
+        "title": "Section III — Lifting Above the Thermal Basin"
+      },
+      {
+        "id": "sec-85",
+        "paragraphIndex": 85,
+        "title": "Section IV — The Corsair Warning"
+      },
+      {
+        "id": "sec-114",
+        "paragraphIndex": 114,
+        "title": "Section V — Toward the Wind-Lanes"
+      }
+    ],
+    "meetsMinimumWordCount": true,
+    "artifactIds": [
+      "art-mort-k-nad-3-a",
+      "art-mort-k-nad-7-a",
+      "art-ldr-ldr-nad-1",
+      "art-enh-zero-compass"
+    ],
+    "meetsExpanded5kStandard": false
   }
 ];
 
