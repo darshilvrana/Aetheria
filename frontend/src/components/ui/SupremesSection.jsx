@@ -48,8 +48,10 @@ import {
   Scale,
   Users,
   Layers,
-  BookOpen
+  BookOpen,
+  ArrowUpDown
 } from 'lucide-react';
+import { AetheriaSelect } from './AetheriaSelect.jsx';
 
 // Continental Theme Palettes & Icons for the 7 Apex Leaders
 const CONTINENT_LEADER_THEMES = {
@@ -840,31 +842,39 @@ export function SupremesSection() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
                 <div>
                   <label className="text-[10px] font-mono uppercase text-gray-400 block mb-1">Combatant A</label>
-                  <select
+                  <AetheriaSelect
+                    ariaLabel="Select Combatant A"
+                    icon={Swords}
+                    variant="compact"
+                    searchable
+                    searchPlaceholder="Search combatant name or tier..."
                     value={compareIdA}
-                    onChange={(e) => setCompareIdA(e.target.value)}
-                    className="w-full px-3 py-2 rounded-xl bg-void-950 border border-gray-800 text-xs text-white focus:outline-none focus:border-gold-500"
-                  >
-                    {comparableIndividuals.map((item) => (
-                      <option key={item.id} value={item.id}>
-                        {item.name} (Lv {item.powerLevel} • {item.powerInfo.classification})
-                      </option>
-                    ))}
-                  </select>
+                    onChange={setCompareIdA}
+                    options={comparableIndividuals.map((item) => ({
+                      value: item.id,
+                      label: item.name,
+                      meta: item.powerInfo.classification,
+                      badge: `Lv ${item.powerLevel}`,
+                    }))}
+                  />
                 </div>
                 <div>
                   <label className="text-[10px] font-mono uppercase text-gray-400 block mb-1">Combatant B</label>
-                  <select
+                  <AetheriaSelect
+                    ariaLabel="Select Combatant B"
+                    icon={Swords}
+                    variant="compact"
+                    searchable
+                    searchPlaceholder="Search combatant name or tier..."
                     value={compareIdB}
-                    onChange={(e) => setCompareIdB(e.target.value)}
-                    className="w-full px-3 py-2 rounded-xl bg-void-950 border border-gray-800 text-xs text-white focus:outline-none focus:border-gold-500"
-                  >
-                    {comparableIndividuals.map((item) => (
-                      <option key={item.id} value={item.id}>
-                        {item.name} (Lv {item.powerLevel} • {item.powerInfo.classification})
-                      </option>
-                    ))}
-                  </select>
+                    onChange={setCompareIdB}
+                    options={comparableIndividuals.map((item) => ({
+                      value: item.id,
+                      label: item.name,
+                      meta: item.powerInfo.classification,
+                      badge: `Lv ${item.powerLevel}`,
+                    }))}
+                  />
                 </div>
               </div>
 
@@ -1002,67 +1012,76 @@ export function SupremesSection() {
 
             {/* Kingdom Filter */}
             <div className="md:col-span-2">
-              <select
+              <AetheriaSelect
+                ariaLabel="Filter individuals by sovereign kingdom"
+                icon={Crown}
+                searchable
+                searchPlaceholder="Search 52 kingdoms..."
                 value={selectedKingdomFilter}
-                onChange={(e) => {
-                  setSelectedKingdomFilter(e.target.value);
-                  if (e.target.value !== 'all') setSelectedRosterKingdomId(e.target.value);
+                onChange={(val) => {
+                  setSelectedKingdomFilter(val);
+                  if (val !== 'all') setSelectedRosterKingdomId(val);
                 }}
-                className="w-full px-3 py-2.5 rounded-xl bg-void-950 border border-gray-800 text-xs text-gray-200 focus:outline-none focus:border-gold-500"
-              >
-                <option value="all">All 52 Sovereign Kingdoms</option>
-                {KINGDOMS_DATA.map((k) => (
-                  <option key={k.id} value={k.id}>
-                    {k.name} ({getContinentName(k.continentId)})
-                  </option>
-                ))}
-              </select>
+                options={[
+                  { value: 'all', label: 'All 52 Sovereign Kingdoms', badge: '52' },
+                  ...KINGDOMS_DATA.map((k) => ({
+                    value: k.id,
+                    label: k.name,
+                    meta: getContinentName(k.continentId),
+                  })),
+                ]}
+              />
             </div>
 
             {/* Existence Status Filter */}
             <div className="md:col-span-2">
-              <select
+              <AetheriaSelect
+                ariaLabel="Filter individuals by existence status"
+                icon={Activity}
                 value={selectedStatusFilter}
-                onChange={(e) => setSelectedStatusFilter(e.target.value)}
-                className="w-full px-3 py-2.5 rounded-xl bg-void-950 border border-gray-800 text-xs text-gray-200 focus:outline-none focus:border-gold-500"
-              >
-                <option value="all">All Statuses ({coverageSummary.totalDocumentedCharacters})</option>
-                {EXISTENCE_STATUSES.map((st) => (
-                  <option key={st.id} value={st.id}>
-                    {st.label} ({coverageSummary.statusCounts[st.id] || 0})
-                  </option>
-                ))}
-              </select>
+                onChange={setSelectedStatusFilter}
+                options={[
+                  {
+                    value: 'all',
+                    label: 'All Statuses',
+                    badge: `${coverageSummary.totalDocumentedCharacters}`,
+                  },
+                  ...EXISTENCE_STATUSES.map((st) => ({
+                    value: st.id,
+                    label: st.label,
+                    badge: `${coverageSummary.statusCounts[st.id] || 0}`,
+                  })),
+                ]}
+              />
             </div>
 
             {/* Ranking Filter */}
             <div className="md:col-span-2">
-              <select
+              <AetheriaSelect
+                ariaLabel="Filter individuals by global ranking"
+                icon={ShieldCheck}
                 value={selectedRankFilter}
-                onChange={(e) => setSelectedRankFilter(e.target.value)}
-                className="w-full px-3 py-2.5 rounded-xl bg-void-950 border border-gray-800 text-xs text-gray-200 focus:outline-none focus:border-gold-500"
-              >
-                {RANK_FILTERS.map((rf) => (
-                  <option key={rf.id} value={rf.id}>
-                    {rf.label}
-                  </option>
-                ))}
-              </select>
+                onChange={setSelectedRankFilter}
+                options={RANK_FILTERS.map((rf) => ({
+                  value: rf.id,
+                  label: rf.label,
+                }))}
+              />
             </div>
 
             {/* Sort By Selector */}
             <div className="md:col-span-2">
-              <select
+              <AetheriaSelect
+                ariaLabel="Sort individuals"
+                icon={ArrowUpDown}
+                variant="emerald"
                 value={selectedSortBy}
-                onChange={(e) => setSelectedSortBy(e.target.value)}
-                className="w-full px-3 py-2.5 rounded-xl bg-void-950 border border-gray-800 text-xs text-emerald-300 font-mono focus:outline-none focus:border-gold-500"
-              >
-                {SORT_OPTIONS.map((so) => (
-                  <option key={so.id} value={so.id}>
-                    {so.label}
-                  </option>
-                ))}
-              </select>
+                onChange={setSelectedSortBy}
+                options={SORT_OPTIONS.map((so) => ({
+                  value: so.id,
+                  label: so.label,
+                }))}
+              />
             </div>
           </div>
 

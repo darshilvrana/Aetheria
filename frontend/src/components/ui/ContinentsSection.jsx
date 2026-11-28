@@ -19,8 +19,10 @@ import {
   Crown, 
   Search, 
   Building2,
-  Layers
+  Layers,
+  Landmark
 } from 'lucide-react';
+import { AetheriaSelect } from './AetheriaSelect.jsx';
 
 const WorldGlobeCanvas = lazy(() =>
   import('../3d/WorldGlobeCanvas.jsx').then((m) => ({ default: m.WorldGlobeCanvas }))
@@ -324,16 +326,17 @@ export function ContinentsSection() {
               </div>
 
               <div className="md:col-span-4">
-                <select
+                <AetheriaSelect
+                  ariaLabel="Filter kingdoms by government"
+                  icon={Landmark}
+                  variant="compact"
                   value={filterGov}
-                  onChange={(e) => setFilterGov(e.target.value)}
-                  className="w-full py-2 px-3 rounded-xl bg-void-950 border border-gray-800 text-xs text-gray-300 focus:outline-none focus:border-gold-500"
-                >
-                  <option value="all">All Governments (8 Types)</option>
-                  {governmentTypes.map((gov) => (
-                    <option key={gov} value={gov}>{gov}</option>
-                  ))}
-                </select>
+                  onChange={setFilterGov}
+                  options={[
+                    { value: 'all', label: 'All Governments', badge: '8 Types' },
+                    ...governmentTypes.map((gov) => ({ value: gov, label: gov })),
+                  ]}
+                />
               </div>
             </div>
 

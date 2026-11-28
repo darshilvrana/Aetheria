@@ -14,7 +14,11 @@ import {
   ChevronRight,
   Layers,
   Filter,
+  Globe,
+  Clock,
+  ArrowUpDown,
 } from 'lucide-react';
+import { AetheriaSelect } from '../components/ui/AetheriaSelect.jsx';
 import {
   ARTIFACTS_DATA,
   ARTIFACT_TIERS,
@@ -267,24 +271,29 @@ export function ReliquaryPage() {
             </div>
 
             <div className="flex items-center gap-2">
-              <select
-                value={sortBy}
-                onChange={(e) => {
-                  setSortBy(e.target.value);
-                  setPage(1);
-                }}
-                className="px-3.5 py-2.5 rounded-xl bg-void-950 border border-gray-800 text-xs font-mono text-gray-200 focus:outline-none focus:border-gold-500/60"
-              >
-                <option value="power-desc">Sort: Power High → Low</option>
-                <option value="power-asc">Sort: Power Low → High</option>
-                <option value="tier-asc">Sort: Tier 1 → Tier 8</option>
-                <option value="name-asc">Sort: Name A → Z</option>
-              </select>
+              <div className="min-w-[205px] flex-1 sm:flex-initial">
+                <AetheriaSelect
+                  ariaLabel="Sort artifacts"
+                  icon={ArrowUpDown}
+                  variant="emerald"
+                  value={sortBy}
+                  onChange={(val) => {
+                    setSortBy(val);
+                    setPage(1);
+                  }}
+                  options={[
+                    { value: 'power-desc', label: 'Sort: Power High → Low' },
+                    { value: 'power-asc', label: 'Sort: Power Low → High' },
+                    { value: 'tier-asc', label: 'Sort: Tier 1 → Tier 8' },
+                    { value: 'name-asc', label: 'Sort: Name A → Z' },
+                  ]}
+                />
+              </div>
 
               <button
                 type="button"
                 onClick={resetFilters}
-                className="px-3.5 py-2.5 rounded-xl bg-void-950 border border-gray-800 hover:border-gold-500/50 text-xs font-mono text-gray-400 hover:text-gold-300 cursor-pointer transition-colors"
+                className="px-3.5 py-2.5 rounded-xl bg-void-950 border border-gray-800 hover:border-gold-500/50 text-xs font-mono text-gray-400 hover:text-gold-300 cursor-pointer transition-colors shrink-0"
               >
                 Reset
               </button>
@@ -292,88 +301,105 @@ export function ReliquaryPage() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-xs font-mono">
-            <select
+            <AetheriaSelect
+              ariaLabel="Filter by weapon category"
+              icon={Sword}
+              variant="compact"
+              searchable
+              searchPlaceholder="Filter weapon category..."
               value={selectedCategory}
-              onChange={(e) => {
-                setSelectedCategory(e.target.value);
+              onChange={(val) => {
+                setSelectedCategory(val);
                 setPage(1);
               }}
-              className="px-3 py-2 rounded-lg bg-void-950 border border-gray-800 text-gray-200"
-            >
-              <option value="all">All 16 Weapon Categories</option>
-              {ARTIFACT_CATEGORIES.map((cat) => (
-                <option key={cat} value={cat}>
-                  {cat}
-                </option>
-              ))}
-            </select>
+              options={[
+                { value: 'all', label: 'All Weapon Categories', badge: `${ARTIFACT_CATEGORIES.length}` },
+                ...ARTIFACT_CATEGORIES.map((cat) => ({ value: cat, label: cat })),
+              ]}
+            />
 
-            <select
+            <AetheriaSelect
+              ariaLabel="Filter by continent"
+              icon={Globe}
+              variant="compact"
               value={selectedContinent}
-              onChange={(e) => {
-                setSelectedContinent(e.target.value);
+              onChange={(val) => {
+                setSelectedContinent(val);
                 setSelectedKingdom('all');
                 setPage(1);
               }}
-              className="px-3 py-2 rounded-lg bg-void-950 border border-gray-800 text-gray-200"
-            >
-              <option value="all">All 7 Continents</option>
-              {CONTINENTS_DATA.map((c) => (
-                <option key={c.id} value={c.id}>
-                  {c.name}
-                </option>
-              ))}
-            </select>
+              options={[
+                { value: 'all', label: 'All 7 Continents', badge: '7' },
+                ...CONTINENTS_DATA.map((c) => ({
+                  value: c.id,
+                  label: c.name,
+                  meta: c.title,
+                  color: c.accentGlow || c.color,
+                })),
+              ]}
+            />
 
-            <select
+            <AetheriaSelect
+              ariaLabel="Filter by kingdom"
+              icon={Crown}
+              variant="compact"
+              searchable
+              searchPlaceholder="Search forged kingdom..."
               value={selectedKingdom}
-              onChange={(e) => {
-                setSelectedKingdom(e.target.value);
+              onChange={(val) => {
+                setSelectedKingdom(val);
                 setPage(1);
               }}
-              className="px-3 py-2 rounded-lg bg-void-950 border border-gray-800 text-gray-200"
-            >
-              <option value="all">All 52 Kingdoms</option>
-              {KINGDOMS_DATA.filter(
-                (k) => selectedContinent === 'all' || k.continentId === selectedContinent
-              ).map((k) => (
-                <option key={k.id} value={k.id}>
-                  {k.name}
-                </option>
-              ))}
-            </select>
+              options={[
+                { value: 'all', label: 'All 52 Kingdoms', badge: '52' },
+                ...KINGDOMS_DATA.filter(
+                  (k) => selectedContinent === 'all' || k.continentId === selectedContinent
+                ).map((k) => ({
+                  value: k.id,
+                  label: k.name,
+                  meta: getContinentName(k.continentId),
+                })),
+              ]}
+            />
 
-            <select
+            <AetheriaSelect
+              ariaLabel="Filter by elemental rune"
+              icon={Sparkles}
+              variant="compact"
               value={selectedRune}
-              onChange={(e) => {
-                setSelectedRune(e.target.value);
+              onChange={(val) => {
+                setSelectedRune(val);
                 setPage(1);
               }}
-              className="px-3 py-2 rounded-lg bg-void-950 border border-gray-800 text-gray-200"
-            >
-              <option value="all">All Elemental Runes</option>
-              {RUNES_DATA.map((r) => (
-                <option key={r.id} value={r.id}>
-                  {r.glyph} {r.name}
-                </option>
-              ))}
-            </select>
+              options={[
+                { value: 'all', label: 'All Elemental Runes', badge: `${RUNES_DATA.length}` },
+                ...RUNES_DATA.map((r) => ({
+                  value: r.id,
+                  label: r.name,
+                  glyph: r.glyph,
+                  color: r.color,
+                })),
+              ]}
+            />
 
-            <select
+            <AetheriaSelect
+              ariaLabel="Filter by historical era"
+              icon={Clock}
+              variant="compact"
               value={selectedEra}
-              onChange={(e) => {
-                setSelectedEra(e.target.value);
+              onChange={(val) => {
+                setSelectedEra(val);
                 setPage(1);
               }}
-              className="px-3 py-2 rounded-lg bg-void-950 border border-gray-800 text-gray-200"
-            >
-              <option value="all">All Historical Eras</option>
-              {ERAS_DATA.filter((e) => !e.isFuture).map((e) => (
-                <option key={e.id} value={e.id}>
-                  {e.roman}: {e.name}
-                </option>
-              ))}
-            </select>
+              options={[
+                { value: 'all', label: 'All Historical Eras' },
+                ...ERAS_DATA.filter((e) => !e.isFuture).map((e) => ({
+                  value: e.id,
+                  label: e.name,
+                  badge: e.roman,
+                })),
+              ]}
+            />
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-gray-400 border-t border-gray-800/80 pt-3">

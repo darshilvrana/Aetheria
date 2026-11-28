@@ -612,3 +612,256 @@ html.perf-low .animate-bounce {
     animation: none !important;
   }
 }
+
+/* ============================================================================
+   Aetheria Custom Dropdown System (Dark: Obsidian/Gold & Light: White/Crimson)
+   ============================================================================ */
+.aetheria-select-trigger {
+  background: linear-gradient(180deg, rgba(11, 16, 28, 0.96) 0%, rgba(5, 8, 15, 0.98) 100%);
+  border: 1px solid rgba(245, 158, 11, 0.22);
+  color: #e2e8f0;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.aetheria-select-trigger:hover {
+  border-color: rgba(245, 158, 11, 0.5);
+  color: #ffffff;
+}
+
+.aetheria-select-trigger[data-open='true'],
+.aetheria-select-trigger:focus-visible {
+  border-color: rgba(245, 158, 11, 0.8);
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.16), 0 8px 24px rgba(0, 0, 0, 0.5);
+  outline: none;
+}
+
+.aetheria-select-trigger-emerald {
+  border-color: rgba(16, 185, 129, 0.28);
+  color: #6ee7b7;
+}
+
+.aetheria-select-trigger-emerald:hover,
+.aetheria-select-trigger-emerald[data-open='true'] {
+  border-color: rgba(16, 185, 129, 0.7);
+  color: #a7f3d0;
+}
+
+.aetheria-select-trigger-icon {
+  color: #f59e0b;
+}
+
+.aetheria-select-trigger-badge {
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  color: #fcd34d;
+}
+
+.aetheria-select-chevron {
+  color: #f59e0b;
+}
+
+.aetheria-select-panel {
+  background-color: #060913;
+  background-image: linear-gradient(180deg, #0a101e 0%, #050811 100%);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.92), 0 0 0 1px rgba(245, 158, 11, 0.12), 0 0 28px rgba(245, 158, 11, 0.12);
+}
+
+.aetheria-select-rim {
+  background: linear-gradient(90deg, transparent 0%, #f59e0b 50%, #10b981 85%, transparent 100%);
+}
+
+.aetheria-select-search-wrap {
+  border-color: rgba(31, 41, 55, 0.85);
+  background: rgba(5, 8, 16, 0.7);
+}
+
+.aetheria-select-search-icon {
+  color: #94a3b8;
+}
+
+.aetheria-select-search-input {
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(51, 65, 85, 0.7);
+  color: #f8fafc;
+}
+
+.aetheria-select-search-input:focus {
+  border-color: rgba(245, 158, 11, 0.7);
+}
+
+.aetheria-select-clear-btn {
+  color: #94a3b8;
+}
+
+.aetheria-select-clear-btn:hover {
+  color: #f8fafc;
+}
+
+.aetheria-select-count-chip {
+  background: rgba(245, 158, 11, 0.12);
+  color: #fbbf24;
+}
+
+.aetheria-select-option {
+  color: #cbd5e1;
+  border: 1px solid transparent;
+}
+
+.aetheria-select-option[data-highlighted='true'] {
+  background: rgba(245, 158, 11, 0.1);
+  border-color: rgba(245, 158, 11, 0.25);
+  color: #ffffff;
+}
+
+.aetheria-select-option[data-selected='true'] {
+  background: linear-gradient(90deg, rgba(245, 158, 11, 0.18) 0%, rgba(16, 185, 129, 0.08) 100%);
+  border-color: rgba(245, 158, 11, 0.48);
+  color: #fef3c7;
+}
+
+.aetheria-select-option-meta {
+  color: #94a3b8;
+}
+
+.aetheria-select-option-badge {
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(51, 65, 85, 0.8);
+  color: #cbd5e1;
+}
+
+.aetheria-select-option[data-selected='true'] .aetheria-select-option-badge {
+  background: rgba(245, 158, 11, 0.18);
+  border-color: rgba(245, 158, 11, 0.45);
+  color: #fcd34d;
+}
+
+.aetheria-select-glyph {
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.aetheria-select-check {
+  color: #fbbf24;
+}
+
+.aetheria-select-empty-text {
+  color: #94a3b8;
+}
+
+.aetheria-select-accent-text {
+  color: #fbbf24;
+}
+
+.aetheria-select-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.aetheria-select-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.aetheria-select-list::-webkit-scrollbar-thumb {
+  background: rgba(245, 158, 11, 0.32);
+  border: none !important;
+  border-radius: 9999px;
+}
+
+/* Light Mode Overrides for AetheriaSelect (Crisp White, Jet Black, Deep Crimson) */
+html.light .aetheria-select-trigger {
+  background: #ffffff !important;
+  border: 1px solid #d4d4d8 !important;
+  color: #111111 !important;
+  box-shadow: 0 2px 8px rgba(17, 17, 17, 0.05) !important;
+}
+
+html.light .aetheria-select-trigger:hover {
+  border-color: rgba(200, 16, 46, 0.55) !important;
+  background: #fffafb !important;
+}
+
+html.light .aetheria-select-trigger[data-open='true'],
+html.light .aetheria-select-trigger:focus-visible {
+  border-color: #c8102e !important;
+  box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.14), 0 8px 20px rgba(17, 17, 17, 0.08) !important;
+}
+
+html.light .aetheria-select-trigger-icon,
+html.light .aetheria-select-chevron,
+html.light .aetheria-select-check,
+html.light .aetheria-select-accent-text {
+  color: #c8102e !important;
+}
+
+html.light .aetheria-select-trigger-badge,
+html.light .aetheria-select-count-chip {
+  background: rgba(200, 16, 46, 0.08) !important;
+  border-color: rgba(200, 16, 46, 0.25) !important;
+  color: #c8102e !important;
+}
+
+html.light .aetheria-select-panel {
+  background: #ffffff !important;
+  border: 1px solid #d4d4d8 !important;
+  box-shadow: 0 22px 48px rgba(17, 17, 17, 0.16), 0 0 0 1px rgba(200, 16, 46, 0.08) !important;
+}
+
+html.light .aetheria-select-rim {
+  background: linear-gradient(90deg, transparent 0%, #c8102e 50%, #111111 88%, transparent 100%) !important;
+}
+
+html.light .aetheria-select-search-wrap {
+  background: #fafafa !important;
+  border-color: #e4e4e7 !important;
+}
+
+html.light .aetheria-select-search-icon {
+  color: #71717a !important;
+}
+
+html.light .aetheria-select-search-input {
+  background: #ffffff !important;
+  border: 1px solid #d4d4d8 !important;
+  color: #111111 !important;
+}
+
+html.light .aetheria-select-search-input:focus {
+  border-color: #c8102e !important;
+}
+
+html.light .aetheria-select-option {
+  color: #18181b !important;
+}
+
+html.light .aetheria-select-option[data-highlighted='true'] {
+  background: rgba(200, 16, 46, 0.06) !important;
+  border-color: rgba(200, 16, 46, 0.2) !important;
+  color: #111111 !important;
+}
+
+html.light .aetheria-select-option[data-selected='true'] {
+  background: linear-gradient(90deg, rgba(200, 16, 46, 0.12) 0%, rgba(200, 16, 46, 0.04) 100%) !important;
+  border-color: rgba(200, 16, 46, 0.45) !important;
+  color: #990d24 !important;
+}
+
+html.light .aetheria-select-option-meta,
+html.light .aetheria-select-empty-text {
+  color: #52525b !important;
+}
+
+html.light .aetheria-select-option-badge {
+  background: #f4f4f5 !important;
+  border: 1px solid #e4e4e7 !important;
+  color: #3f3f46 !important;
+}
+
+html.light .aetheria-select-option[data-selected='true'] .aetheria-select-option-badge {
+  background: rgba(200, 16, 46, 0.12) !important;
+  border-color: rgba(200, 16, 46, 0.35) !important;
+  color: #c8102e !important;
+}
+
+html.light .aetheria-select-list::-webkit-scrollbar-thumb {
+  background: rgba(200, 16, 46, 0.28) !important;
+}

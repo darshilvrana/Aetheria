@@ -13,6 +13,7 @@ import { HISTORICAL_EXISTENCE_RECORDS } from '../../data/legendaryRosters.js';
 import { useLoreContext } from '../../context/LoreContext.jsx';
 import { useAudioContext } from '../../context/AudioContext.jsx';
 import { usePerformance } from '../../context/PerformanceContext.jsx';
+import { AetheriaSelect } from './AetheriaSelect.jsx';
 import {
   Flame,
   Crown,
@@ -388,54 +389,70 @@ export function TimelineSection() {
               <label className="text-[10px] font-mono text-gray-500 uppercase block mb-1 flex items-center gap-1">
                 <Filter className="w-3 h-3" /> Filter by Continent (7 Realms)
               </label>
-              <select
+              <AetheriaSelect
+                ariaLabel="Filter timeline by continent"
+                icon={Globe}
+                variant="compact"
                 value={continentFilter}
-                onChange={(e) => setContinentFilter(e.target.value)}
-                className="w-full px-3 py-2 rounded-xl bg-void-950 border border-gray-800 text-xs text-gray-200 focus:outline-none focus:border-gold-500"
-              >
-                <option value="all">All 7 Continents</option>
-                {CONTINENTS_DATA.map((c) => (
-                  <option key={c.id} value={c.id}>
-                    {c.name} ({c.title})
-                  </option>
-                ))}
-              </select>
+                onChange={setContinentFilter}
+                options={[
+                  { value: 'all', label: 'All 7 Continents', badge: '7' },
+                  ...CONTINENTS_DATA.map((c) => ({
+                    value: c.id,
+                    label: c.name,
+                    meta: c.title,
+                    color: c.accentGlow || c.color,
+                  })),
+                ]}
+              />
             </div>
 
             <div className="md:col-span-4">
               <label className="text-[10px] font-mono text-gray-500 uppercase block mb-1">
                 Filter by Kingdom (52 Realms)
               </label>
-              <select
+              <AetheriaSelect
+                ariaLabel="Filter timeline by kingdom"
+                icon={Crown}
+                variant="compact"
+                searchable
+                searchPlaceholder="Search 52 kingdoms..."
                 value={kingdomFilter}
-                onChange={(e) => setKingdomFilter(e.target.value)}
-                className="w-full px-3 py-2 rounded-xl bg-void-950 border border-gray-800 text-xs text-gray-200 focus:outline-none focus:border-gold-500"
-              >
-                <option value="all">All 52 Sovereign Kingdoms</option>
-                {KINGDOMS_DATA.map((k) => (
-                  <option key={k.id} value={k.id}>
-                    {k.name} ({getContinentName(k.continentId)})
-                  </option>
-                ))}
-              </select>
+                onChange={setKingdomFilter}
+                options={[
+                  { value: 'all', label: 'All 52 Sovereign Kingdoms', badge: '52' },
+                  ...KINGDOMS_DATA.map((k) => ({
+                    value: k.id,
+                    label: k.name,
+                    meta: getContinentName(k.continentId),
+                  })),
+                ]}
+              />
             </div>
 
             <div className="md:col-span-4">
               <label className="text-[10px] font-mono text-gray-500 uppercase block mb-1">
                 Historical Certainty / Epistemic Status
               </label>
-              <select
+              <AetheriaSelect
+                ariaLabel="Filter timeline by epistemic verification status"
+                icon={ShieldAlert}
+                variant="compact"
                 value={verificationFilter}
-                onChange={(e) => setVerificationFilter(e.target.value)}
-                className="w-full px-3 py-2 rounded-xl bg-void-950 border border-gray-800 text-xs text-gray-200 focus:outline-none focus:border-gold-500"
-              >
-                <option value="all">All Verification Types (Confirmed / Disputed / Legendary / Prophetic)</option>
-                {Object.values(HISTORICAL_VERIFICATION_META).map((meta) => (
-                  <option key={meta.id} value={meta.id}>
-                    {meta.label}
-                  </option>
-                ))}
-              </select>
+                onChange={setVerificationFilter}
+                options={[
+                  {
+                    value: 'all',
+                    label: 'All Verification Types',
+                    meta: 'Confirmed / Disputed / Legendary / Prophetic',
+                  },
+                  ...Object.values(HISTORICAL_VERIFICATION_META).map((meta) => ({
+                    value: meta.id,
+                    label: meta.label,
+                    color: meta.color,
+                  })),
+                ]}
+              />
             </div>
           </div>
         </div>

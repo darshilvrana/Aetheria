@@ -14,6 +14,7 @@ import {
 import { useAuth } from '../context/AuthContext.jsx';
 import { apiClient } from '../services/api.js';
 import { VOLUME_ONE_ROADMAP } from '../data/novel/roadmap.js';
+import { AetheriaSelect } from '../components/ui/AetheriaSelect.jsx';
 
 function countWordsFromText(text) {
   return String(text || '')
@@ -384,31 +385,36 @@ export function AdminChaptersPage() {
               </div>
               <div>
                 <label className="block text-[10.5px] font-mono uppercase text-gray-400 mb-1">Publication Status</label>
-                <select
+                <AetheriaSelect
+                  ariaLabel="Publication Status"
+                  variant="compact"
                   value={form.status}
-                  onChange={(e) => setForm((p) => ({ ...p, status: e.target.value }))}
-                  className="w-full rounded-lg bg-void-950 border border-gray-800 px-3 py-2 text-xs font-mono text-white"
-                >
-                  <option value="draft">Draft (Any length)</option>
-                  <option value="published">Published (3,000+ words enforced)</option>
-                </select>
+                  onChange={(val) => setForm((p) => ({ ...p, status: val }))}
+                  options={[
+                    { value: 'draft', label: 'Draft', meta: 'Any length allowed' },
+                    { value: 'published', label: 'Published', meta: '3,000+ words enforced' },
+                  ]}
+                />
               </div>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
                 <label className="block text-[10.5px] font-mono uppercase text-gray-400 mb-1">Story Arc</label>
-                <select
+                <AetheriaSelect
+                  ariaLabel="Story Arc"
+                  icon={BookOpen}
+                  variant="compact"
+                  searchable
+                  searchPlaceholder="Search Volume I arc..."
                   value={form.arcId}
-                  onChange={(e) => handleSelectArc(e.target.value)}
-                  className="w-full rounded-lg bg-void-950 border border-gray-800 px-3 py-2 text-xs font-mono text-white"
-                >
-                  {VOLUME_ONE_ROADMAP.map((arc) => (
-                    <option key={arc.id} value={arc.id}>
-                      {arc.roman}: {arc.title} ({arc.chapterRange})
-                    </option>
-                  ))}
-                </select>
+                  onChange={handleSelectArc}
+                  options={VOLUME_ONE_ROADMAP.map((arc) => ({
+                    value: arc.id,
+                    label: `${arc.roman}: ${arc.title}`,
+                    badge: arc.chapterRange,
+                  }))}
+                />
               </div>
               <div>
                 <label className="block text-[10.5px] font-mono uppercase text-gray-400 mb-1">Protagonist Level</label>

@@ -12,8 +12,12 @@ import { useAudioContext } from '../context/AudioContext.jsx';
 import { 
   Crown, 
   Search, 
-  ChevronRight
+  ChevronRight,
+  Globe,
+  Landmark,
+  Shield
 } from 'lucide-react';
+import { AetheriaSelect } from '../components/ui/AetheriaSelect.jsx';
 
 const LEADER_BY_ID = new Map(LEADERS_DATA.map((l) => [l.id, l]));
 const GOVERNMENT_TYPES = [
@@ -112,45 +116,53 @@ export function KingdomsPage() {
 
             {/* Continent Filter */}
             <div className="md:col-span-3">
-              <select
+              <AetheriaSelect
+                ariaLabel="Filter kingdoms by continent"
+                icon={Globe}
                 value={selectedContinent}
-                onChange={(e) => setSelectedContinent(e.target.value)}
-                className="w-full py-2.5 px-3 rounded-xl bg-void-950 border border-gray-800 text-xs text-gray-300 focus:outline-none focus:border-gold-500"
-              >
-                <option value="all">All 7 Continents</option>
-                {CONTINENTS_DATA.map((c) => (
-                  <option key={c.id} value={c.id}>{c.name} ({c.kingdomsCount || 8} Kingdoms)</option>
-                ))}
-              </select>
+                onChange={setSelectedContinent}
+                options={[
+                  { value: 'all', label: 'All 7 Continents', badge: '52' },
+                  ...CONTINENTS_DATA.map((c) => ({
+                    value: c.id,
+                    label: c.name,
+                    meta: c.title,
+                    badge: `${c.kingdomsCount || 8} Realms`,
+                    color: c.accentGlow || c.color,
+                  })),
+                ]}
+              />
             </div>
 
             {/* Government Type Filter */}
             <div className="md:col-span-3">
-              <select
+              <AetheriaSelect
+                ariaLabel="Filter kingdoms by government type"
+                icon={Landmark}
                 value={selectedGov}
-                onChange={(e) => setSelectedGov(e.target.value)}
-                className="w-full py-2.5 px-3 rounded-xl bg-void-950 border border-gray-800 text-xs text-gray-300 focus:outline-none focus:border-gold-500"
-              >
-                <option value="all">All Governments (8 Types)</option>
-                {GOVERNMENT_TYPES.map((gov) => (
-                  <option key={gov} value={gov}>{gov}</option>
-                ))}
-              </select>
+                onChange={setSelectedGov}
+                options={[
+                  { value: 'all', label: 'All Governments', badge: '8 Types' },
+                  ...GOVERNMENT_TYPES.map((gov) => ({ value: gov, label: gov })),
+                ]}
+              />
             </div>
 
             {/* Roster & Power Filter */}
             <div className="md:col-span-2">
-              <select
+              <AetheriaSelect
+                ariaLabel="Filter kingdoms by roster status"
+                icon={Shield}
                 value={selectedPowerFilter}
-                onChange={(e) => setSelectedPowerFilter(e.target.value)}
-                className="w-full py-2.5 px-3 rounded-xl bg-void-950 border border-gray-800 text-xs text-gray-300 focus:outline-none focus:border-gold-500"
-              >
-                <option value="all">All Rosters</option>
-                <option value="has-legend">Has Legend (7)</option>
-                <option value="missing-lore">Awaits Lore (45)</option>
-                <option value="legendary-ruler">Ruler Lv 90–100</option>
-                <option value="dormant-ruler">Dormant Ruler</option>
-              </select>
+                onChange={setSelectedPowerFilter}
+                options={[
+                  { value: 'all', label: 'All Rosters', badge: '52' },
+                  { value: 'has-legend', label: 'Has Legend', badge: '7' },
+                  { value: 'missing-lore', label: 'Awaits Lore', badge: '45' },
+                  { value: 'legendary-ruler', label: 'Ruler Lv 90–100' },
+                  { value: 'dormant-ruler', label: 'Dormant Ruler' },
+                ]}
+              />
             </div>
           </div>
         </div>
