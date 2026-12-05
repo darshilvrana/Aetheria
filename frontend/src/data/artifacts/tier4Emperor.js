@@ -58,7 +58,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -70,7 +69,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "415 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Symbiotic Iron-Oak, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Silveth-Aer, Mother of World-Trees fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-36",
@@ -142,7 +149,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "c. 3,257 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using White Marble Brass, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vesper-Sol the Twin-Crowned Chimera fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-10",
@@ -214,7 +229,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "1465 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Obsidian-Tempered Iron, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Brynhild the Basalt Valkyrie fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-45",
@@ -274,7 +297,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -286,7 +308,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "c. 3,563 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Symbiotic Iron-Oak, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Elder Thornback, The Moss Colossus fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-19",
@@ -346,7 +376,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -359,7 +388,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "1022 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Mute-Matte Slate Alloy, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Valkor of the Velvet Mirage fulfilling Magical Staffs and Wands mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-54",
@@ -431,7 +468,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "c. 1,607 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Obsidian-Tempered Iron, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Marshal Kane of the Black Powder fulfilling Magical Staffs and Wands mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-28",
@@ -491,7 +536,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -503,7 +547,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "668 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using White Marble Brass, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for General Cassius Dawnbreaker fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-emp-garin-lenses",
@@ -564,7 +616,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -597,7 +648,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "1458 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Star-Clarity Optical Quartz & Silvered Lead-Crystal, quenched and tuned with Lux-Sol Optical Refraction stabilizing lattices.",
+    "intendedWielder": "Commissioned for Master Garin fulfilling Rune Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Brittle under sudden thermal shock without pre-heating cycles. Sustained operation imposes Passive optical channeling upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-2",
@@ -669,7 +728,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "c. 1,728 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Obsidian-Tempered Iron, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Malakor-Rex, The Obsidian Wyrm-Father fulfilling Spears and Polearms mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-37",
@@ -729,7 +796,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -741,7 +807,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "1468 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Deep-Vein Frost-Iron, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ymir-Vane the Frost-Titan fulfilling Spears and Polearms mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-11",
@@ -813,7 +887,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "c. 2,204 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Stratospheric Aluminum-Bronze, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Tempest-Behemoth \"Oculus Rex\" fulfilling Armour and Protective Equipment mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-46",
@@ -873,7 +955,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -885,7 +966,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "1200 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Bioluminescent Resin, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vesper-Vine, The Silent Strangler fulfilling Armour and Protective Equipment mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-vir-11",
@@ -958,7 +1047,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 6,525 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Living Iron-Oak & Mineralized Amber, quenched and tuned with Lux-Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for Aurelia Amber-Wing fulfilling Swords and Blades mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-20",
@@ -1030,7 +1127,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "c. 1,610 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using High-Altitude White Electrum, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Arch-Scribe Thoth of Halo Monoliths fulfilling Bows and Ranged Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-29",
@@ -1102,7 +1207,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "c. 2,877 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Deep-Vein Frost-Iron, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Boreas the White-Beard Wyrm fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-3",
@@ -1174,7 +1287,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "c. 2,447 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Stratospheric Aluminum-Bronze, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sovereign-Wing Seraphael of Altair fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-hid-1",
@@ -1249,7 +1370,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "c. 9,400 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Void-Tempered Basalt & Cold Shadow-Silver, quenched and tuned with Umbra-Void stabilizing lattices.",
+    "intendedWielder": "Commissioned for The Primordial Void Leviathan fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Centuries of deep slumber; sluggish reaction speed upon awakening Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Abyssal Void Gate Forbidden Lock-Vaults following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-4-38",
@@ -1309,7 +1438,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -1321,7 +1449,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "c. 2,367 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Bioluminescent Resin, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Mycelior the Deep-Mind fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-kael-11",
@@ -1381,7 +1517,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Sealed",
@@ -1393,7 +1528,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "c. 909 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone, quenched and tuned with Cryo-Umbra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Morvenna the Frost-Bitten Hag fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Frostspire Geothermal Dreadnought Anvils following continental containment audits; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-4-12",
@@ -1466,7 +1609,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "c. 3,197 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Subterranean Onyx, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Shadow-Cantor Lirien fulfilling Magical Staffs and Wands mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-aeth-12",
@@ -1528,7 +1679,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Dormant",
@@ -1540,7 +1690,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "c. 839 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Starlight Bronze & Monolithic Null-Quartz, quenched and tuned with Lux-Umbra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Herald Vesper-Lux fulfilling Magical Staffs and Wands mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-47",
@@ -1612,7 +1770,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "c. 1,851 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Smokeless Copper Brass, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Magma-Wraith Vaelor fulfilling Magical Staffs and Wands mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-sol-11",
@@ -1686,7 +1852,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 6,706 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Manifested Elemental & Transcendent Essence, quenched and tuned with Ignis stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vesper-Sol the Twin-Crowned Chimera fulfilling Armour and Protective Equipment mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-4-21",
@@ -1758,7 +1932,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "c. 2,329 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Gilded Auric Bronze, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Magister Orin the Coin-Wraith fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-ash-11",
@@ -1817,8 +1999,8 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "ashenfell"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Sealed",
     "firstAppearanceChapterId": null,
@@ -1829,7 +2011,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "710 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Manifested Elemental & Transcendent Essence, quenched and tuned with Ignis-Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Khor-Drak, The Sunken Slag-Fiend fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Vulcanus Blast Citadels & Crucible Ring following continental containment audits; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-4-30",
@@ -1901,7 +2091,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "c. 1,819 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Geothermal Basalt Steel, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Saint-Seeress Astrid of the Boreal Auroras fulfilling Spears and Polearms mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-4",
@@ -1961,7 +2159,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -1974,7 +2171,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "324 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Subterranean Onyx, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Malphasia, Mother of Black Alchemy fulfilling Armour and Protective Equipment mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-nad-11",
@@ -2033,7 +2238,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Sealed",
@@ -2045,7 +2249,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "c. 3,243 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Spin-Spun Wind-Alloy & Hollow Brass, quenched and tuned with Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for Wind-Walker Lyra the Cloud-Bound fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Aero-Nadir Admiralty Cloud-Shipyards following continental containment audits; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-4-39",
@@ -2117,7 +2329,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "c. 1,648 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Smokeless Copper Brass, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vulcanus Prime, The Cinder Emperor fulfilling Armour and Protective Equipment mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-13",
@@ -2177,7 +2397,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2189,7 +2408,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "296 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Gilded Auric Bronze, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for The First Sun Arch-Ascendant fulfilling Bows and Ranged Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-48",
@@ -2261,7 +2488,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "c. 3,460 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Wyrm-Scale Composite, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Wind-Walker Lyra the Cloud-Bound fulfilling Bows and Ranged Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-22",
@@ -2321,7 +2556,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2333,7 +2567,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "748 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Geothermal Basalt Steel, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Admiral Leif the Horizon-Breaker fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-31",
@@ -2393,7 +2635,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2405,7 +2646,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "420 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Mineralized Vine-Steel, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Chimera-Prime Synthesis IX fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-hid-2",
@@ -2481,7 +2730,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 8,900 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Sun-Tempered Auric Steel & Solar Quartz, quenched and tuned with Lux-Sol stabilizing lattices.",
+    "intendedWielder": "Commissioned for The First Sun Arch-Ascendant fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound to the planetary solar cycle; severely weakened during solar eclipses Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-5",
@@ -2553,7 +2810,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 2,985 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Pre-Genesis Primordial Axiom Repository using Star-Iron Bronze, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for First Arbiter Solon the Fair fulfilling Magical Staffs and Wands mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-40",
@@ -2625,7 +2890,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "958 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Wyrm-Scale Composite, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Arch-Skywright Iskandar Al-Nadir fulfilling Magical Staffs and Wands mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-14",
@@ -2697,7 +2970,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "c. 1,759 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Solar Quartz Inlay, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Aurelius Sol-Invictus fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-vir-10",
@@ -2757,7 +3038,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Dormant",
@@ -2769,7 +3049,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "c. 894 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber, quenched and tuned with Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Goliath of the Root-Gate fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-49",
@@ -2829,7 +3117,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -2842,7 +3129,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "1401 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Abyssal Void-Ore, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for The Primordial Void Leviathan fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-umb-11",
@@ -2904,7 +3199,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -2916,7 +3210,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "c. 2,094 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Void-Tempered Basalt & Cold Shadow-Silver, quenched and tuned with Umbra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Shadow-Cantor Lirien fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-23",
@@ -2976,7 +3278,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2988,7 +3289,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "c. 3,767 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Mineralized Vine-Steel, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Goliath of the Root-Gate fulfilling Spears and Polearms mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-32",
@@ -3060,7 +3369,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "c. 3,531 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Caldera Slag-Bronze, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Automaton Colossus \"Brimstone-Zero\" fulfilling Armour and Protective Equipment mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-kael-10",
@@ -3131,7 +3448,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 6,378 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Manifested Elemental & Transcendent Essence, quenched and tuned with Cryo-Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Kaelen-Vorr, The Shattered Ice-Golem fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-6",
@@ -3203,7 +3528,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "c. 1,992 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Solar Quartz Inlay, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Valeria Ash-Crown fulfilling Bows and Ranged Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-41",
@@ -3276,7 +3609,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "c. 3,289 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Abyssal Void-Ore, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for First Mask \"Zero\", The Unseen Emperor fulfilling Bows and Ranged Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-15",
@@ -3348,7 +3689,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "c. 2,478 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Scrimshaw Leviathan Ivory, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Jarl Haldor World-Splitter fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-ash-10",
@@ -3418,7 +3767,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 5,001 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Manifested Elemental & Transcendent Essence, quenched and tuned with Ignis stabilizing lattices.",
+    "intendedWielder": "Commissioned for Magma-Wraith Vaelor fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-50",
@@ -3490,7 +3847,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "c. 1,333 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Translucent Null-Quartz, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Construct-Judge \"Sanctum Alpha\" fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-24",
@@ -3562,7 +3927,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "c. 1,336 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Caldera Slag-Bronze, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Khor-Drak, The Sunken Slag-Fiend fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-aeth-11",
@@ -3626,7 +3999,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "nadirah"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -3638,7 +4010,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "c. 2,996 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Starlight Bronze & Monolithic Null-Quartz, quenched and tuned with Lux-Ignis stabilizing lattices.",
+    "intendedWielder": "Commissioned for Pilgrim Icarus of Fallen Stars fulfilling Spears and Polearms mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-nad-10",
@@ -3708,7 +4088,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 6,662 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Manifested Elemental & Transcendent Essence, quenched and tuned with Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for Tempest-Behemoth \"Oculus Rex\" fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-33",
@@ -3780,7 +4168,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "c. 2,812 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Hollow Titanium-Brass, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Matron Sylphina Trade-Wind fulfilling Magical Staffs and Wands mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-7",
@@ -3840,7 +4236,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3852,7 +4247,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "203 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Scrimshaw Leviathan Ivory, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Kael-Thas of the Iron Anvil fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-42",
@@ -3924,7 +4327,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 2,296 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Translucent Null-Quartz, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Celestia Prime, The Starlight Weaver fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-16",
@@ -3984,7 +4395,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3996,7 +4406,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "901 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Petrified Heartwood, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Dryad-Matron Alura Mossvein fulfilling Spears and Polearms mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-51",
@@ -4068,7 +4486,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "c. 3,764 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Sun-Bleached Ironwood, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Lady Theodora of the White Prism fulfilling Spears and Polearms mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-sol-8",
@@ -4131,8 +4557,8 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": null,
@@ -4143,7 +4569,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "1126 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz, quenched and tuned with Terra-Lux stabilizing lattices.",
+    "intendedWielder": "Commissioned for Magister Orin the Coin-Wraith fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-25",
@@ -4215,7 +4649,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "385 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Hollow Titanium-Brass, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Zephyros the Cloud-Sovereign Wyrm fulfilling Armour and Protective Equipment mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-vir-9",
@@ -4275,8 +4717,8 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": null,
@@ -4287,7 +4729,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "958 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber, quenched and tuned with Umbra-Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vesper-Vine, The Silent Strangler fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-34",
@@ -4347,7 +4797,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -4360,7 +4809,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "1105 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Quenched Dusk-Silver, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sable of the Inverted Spire fulfilling Bows and Ranged Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-8",
@@ -4420,7 +4877,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4432,7 +4888,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "c. 3,714 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Petrified Heartwood, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Corsair-Druidess Morgana Tide-Root fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-umb-10",
@@ -4504,7 +4968,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 4,663 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Manifested Elemental & Transcendent Essence, quenched and tuned with Umbra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Kaelgor the Deep-Sea Drill Serpent fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-43",
@@ -4564,7 +5036,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4576,7 +5047,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "837 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Bleached Ironwood, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Saintess Helena Mercy-Tear fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-17",
@@ -4648,7 +5127,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "c. 1,040 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Vulcanite Cast Steel, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Hephaestus-VII, The Living Anvil fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-52",
@@ -4708,7 +5195,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4720,7 +5206,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "1041 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Quenched Glacier Alloy, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Valkyrie Sigrun of the Eternal Storm fulfilling Elemental Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-kael-9",
@@ -4786,8 +5280,8 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Dormant",
     "firstAppearanceChapterId": null,
@@ -4798,7 +5292,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "724 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Sub-Zero Frost-Iron & Leviathan Bone, quenched and tuned with Cryo-Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for Admiral Leif the Horizon-Breaker fulfilling Swords and Blades mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-26",
@@ -4871,7 +5373,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "c. 2,774 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Quenched Dusk-Silver, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Nyx-Eternum, The Sleepless Abyss fulfilling Magical Staffs and Wands mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-ash-9",
@@ -4933,8 +5443,8 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": null,
@@ -4945,7 +5455,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "1415 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag, quenched and tuned with Ignis stabilizing lattices.",
+    "intendedWielder": "Commissioned for Brynhild the Basalt Valkyrie fulfilling Shields and Defensive Relics mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-35",
@@ -5017,7 +5535,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 826 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Refractive Prism Glass, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Saintess Lumina of the Unseen Pillar fulfilling Royal Regalia mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-9",
@@ -5089,7 +5615,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "c. 1,283 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Cast Steel, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Pyro-Saint Marcus Salt-Burner fulfilling Spears and Polearms mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-aeth-10",
@@ -5153,8 +5687,8 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": null,
@@ -5165,7 +5699,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "607 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Starlight Bronze & Monolithic Null-Quartz, quenched and tuned with Lux-Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Construct-Judge \"Sanctum Alpha\" fulfilling Spears and Polearms mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-44",
@@ -5237,7 +5779,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "c. 1,132 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Quenched Glacier Alloy, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Warden Ulfhednar Fenris-Bane fulfilling Spears and Polearms mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-18",
@@ -5309,7 +5859,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "c. 2,033 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Storm-Glass Crystal, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vayu-Raja, The Stratospheric Hermit fulfilling Armour and Protective Equipment mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-53",
@@ -5369,7 +5927,6 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5381,7 +5938,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "c. 2,052 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Symbiotic Iron-Oak, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Arch-Ranger Lycanthrope Vorn fulfilling Armour and Protective Equipment mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-hid-nad",
@@ -5457,7 +6022,15 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 5,913 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Manifested Elemental & Transcendent Essence, quenched and tuned with Zephyr-Aero stabilizing lattices.",
+    "intendedWielder": "Commissioned for Zephyros the Cloud-Sovereign Wyrm fulfilling Magical Staffs and Wands mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot descend below cloud-deck altitude without suffering terrestrial compression Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-4-27",
@@ -5529,6 +6102,14 @@ export const TIER_4_EMPEROR_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 3,493 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Refractive Prism Glass, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ouroboros the World-Eater fulfilling Bows and Ranged Weapons mandates within Emperor-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Emperor-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   }
 ];

@@ -183,6 +183,42 @@ export function ContinentsSection() {
                   </div>
                 </div>
 
+                {/* Expanded Continent Lore: Origins, Ancient Civilizations, Extinct Species & Landmarks */}
+                {selectedContinent.historicalOrigin && (
+                  <div className="mb-6 p-4 rounded-xl bg-void-900/70 border border-gray-800 space-y-2.5 text-xs">
+                    <div>
+                      <span className="text-[10px] font-mono text-gold-400 uppercase font-bold block mb-0.5">
+                        Geological &amp; Historical Origin
+                      </span>
+                      <p className="text-gray-300 font-sans leading-relaxed">{selectedContinent.historicalOrigin}</p>
+                    </div>
+                    {selectedContinent.ancientCivilizations?.length > 0 && (
+                      <div>
+                        <span className="text-[10px] font-mono text-emerald-400 uppercase font-bold block">
+                          Ancient Civilizations
+                        </span>
+                        <p className="text-gray-300 font-sans">{selectedContinent.ancientCivilizations.join(' • ')}</p>
+                      </div>
+                    )}
+                    {selectedContinent.extinctSpecies?.length > 0 && (
+                      <div>
+                        <span className="text-[10px] font-mono text-rose-400 uppercase font-bold block">
+                          Extinct &amp; Prehistoric Fauna
+                        </span>
+                        <p className="text-gray-300 font-sans">{selectedContinent.extinctSpecies.join(' • ')}</p>
+                      </div>
+                    )}
+                    {selectedContinent.landmarksAndRuins?.length > 0 && (
+                      <div>
+                        <span className="text-[10px] font-mono text-sky-400 uppercase font-bold block">
+                          Key Landmarks, Armories &amp; Ruins
+                        </span>
+                        <p className="text-gray-300 font-sans">{selectedContinent.landmarksAndRuins.join(' • ')}</p>
+                      </div>
+                    )}
+                  </div>
+                )}
+
                 {/* Actions: View Kingdoms & View Empire */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <button

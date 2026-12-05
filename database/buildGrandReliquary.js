@@ -195,7 +195,12 @@ function registerArtifact(spec) {
     historicalSignificance: spec.historicalSignificance,
     associatedKingdomIds: [...new Set((spec.associatedKingdomIds || []).filter((kid) => kingdomById.has(kid)))],
     associatedContinentIds: continents.length > 0 ? continents : [primaryCont],
-    importantBattleIds: [...new Set((spec.importantBattleIds || cMeta.warIds).filter(Boolean))],
+    importantBattleIds: [...new Set((spec.importantBattleIds || cMeta.warIds).filter((wid) => {
+      if (!wid) return false;
+      const ord = { primordial: 1, empire: 2, rune: 3, ascension: 4 };
+      const wEra = wid === 'war-primordial-elemental' ? 'primordial' : (wid === 'war-first-era-schism' || wid === 'war-three-thrones') ? 'empire' : 'rune';
+      return ord[wEra] >= (ord[eraId] || 3);
+    }))],
     conditionStatus: spec.conditionStatus || 'Active',
     firstAppearanceChapterId,
     chapterIds,

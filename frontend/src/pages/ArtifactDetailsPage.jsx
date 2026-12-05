@@ -67,6 +67,7 @@ export function ArtifactDetailsPage() {
   }
 
   const tier = localDossier?.tier;
+  const armory = localDossier?.armory;
   const originalOwner = localDossier?.originalOwner;
   const currentOwner = localDossier?.currentOwner;
   const kingdoms = localDossier?.kingdoms || [];
@@ -125,7 +126,7 @@ export function ArtifactDetailsPage() {
             {artifact.appearance}
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-4 border-t border-gray-800 text-xs">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-4 border-t border-gray-800 text-xs">
             <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
               <span className="text-[10px] font-mono uppercase text-gray-500 block">Material Composition</span>
               <div className="text-gray-200 font-sans">{artifact.materialComposition}</div>
@@ -135,7 +136,16 @@ export function ArtifactDetailsPage() {
               <div className="text-gray-200 font-sans">{artifact.creator} • {artifact.origin}</div>
             </div>
             <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
-              <span className="text-[10px] font-mono uppercase text-gray-500 block">Historical Period</span>
+              <span className="text-[10px] font-mono uppercase text-gray-500 block">Creation Date</span>
+              <div className="text-emerald-300 font-mono font-bold">
+                {artifact.creationDate || 'Era Record'}
+              </div>
+              {artifact.creationDateType && (
+                <div className="text-[10px] font-mono text-gray-400">{artifact.creationDateType}</div>
+              )}
+            </div>
+            <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
+              <span className="text-[10px] font-mono uppercase text-gray-500 block">Historical Era</span>
               <div className="text-gold-300 font-mono">{artifact.historicalPeriod}</div>
             </div>
           </div>
@@ -175,22 +185,50 @@ export function ArtifactDetailsPage() {
                 </div>
               </div>
 
-              <div className="p-4 rounded-xl bg-void-950 border border-rose-500/30 space-y-1.5 text-xs">
+              <div className="p-4 rounded-xl bg-void-950 border border-rose-500/30 space-y-2 text-xs">
                 <span className="text-[10px] font-mono uppercase text-rose-400 font-bold flex items-center gap-1.5">
-                  <AlertTriangle className="w-3.5 h-3.5" /> Limitations &amp; Weaknesses
+                  <AlertTriangle className="w-3.5 h-3.5" /> Limitations, Weaknesses &amp; Drawbacks
                 </span>
                 <p className="text-gray-300 font-sans leading-relaxed">{artifact.limitationsAndWeaknesses}</p>
+                {artifact.drawbacksAndCosts && (
+                  <p className="text-amber-300/90 font-sans leading-relaxed pt-1 border-t border-rose-500/20">
+                    <strong>Cost / Containment Note:</strong> {artifact.drawbacksAndCosts}
+                  </p>
+                )}
               </div>
             </div>
 
             {/* Ownership History & Historical Significance */}
             <div className="p-6 rounded-2xl bg-void-900 border border-gray-800 space-y-4">
               <h2 className="font-serif text-xl font-bold text-white flex items-center gap-2">
-                <History className="w-5 h-5 text-gold-400" /> Historical Significance &amp; Ownership Chronicle
+                <History className="w-5 h-5 text-gold-400" /> Forging Provenance &amp; Ownership Chronicle
               </h2>
               <p className="text-xs sm:text-sm text-gray-300 font-sans leading-relaxed">
                 {artifact.historicalSignificance}
               </p>
+
+              {(artifact.creationProcess || artifact.intendedWielder || artifact.restorationOrSealingHistory) && (
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                  {artifact.creationProcess && (
+                    <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1 sm:col-span-2">
+                      <span className="text-[10px] font-mono uppercase text-gold-400 font-bold block">Manufacturing Process</span>
+                      <p className="text-gray-300 font-sans leading-relaxed">{artifact.creationProcess}</p>
+                    </div>
+                  )}
+                  {artifact.intendedWielder && (
+                    <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
+                      <span className="text-[10px] font-mono uppercase text-emerald-400 font-bold block">Intended Wielder &amp; Mandate</span>
+                      <p className="text-gray-300 font-sans leading-relaxed">{artifact.intendedWielder}</p>
+                    </div>
+                  )}
+                  {artifact.restorationOrSealingHistory && (
+                    <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
+                      <span className="text-[10px] font-mono uppercase text-sky-400 font-bold block">Sealing &amp; Restoration Record</span>
+                      <p className="text-gray-300 font-sans leading-relaxed">{artifact.restorationOrSealingHistory}</p>
+                    </div>
+                  )}
+                </div>
+              )}
 
               <div className="space-y-2.5 pt-2">
                 {(artifact.ownershipHistory || []).map((entry, idx) => (
@@ -276,6 +314,23 @@ export function ArtifactDetailsPage() {
                     <MapPin className="w-3.5 h-3.5 text-amber-400 shrink-0" /> {artifact.currentLocation}
                   </span>
                 </div>
+                {armory && (
+                  <div className="pt-2 border-t border-gray-800/80 space-y-1">
+                    <span className="text-[10px] font-mono uppercase text-amber-400 font-bold block">
+                      {armory.category}
+                    </span>
+                    <Link
+                      to={`/reliquary?armory=${armory.id}`}
+                      onClick={playClick}
+                      className="text-gold-300 font-serif font-bold hover:underline block"
+                    >
+                      {armory.name} →
+                    </Link>
+                    <p className="text-[11px] text-gray-400 font-sans leading-snug">
+                      Founded {armory.foundedDate} • {armory.forgingCivilization}
+                    </p>
+                  </div>
+                )}
               </div>
             </div>
 

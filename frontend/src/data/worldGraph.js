@@ -19,6 +19,13 @@ import { getKingdomLegendaryRoster, getGlobalLeaderRankMap, HISTORICAL_EXISTENCE
 import { CANONICAL_PLAYER_RANKS } from './playerProgression.js';
 import { enrichKingdomRecord, enrichLeaderRecord } from './canonEnrichment.js';
 import {
+  ARMORIES_DATA,
+  ARMORIES_BY_ID,
+  getArmoryById,
+  getArmoryForKingdom,
+  getArmoryForArtifact,
+} from './armories.js';
+import {
   ARTIFACTS_DATA,
   ARTIFACT_TIER_BY_ID,
   getArtifactByIdOrSlug,
@@ -185,6 +192,7 @@ export function resolveKingdomDossier(kingdomId) {
   const originatedRunes = RUNES_DATA.filter((r) => r.originKingdomId === rawKingdom.id);
   const galleryItems = GALLERY_DATA.filter((g) => g.kingdomId === rawKingdom.id);
   const artifacts = getArtifactsByKingdomId(rawKingdom.id);
+  const armory = getArmoryForKingdom(rawKingdom.id);
   const kingdom = enrichKingdomRecord(
     {
       ...rawKingdom,
@@ -201,6 +209,7 @@ export function resolveKingdomDossier(kingdomId) {
     ruler,
     empire,
     continent,
+    armory,
     roster,
     wars,
     frontlines,
@@ -308,6 +317,7 @@ export function resolveContinentDossier(continentId) {
   );
   const chapters = CHAPTERS_DATA.filter((ch) => (ch.continentIds || []).includes(continentId));
   const galleryItems = GALLERY_DATA.filter((g) => g.continentId === continentId);
+  const armories = ARMORIES_DATA.filter((a) => a.continentId === continentId);
 
   return {
     continent,
@@ -321,6 +331,7 @@ export function resolveContinentDossier(continentId) {
     runes,
     chapters,
     galleryItems,
+    armories,
   };
 }
 
@@ -539,6 +550,7 @@ export function resolveArtifactDossier(artifactIdOrSlug) {
   const relatedCharacters = (artifact.relatedCharacterIds || [])
     .map((id) => getLeaderById(id))
     .filter(Boolean);
+  const armory = getArmoryForArtifact(artifact) || getArmoryById(artifact.armoryId);
   const relatedArtifacts = ARTIFACTS_DATA.filter(
     (other) =>
       other.id !== artifact.id &&
@@ -549,6 +561,7 @@ export function resolveArtifactDossier(artifactIdOrSlug) {
   return {
     artifact,
     tier,
+    armory,
     originalOwner,
     currentOwner,
     continents,

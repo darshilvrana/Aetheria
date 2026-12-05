@@ -71,7 +71,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,073 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Abyssal Void-Ore without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for The Primordial Void Leviathan fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Pre-Genesis Primordial Axiom Repository following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-8-7",
@@ -143,7 +151,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,937 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Smokeless Copper Brass without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Lady Carmilla of Dark Smoke fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Pre-Genesis Primordial Axiom Repository following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-8-13",
@@ -215,7 +231,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,298 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Symbiotic Iron-Oak without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Silveth-Aer, Mother of World-Trees fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Pre-Genesis Primordial Axiom Repository following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-ash-1",
@@ -290,7 +314,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,097 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Manifested Elemental & Transcendent Essence without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Malakor-Rex, The Obsidian Wyrm-Father fulfilling Shields and Defensive Relics mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-8-2",
@@ -362,7 +394,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,030 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Translucent Null-Quartz without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Aetherion-Zero, The Unwritten Absolute fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-8-8",
@@ -434,7 +474,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,894 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Wyrm-Scale Composite without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Tempest-Baron Redbeard Corvus fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-8-14",
@@ -506,7 +554,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,543 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Obsidian-Tempered Iron without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Malakor-Rex, The Obsidian Wyrm-Father fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-umb-1",
@@ -581,7 +637,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,837 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Manifested Elemental & Transcendent Essence without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Nyx-Eternum, The Sleepless Abyss fulfilling Elemental Weapons mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Pre-Genesis Primordial Axiom Repository following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-8-3",
@@ -653,7 +717,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,361 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Sun-Bleached Ironwood without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Lady Theodora of the White Prism fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Pre-Genesis Primordial Axiom Repository following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-8-9",
@@ -726,7 +798,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,275 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Abyssal Void-Ore without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Lord Nocturne the Bone-Inquisitor fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Pre-Genesis Primordial Axiom Repository following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-8-15",
@@ -798,7 +878,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,212 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Stratospheric Aluminum-Bronze without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Sovereign-Wing Seraphael of Altair fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Pre-Genesis Primordial Axiom Repository following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-nad-1",
@@ -872,7 +960,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,866 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Manifested Elemental & Transcendent Essence without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Aiolos-Thal, The High Firmament Breath fulfilling Magical Staffs and Wands mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-8-4",
@@ -944,7 +1040,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,318 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Quenched Glacier Alloy without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Valkyrie Sigrun of the Eternal Storm fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-8-10",
@@ -1016,7 +1120,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,917 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Translucent Null-Quartz without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Choir-Master Ezekiel Prism-Voice fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-8-16",
@@ -1089,7 +1201,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,255 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Subterranean Onyx without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Malphasia, Mother of Black Alchemy fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-8-5",
@@ -1161,7 +1281,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,649 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Symbiotic Iron-Oak without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Arch-Ranger Lycanthrope Vorn fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Pre-Genesis Primordial Axiom Repository following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-8-11",
@@ -1233,7 +1361,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,586 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Sun-Bleached Ironwood without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Kaelor Vane, The Glass Paladin fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Pre-Genesis Primordial Axiom Repository following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-8-17",
@@ -1305,7 +1441,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,874 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Star-Iron Bronze without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Aureon the Chronos-Prism fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Pre-Genesis Primordial Axiom Repository following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-8-6",
@@ -1377,7 +1521,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,606 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Bioluminescent Resin without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Saint Galen the Seed-Keeper fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-8-12",
@@ -1449,7 +1601,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 9,629 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Quenched Glacier Alloy without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Morvenna the Frost-Bitten Hag fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Primordial / Absolute equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-hid-3",
@@ -1563,7 +1723,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 10,500+ BCE (Pre-Genesis)",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Starlight Bronze & Monolithic Null-Quartz without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Ouroboros the World-Eater fulfilling Dimensional Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by the universal Law of Genesis Balance Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-prim-ch1-zero-tablet",
@@ -1669,7 +1837,15 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
       "era1-genesis-elements",
       "era3-present-1492ae",
       "era4-ouroboros-trial"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "c. 10,000+ BCE (Pre-Genesis)",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Acoustic-nullification tuning across monolith seams so enchanted blades enter dormant safety mode while inside the vault ring. inside Halo Monolith Vaults & Sub-Spire Null Caches, fusing Compressed Pre-Genesis Null-Slate infused with resonant Lux-Umbra lattice fractures without mortal blast-furnace seams.",
+    "intendedWielder": "Created for Pre-Genesis Horizon Arbiters regulating the Level 999 -> 1,000 Balance Lock (non-combat keystone held only under quarantined scholarly seal).",
+    "drawbacksAndCosts": "Unwieldable as an active weapon by mortal practitioners. Custodial Protocol: Currently sealed under quarantined scholarly custody of High Scholar Aurelia Sunforge (Lv 81), who catalogs its resonance fractures and prevents smuggling without being able to unlock its Lv 995 axiomatic output.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Halo Monolith Vaults & Sub-Spire Null Caches following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-prim-zero-horizon-seal",
@@ -1746,7 +1922,21 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
       2,
       19,
       36,
-      44
+      44,
+      49,
+      55,
+      56,
+      62,
+      64,
+      66,
+      73,
+      74,
+      84,
+      91,
+      96,
+      99,
+      100,
+      110
     ],
     "chapterAppearances": [
       {
@@ -1755,9 +1945,94 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
         "summary": "Shatters during Zero’s Level 999->1000 crossing, dropping him into Halo vaults at Lv 1 with two cracked ribs."
       },
       {
+        "chapterId": 2,
+        "eventType": "Featured Presence",
+        "summary": "Featured in Chapter 2 (The Iron Price of Breath) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 19,
+        "eventType": "Featured Presence",
+        "summary": "Featured in Chapter 19 (Eastward Wind to the Ring) during Volume One: The Unwritten Absolute."
+      },
+      {
         "chapterId": 36,
         "eventType": "Anchor Stress Test",
         "summary": "Survives subterranean bore detonation impact via disciplined Lv 5 breath and structural leverage."
+      },
+      {
+        "chapterId": 44,
+        "eventType": "Featured Presence",
+        "summary": "Featured in Chapter 44 (Horizon From the South Rail) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 49,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 49 (Twin Arcs on Nimbus Quay) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 55,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 55 (False Colors in Drydock Three) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 56,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 56 (The Wind-Cisterns Under Pier Nine) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 62,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 62 (The Outer Turbine Archives) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 64,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 64 (Frequency Tables of the Serpent's Ring) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 66,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 66 (Salvage From the Condemned Rack) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 73,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 73 (Shavings on the Prism Collar) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 74,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 74 (Counterfeit Stones in Diplomatic Ink) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 84,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 84 (Clamps From a Broken Pinnace) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 91,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 91 (The Triangle Trap Closes) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 96,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 96 (Cradle of the Violet Scream) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 99,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 99 (Inverting the Double Arc) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 100,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 100 (The Localized Gravity Well) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 110,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 110 (Solid Ground Under Iron Roads) during Volume One: The Unwritten Absolute."
       }
     ],
     "relatedCharacterIds": [
@@ -1767,6 +2042,14 @@ export const TIER_8_PRIMORDIAL_ARTIFACTS = [
     "relatedEventIds": [
       "era3-present-1492ae",
       "era4-ouroboros-trial"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 10,000+ BCE (Pre-Genesis)",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Non-forged ontological crystallization—artifacts appear condensed directly from raw structural constants rather than smelted. inside Pre-Genesis Primordial Axiom Repository, fusing Bound Causal Law & Immortal Spiritual Source Resonance without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Aetherion-Zero, The Unwritten Absolute fulfilling Primordial Artifacts mandates within Primordial / Absolute Artifacts rank limits.",
+    "drawbacksAndCosts": "Severe law-backlash breaks mortal bone on overreach; physical death resets all accumulated mortal vessel conditioning. Sustained operation imposes Rebuilds silently using ambient harmonic coherence rather than external crystals. upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Pre-Genesis Primordial Axiom Repository following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   }
 ];

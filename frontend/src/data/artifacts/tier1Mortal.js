@@ -55,7 +55,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -65,7 +64,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "808 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Grand Sun Kingdom of Aethelgard Standing Army fulfilling Spears and Polearms mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-nad-5-a",
@@ -126,13 +133,65 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
-    "firstAppearanceChapterId": null,
-    "chapterIds": [],
-    "chapterAppearances": [],
+    "firstAppearanceChapterId": 60,
+    "chapterIds": [
+      60,
+      61,
+      63,
+      65,
+      67,
+      68,
+      69
+    ],
+    "chapterAppearances": [
+      {
+        "chapterId": 60,
+        "eventType": "First Appearance",
+        "summary": "Featured in Chapter 60 (Ascending to Hover-Spire) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 61,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 61 (Rings of Floating Silver) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 63,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 63 (Four Degrees Off True) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 65,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 65 (Dual-Phase Flywheel on Bench Six) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 67,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 67 (Questions in the Silver Canteen) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 68,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 68 (Unchecked Surge in Vault Four) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 69,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 69 (Grounding the Spinning Wheel) during Volume One: The Unwritten Absolute."
+      }
+    ],
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "1481 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Hover-Spire Anti-Grav Principality Standing Army fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-3-a",
@@ -189,7 +248,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -199,7 +257,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "1051 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Biom-Synthesis Guildland Standing Army fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-4-a",
@@ -256,7 +322,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -266,7 +331,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "1484 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Arbor Reach Principality Standing Army fulfilling Shields and Defensive Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-2-a",
@@ -323,7 +396,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -333,7 +405,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "1129 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Radiant March of Aurelia Standing Army fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-nad-6-a",
@@ -394,13 +474,77 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
-    "firstAppearanceChapterId": null,
-    "chapterIds": [],
-    "chapterAppearances": [],
+    "firstAppearanceChapterId": 49,
+    "chapterIds": [
+      49,
+      52,
+      55,
+      56,
+      83,
+      84,
+      87,
+      94,
+      98
+    ],
+    "chapterAppearances": [
+      {
+        "chapterId": 49,
+        "eventType": "First Appearance",
+        "summary": "Featured in Chapter 49 (Twin Arcs on Nimbus Quay) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 52,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 52 (Corsair Sirens at Mile Twelve) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 55,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 55 (False Colors in Drydock Three) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 56,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 56 (The Wind-Cisterns Under Pier Nine) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 83,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 83 (Skirmish in the Lee of Mist Reef) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 84,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 84 (Clamps From a Broken Pinnace) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 87,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 87 (The Splinter Banner of Black Gale) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 94,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 94 (Dawn Ram on Iron Crown) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 98,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 98 (Against Captain Vargo) during Volume One: The Unwritten Absolute."
+      }
+    ],
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "1486 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Zephyr Corsairs Sovereign Dominion Standing Army fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-nad-7-a",
@@ -461,13 +605,65 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
-    "firstAppearanceChapterId": null,
-    "chapterIds": [],
-    "chapterAppearances": [],
+    "firstAppearanceChapterId": 50,
+    "chapterIds": [
+      50,
+      52,
+      54,
+      81,
+      86,
+      90,
+      102
+    ],
+    "chapterAppearances": [
+      {
+        "chapterId": 50,
+        "eventType": "First Appearance",
+        "summary": "Featured in Chapter 50 (Casting Off for Stormhaven) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 52,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 52 (Corsair Sirens at Mile Twelve) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 54,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 54 (Ballast Foundries Below Pier Six) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 81,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 81 (Copper Shunts on the Bronze Keel) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 86,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 86 (Under the Watch of Stratos) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 90,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 90 (Three Barges in the Gale) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 102,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 102 (Signal Mirrors Off Reef Five) during Volume One: The Unwritten Absolute."
+      }
+    ],
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "827 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Cloud-Crest Sky Patrol Domain Standing Army fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-3-a",
@@ -524,7 +720,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -534,7 +729,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "508 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Grand Duchy of Luminis Standing Army fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-5-a",
@@ -591,7 +794,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -601,7 +803,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "1079 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Evergreen Canopy Commonwealth Standing Army fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-1-a",
@@ -658,7 +868,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -669,7 +878,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "620 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Subterranean Sovereign Kingdom of Nox-Eternal Standing Army fulfilling Daggers and Assassination Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-6-a",
@@ -726,7 +943,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -736,7 +952,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "1484 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Flora-Vales Sovereign March Standing Army fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-4-a",
@@ -793,7 +1017,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -803,7 +1026,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "1481 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Veritas Free Republic Standing Army fulfilling Shields and Defensive Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-7-a",
@@ -860,7 +1091,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -870,7 +1100,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "215 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Root-Bastion Druidic Theocracy Standing Army fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-5-a",
@@ -927,7 +1165,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -937,7 +1174,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "932 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Holy Patriarchate of Sol-Caelum Standing Army fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-2-a",
@@ -994,7 +1239,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -1005,7 +1249,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "1487 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Abyssal Void Gate Bastion Standing Army fulfilling Spears and Polearms mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-zero-field-satchel",
@@ -1062,14 +1314,31 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "nadirah"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": 44,
     "chapterIds": [
       44,
-      45
+      45,
+      46,
+      49,
+      57,
+      59,
+      61,
+      63,
+      64,
+      66,
+      67,
+      70,
+      78,
+      79,
+      100,
+      101,
+      105,
+      106,
+      109,
+      110
     ],
     "chapterAppearances": [
       {
@@ -1081,6 +1350,96 @@ export const TIER_1_MORTAL_ARTIFACTS = [
         "chapterId": 45,
         "eventType": "Recurring Presence",
         "summary": "Appears canonically during Chapter 45 inside Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 46,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 46 (Brass Harbors of the Lower Sky) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 49,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 49 (Twin Arcs on Nimbus Quay) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 57,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 57 (The Coded Brass Cylinder) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 59,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 59 (Drydock Timbers and Harbor Watches) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 61,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 61 (Rings of Floating Silver) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 63,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 63 (Four Degrees Off True) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 64,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 64 (Frequency Tables of the Serpent's Ring) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 66,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 66 (Salvage From the Condemned Rack) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 67,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 67 (Questions in the Silver Canteen) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 70,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 70 (Slipping South Toward Altair) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 78,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 78 (Broken Chains on the Western Reefs) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 79,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 79 (Triangle Arrays Over White Foam) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 100,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 100 (The Localized Gravity Well) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 101,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 101 (Limping Home on One Turbine) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 105,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 105 (New Skin Over Copper Scars) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 106,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 106 (Parting Along Pier Six) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 109,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 109 (The Twentieth Ring in Open Channel) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 110,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 110 (Solid Ground Under Iron Roads) during Volume One: The Unwritten Absolute."
       }
     ],
     "relatedCharacterIds": [
@@ -1088,7 +1447,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "1487 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Waxed Saddle Leather, Copper Rivets, Oilcloth Lining, quenched and tuned with None (Weatherproof Mundane Craft) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Aetherion-Zero fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Conventional knife cuts or direct fire puncture leather compartments. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-6-a",
@@ -1145,7 +1512,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -1155,7 +1521,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "991 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sovereign Principality of Aurumvale Standing Army fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-3-a",
@@ -1212,7 +1586,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -1223,7 +1596,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "1076 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Dusk-Veil Assassin Dominion Standing Army fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-8-a",
@@ -1280,7 +1661,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -1290,7 +1670,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "292 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Verdant Coast Free Ports Standing Army fulfilling Daggers and Assassination Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-7-a",
@@ -1347,7 +1735,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -1357,7 +1744,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "688 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Grand Reach of Caelumgard Standing Army fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-4-a",
@@ -1414,7 +1809,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -1425,7 +1819,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "1487 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Obsidian Chasm Mining Kingdom Standing Army fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-1-a",
@@ -1492,7 +1894,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "1178 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Iron Citadel of Vulcanus Standing Army fulfilling Spears and Polearms mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-2-a",
@@ -1559,7 +1969,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "1483 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Emberfall Industrial Hegemony Standing Army fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-5-a",
@@ -1616,7 +2034,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -1627,7 +2044,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "1480 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Eclipse Trench Free Syndicate Standing Army fulfilling Shields and Defensive Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-8-a",
@@ -1684,7 +2109,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -1694,7 +2118,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "445 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Aegis Fortress-Kingdom of Veritas Standing Army fulfilling Daggers and Assassination Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-3-a",
@@ -1761,7 +2193,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "740 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Basalt Blast Fortress Domain Standing Army fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-2-b",
@@ -1828,7 +2268,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "542 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Emberfall Industrial Hegemony Watch Battalion fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-1-a",
@@ -1885,7 +2333,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -1895,7 +2342,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "1483 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for High Jarls Kingdom of Frostspire Standing Army fulfilling Spears and Polearms mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-6-a",
@@ -1952,7 +2407,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -1963,7 +2417,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "713 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Gloom-Spire Alchemy Patriarchate Standing Army fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-1-b",
@@ -2020,7 +2482,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2030,7 +2491,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "1171 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Grand Sun Kingdom of Aethelgard Watch Battalion fulfilling Shields and Defensive Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-bram-dagger",
@@ -2089,7 +2558,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "nadirah"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -2097,7 +2565,21 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "chapterIds": [
       43,
       44,
-      45
+      45,
+      46,
+      48,
+      58,
+      68,
+      75,
+      76,
+      83,
+      89,
+      94,
+      95,
+      97,
+      98,
+      108,
+      110
     ],
     "chapterAppearances": [
       {
@@ -2106,9 +2588,84 @@ export const TIER_1_MORTAL_ARTIFACTS = [
         "summary": "Old Bram presses his brass-shod dagger into Zero’s hand before dawn departure from Halo."
       },
       {
+        "chapterId": 44,
+        "eventType": "Featured Presence",
+        "summary": "Featured in Chapter 44 (Horizon From the South Rail) during Volume One: The Unwritten Absolute."
+      },
+      {
         "chapterId": 45,
         "eventType": "Active Carry",
         "summary": "Zero carries the concealed dagger aboard the descending Aero-Nadir sky-skiff."
+      },
+      {
+        "chapterId": 46,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 46 (Brass Harbors of the Lower Sky) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 48,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 48 (Tether Cranes of the Vertical Reach) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 58,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 58 (Press-Gang at Soot-Gate Alley) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 68,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 68 (Unchecked Surge in Vault Four) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 75,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 75 (Descent Into Chain Gallery Seven) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 76,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 76 (Steel in the Chain-Gallery Mist) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 83,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 83 (Skirmish in the Lee of Mist Reef) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 89,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 89 (The Fifteenth Ring in Freezing Wind) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 94,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 94 (Dawn Ram on Iron Crown) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 95,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 95 (Steel on Wet Oak) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 97,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 97 (Cutting Loose the Grey Kite) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 98,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 98 (Against Captain Vargo) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 108,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 108 (Rails, Brass, and Eastern Dispatches) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 110,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 110 (Solid Ground Under Iron Roads) during Volume One: The Unwritten Absolute."
       }
     ],
     "relatedCharacterIds": [
@@ -2116,7 +2673,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "1482 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Forged Carbon Steel, Turned Brass Ferrules, Oiled Ashwood, quenched and tuned with None (Pure Mechanical Carbon Steel) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Apothecary Old Bram fulfilling Daggers and Assassination Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Offers no runic penetration against Sovereign armor; must not collide edge-on with superheated blades. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-aeth-5-b",
@@ -2173,7 +2738,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -2183,7 +2747,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "1081 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Prism-Plateau Holy Monarchy Watch Battalion fulfilling Creation and Destruction Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-3-b",
@@ -2250,7 +2822,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "1103 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Basalt Blast Fortress Domain Watch Battalion fulfilling Creation and Destruction Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-2-a",
@@ -2307,7 +2887,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2317,7 +2896,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "292 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Boreal Glacial Principality Standing Army fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-aeth-6-b",
@@ -2374,7 +2961,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -2384,7 +2970,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "1484 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ethereal Anchor Sovereign Watch Watch Battalion fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-2-b",
@@ -2441,7 +3035,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2451,7 +3044,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "202 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Radiant March of Aurelia Watch Battalion fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-4-a",
@@ -2518,7 +3119,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "923 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Pyro-Salt Free Guilds Republic Standing Army fulfilling Shields and Defensive Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-7-a",
@@ -2575,7 +3184,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -2586,7 +3194,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "566 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Veil-Bound Espionage Directorate Standing Army fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-3-b",
@@ -2643,7 +3259,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2653,7 +3268,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "1487 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Grand Duchy of Luminis Watch Battalion fulfilling Creation and Destruction Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-4-b",
@@ -2720,7 +3343,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "560 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Pyro-Salt Free Guilds Republic Watch Battalion fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-5-a",
@@ -2787,7 +3418,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "724 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ironclad Steam Directorate Standing Army fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-aeth-1-a",
@@ -2844,7 +3483,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -2854,7 +3492,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "562 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Celestial Spire Kingdom of Zenith Standing Army fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-3-a",
@@ -2911,7 +3557,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2921,7 +3566,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "715 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Thunderhold Jarl-Domain Standing Army fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-aeth-2-a",
@@ -2978,7 +3631,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -2988,7 +3640,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "1375 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Astral Prism High Theocracy Standing Army fulfilling Daggers and Assassination Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-6-a",
@@ -3055,7 +3715,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "497 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vulcan Foundry Principality Standing Army fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-5-b",
@@ -3122,7 +3790,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "845 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ironclad Steam Directorate Watch Battalion fulfilling Daggers and Assassination Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-4-a",
@@ -3179,7 +3855,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3189,7 +3864,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "718 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ironmark Sovereign Clanland Standing Army fulfilling Shields and Defensive Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-4-b",
@@ -3246,7 +3929,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3256,7 +3938,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "980 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Veritas Free Republic Watch Battalion fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-7-a",
@@ -3323,7 +4013,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "754 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ash-Crags Military Command Standing Army fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-5-a",
@@ -3380,7 +4078,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3390,7 +4087,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "979 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Glacius Free Fjord Confederation Standing Army fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-5-b",
@@ -3447,7 +4152,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3457,7 +4161,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "1295 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Holy Patriarchate of Sol-Caelum Watch Battalion fulfilling Daggers and Assassination Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-aeth-3-a",
@@ -3514,7 +4226,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -3524,7 +4235,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "1484 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Pre-Genesis Primordial Axiom Repository using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Starlight Ring Sanctuary Standing Army fulfilling Spears and Polearms mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-6-b",
@@ -3591,7 +4310,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "1488 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vulcan Foundry Principality Watch Battalion fulfilling Spears and Polearms mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-7-b",
@@ -3658,7 +4385,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "391 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ash-Crags Military Command Watch Battalion fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-8-a",
@@ -3725,7 +4460,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "833 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Obsidian Munitions Union Standing Army fulfilling Daggers and Assassination Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-aeth-4-a",
@@ -3782,7 +4525,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -3792,7 +4534,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "1487 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Halo Monolithic Commonwealth Standing Army fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-6-a",
@@ -3849,7 +4599,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3859,7 +4608,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "904 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Nordspire Runic Bastion Standing Army fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-6-b",
@@ -3916,7 +4673,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3926,7 +4682,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "628 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sovereign Principality of Aurumvale Watch Battalion fulfilling Spears and Polearms mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-nad-1-a",
@@ -3987,13 +4751,41 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
-    "firstAppearanceChapterId": null,
-    "chapterIds": [],
-    "chapterAppearances": [],
+    "firstAppearanceChapterId": 46,
+    "chapterIds": [
+      46,
+      48,
+      107
+    ],
+    "chapterAppearances": [
+      {
+        "chapterId": 46,
+        "eventType": "First Appearance",
+        "summary": "Featured in Chapter 46 (Brass Harbors of the Lower Sky) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 48,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 48 (Tether Cranes of the Vertical Reach) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 107,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 107 (The Red Folio on Tariq's Desk) during Volume One: The Unwritten Absolute."
+      }
+    ],
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "869 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for High Apex Cloud Kingdom of Aero-Nadir Standing Army fulfilling Spears and Polearms mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-7-b",
@@ -4050,7 +4842,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4060,7 +4851,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "809 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Grand Reach of Caelumgard Watch Battalion fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-8-b",
@@ -4127,7 +4926,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "470 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Obsidian Munitions Union Watch Battalion fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-aeth-5-a",
@@ -4184,7 +4991,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -4194,7 +5000,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "718 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Prism-Plateau Holy Monarchy Standing Army fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-7-a",
@@ -4251,7 +5065,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4261,7 +5074,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "1405 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Stormhaven Maritime Realm Standing Army fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-sol-8-b",
@@ -4318,7 +5139,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4328,7 +5148,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "566 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Aegis Fortress-Kingdom of Veritas Watch Battalion fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-nad-2-a",
@@ -4389,13 +5217,65 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
-    "firstAppearanceChapterId": null,
-    "chapterIds": [],
-    "chapterAppearances": [],
+    "firstAppearanceChapterId": 47,
+    "chapterIds": [
+      47,
+      70,
+      71,
+      73,
+      75,
+      77,
+      88
+    ],
+    "chapterAppearances": [
+      {
+        "chapterId": 47,
+        "eventType": "First Appearance",
+        "summary": "Featured in Chapter 47 (The Governor Choke in Vane's Coil) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 70,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 70 (Slipping South Toward Altair) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 71,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 71 (Spires of Pearl and Crystal) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 73,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 73 (Shavings on the Prism Collar) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 75,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 75 (Descent Into Chain Gallery Seven) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 77,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 77 (Sweep of the Palace Sabres) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 88,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 88 (Hail Over the Azure Great Basin) during Volume One: The Unwritten Absolute."
+      }
+    ],
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "740 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Altair Floating Citadel Realm Standing Army fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-8-a",
@@ -4452,7 +5332,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4462,7 +5341,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "1480 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Frost-Vein Mining Directorate Standing Army fulfilling Daggers and Assassination Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-aeth-6-a",
@@ -4519,7 +5406,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -4529,7 +5415,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "1481 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ethereal Anchor Sovereign Watch Standing Army fulfilling Shields and Defensive Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-nad-2-b",
@@ -4590,13 +5484,59 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
-    "firstAppearanceChapterId": null,
-    "chapterIds": [],
-    "chapterAppearances": [],
+    "firstAppearanceChapterId": 48,
+    "chapterIds": [
+      48,
+      71,
+      72,
+      74,
+      76,
+      77
+    ],
+    "chapterAppearances": [
+      {
+        "chapterId": 48,
+        "eventType": "First Appearance",
+        "summary": "Featured in Chapter 48 (Tether Cranes of the Vertical Reach) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 71,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 71 (Spires of Pearl and Crystal) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 72,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 72 (Chains Beneath the Crystal Reef) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 74,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 74 (Counterfeit Stones in Diplomatic Ink) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 76,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 76 (Steel in the Chain-Gallery Mist) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 77,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 77 (Sweep of the Palace Sabres) during Volume One: The Unwritten Absolute."
+      }
+    ],
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "1103 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Altair Floating Citadel Realm Watch Battalion fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-nad-3-a",
@@ -4657,13 +5597,131 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
-    "firstAppearanceChapterId": null,
-    "chapterIds": [],
-    "chapterAppearances": [],
+    "firstAppearanceChapterId": 50,
+    "chapterIds": [
+      50,
+      51,
+      53,
+      58,
+      80,
+      81,
+      82,
+      86,
+      87,
+      89,
+      90,
+      91,
+      92,
+      93,
+      95,
+      101,
+      103,
+      106
+    ],
+    "chapterAppearances": [
+      {
+        "chapterId": 50,
+        "eventType": "First Appearance",
+        "summary": "Featured in Chapter 50 (Casting Off for Stormhaven) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 51,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 51 (Into the Wind-Shear Lanes) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 53,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 53 (Basalt Towers of Strato-Haven) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 58,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 58 (Press-Gang at Soot-Gate Alley) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 80,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 80 (Bronze Keel on the Slipway) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 81,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 81 (Copper Shunts on the Bronze Keel) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 82,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 82 (Shakedown Off Reef Three) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 86,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 86 (Under the Watch of Stratos) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 87,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 87 (The Splinter Banner of Black Gale) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 89,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 89 (The Fifteenth Ring in Freezing Wind) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 90,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 90 (Three Barges in the Gale) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 91,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 91 (The Triangle Trap Closes) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 92,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 92 (Hawsers Over Basalt Teeth) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 93,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 93 (Night Watch in the Cloud Eddy) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 95,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 95 (Steel on Wet Oak) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 101,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 101 (Limping Home on One Turbine) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 103,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 103 (Cheers Along Pier Six) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 106,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 106 (Parting Along Pier Six) during Volume One: The Unwritten Absolute."
+      }
+    ],
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "1325 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Strato-Haven Guild Fleetland Standing Army fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-1-b",
@@ -4720,7 +5778,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4730,7 +5787,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "722 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for High Jarls Kingdom of Frostspire Watch Battalion fulfilling Shields and Defensive Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-1-a",
@@ -4787,7 +5852,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4797,7 +5861,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "1481 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Canopy Sovereign Kingdom of Yggdrasis Standing Army fulfilling Spears and Polearms mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-2-b",
@@ -4854,7 +5926,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4864,7 +5935,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "1481 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Boreal Glacial Principality Watch Battalion fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-nad-4-a",
@@ -4925,13 +6004,35 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
-    "firstAppearanceChapterId": null,
-    "chapterIds": [],
-    "chapterAppearances": [],
+    "firstAppearanceChapterId": 46,
+    "chapterIds": [
+      46,
+      47
+    ],
+    "chapterAppearances": [
+      {
+        "chapterId": 46,
+        "eventType": "First Appearance",
+        "summary": "Featured in Chapter 46 (Brass Harbors of the Lower Sky) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 47,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 47 (The Governor Choke in Vane's Coil) during Volume One: The Unwritten Absolute."
+      }
+    ],
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "1486 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Nimbus Wind-Docks Free Republic Standing Army fulfilling Shields and Defensive Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-nad-3-b",
@@ -4992,13 +6093,83 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
-    "firstAppearanceChapterId": null,
-    "chapterIds": [],
-    "chapterAppearances": [],
+    "firstAppearanceChapterId": 53,
+    "chapterIds": [
+      53,
+      54,
+      59,
+      80,
+      85,
+      88,
+      92,
+      97,
+      103,
+      104
+    ],
+    "chapterAppearances": [
+      {
+        "chapterId": 53,
+        "eventType": "First Appearance",
+        "summary": "Featured in Chapter 53 (Basalt Towers of Strato-Haven) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 54,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 54 (Ballast Foundries Below Pier Six) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 59,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 59 (Drydock Timbers and Harbor Watches) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 80,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 80 (Bronze Keel on the Slipway) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 85,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 85 (Twin Dampers on the Spine) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 88,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 88 (Hail Over the Azure Great Basin) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 92,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 92 (Hawsers Over Basalt Teeth) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 97,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 97 (Cutting Loose the Grey Kite) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 103,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 103 (Cheers Along Pier Six) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 104,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 104 (Before the Commodore's Muster) during Volume One: The Unwritten Absolute."
+      }
+    ],
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "1204 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Strato-Haven Guild Fleetland Watch Battalion fulfilling Creation and Destruction Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-2-a",
@@ -5055,7 +6226,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5065,7 +6235,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "628 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Tempered Garrison Steel & Oiled Ash, quenched and tuned with None (Conventional Forged Arms) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sylva Arch-Dominion Standing Army fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cannot withstand direct Tier-3+ elemental discharges or Sovereign strikes. Sustained operation imposes None (Blackpowder / Mechanical) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-nad-4-b",
@@ -5132,7 +6310,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "217 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Nimbus Wind-Docks Free Republic Watch Battalion fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-3-b",
@@ -5189,7 +6375,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5199,7 +6384,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "1078 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Thunderhold Jarl-Domain Watch Battalion fulfilling Creation and Destruction Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-nad-5-b",
@@ -5266,7 +6459,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "1488 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Hover-Spire Anti-Grav Principality Watch Battalion fulfilling Daggers and Assassination Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-4-b",
@@ -5323,7 +6524,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5333,7 +6533,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "569 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ironmark Sovereign Clanland Watch Battalion fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-5-b",
@@ -5390,7 +6598,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5400,7 +6607,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "1100 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Glacius Free Fjord Confederation Watch Battalion fulfilling Daggers and Assassination Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-nad-6-b",
@@ -5467,7 +6682,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "1483 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Zephyr Corsairs Sovereign Dominion Watch Battalion fulfilling Spears and Polearms mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-nad-7-b",
@@ -5534,7 +6757,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "1488 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Cloud-Crest Sky Patrol Domain Watch Battalion fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-6-b",
@@ -5591,7 +6822,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5601,7 +6831,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "1025 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Nordspire Runic Bastion Watch Battalion fulfilling Spears and Polearms mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-extra-1",
@@ -5657,7 +6895,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5667,7 +6904,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "434 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Cast Naval Bronze & Seasoned Oak, quenched and tuned with None (Pure Physical / Mechanical Engineering) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Radiant March of Aurelia Artillery Corps fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Slow reload cycle; heavy wheel carriage. Sustained operation imposes Standard blackpowder upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-7-b",
@@ -5724,7 +6969,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5734,7 +6978,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "1042 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Stormhaven Maritime Realm Watch Battalion fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-1-b",
@@ -5791,7 +7043,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -5802,7 +7053,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "499 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Subterranean Sovereign Kingdom of Nox-Eternal Watch Battalion fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-2-b",
@@ -5859,7 +7118,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -5870,7 +7128,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "958 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Abyssal Void Gate Bastion Watch Battalion fulfilling Shields and Defensive Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-kael-8-b",
@@ -5927,7 +7193,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5937,7 +7202,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "1487 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Frost-Vein Mining Directorate Watch Battalion fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-1-b",
@@ -5994,7 +7267,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6004,7 +7276,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "1250 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Canopy Sovereign Kingdom of Yggdrasis Watch Battalion fulfilling Shields and Defensive Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-3-b",
@@ -6061,7 +7341,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -6072,7 +7351,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "713 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Dusk-Veil Assassin Dominion Watch Battalion fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-4-b",
@@ -6129,7 +7416,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -6140,7 +7426,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "1484 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Obsidian Chasm Mining Kingdom Watch Battalion fulfilling Creation and Destruction Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-2-b",
@@ -6197,7 +7491,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6207,7 +7500,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "749 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sylva Arch-Dominion Watch Battalion fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-3-b",
@@ -6264,7 +7565,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6274,7 +7574,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "688 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Biom-Synthesis Guildland Watch Battalion fulfilling Creation and Destruction Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-5-b",
@@ -6331,7 +7639,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -6342,7 +7649,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "331 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Eclipse Trench Free Syndicate Watch Battalion fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-4-b",
@@ -6399,7 +7714,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6409,7 +7723,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "1481 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Arbor Reach Principality Watch Battalion fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-6-b",
@@ -6466,7 +7788,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -6477,7 +7798,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "1484 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Gloom-Spire Alchemy Patriarchate Watch Battalion fulfilling Daggers and Assassination Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-5-b",
@@ -6534,7 +7863,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6544,7 +7872,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "1480 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Evergreen Canopy Commonwealth Watch Battalion fulfilling Daggers and Assassination Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-umb-7-b",
@@ -6601,7 +7937,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -6612,7 +7947,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "203 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Veil-Bound Espionage Directorate Watch Battalion fulfilling Spears and Polearms mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-aeth-1-b",
@@ -6669,7 +8012,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -6679,7 +8021,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "925 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Celestial Spire Kingdom of Zenith Watch Battalion fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-6-b",
@@ -6736,7 +8086,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6746,7 +8095,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "295 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Flora-Vales Sovereign March Watch Battalion fulfilling Spears and Polearms mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-aeth-2-b",
@@ -6803,7 +8160,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -6813,7 +8169,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "448 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Astral Prism High Theocracy Watch Battalion fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-7-b",
@@ -6870,7 +8234,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6880,7 +8243,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "1142 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Root-Bastion Druidic Theocracy Watch Battalion fulfilling Swords and Blades mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-aeth-3-b",
@@ -6937,7 +8308,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -6947,7 +8317,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "1463 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Pre-Genesis Primordial Axiom Repository using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Starlight Ring Sanctuary Watch Battalion fulfilling Shields and Defensive Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-vir-8-b",
@@ -7004,7 +8382,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -7014,7 +8391,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "1219 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Verdant Coast Free Ports Watch Battalion fulfilling Bows and Ranged Weapons mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-aeth-4-b",
@@ -7071,7 +8456,6 @@ export const TIER_1_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -7081,7 +8465,15 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "1226 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Halo Monolithic Commonwealth Watch Battalion fulfilling Armour and Protective Equipment mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-mort-k-ash-1-b",
@@ -7148,6 +8540,14 @@ export const TIER_1_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "1489 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using High-Carbon Garrison Steel & Brass Hardware, quenched and tuned with None (Pure Physical Craftsmanship) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Iron Citadel of Vulcanus Watch Battalion fulfilling Shields and Defensive Relics mandates within Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lacks arcane penetration against runic barriers. Sustained operation imposes None upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   }
 ];

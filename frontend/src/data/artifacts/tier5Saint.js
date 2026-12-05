@@ -70,7 +70,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 5,386 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Vulcanite Cast Steel, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ignis-Khor, The World-Core Forge Titan fulfilling Sacred Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-5-13",
@@ -142,7 +150,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 5,629 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Gilded Auric Bronze, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for The First Sun Arch-Ascendant fulfilling Sacred Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-nad-9",
@@ -202,8 +218,8 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "nadirah"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": null,
@@ -214,7 +230,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "548 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Spin-Spun Wind-Alloy & Hollow Brass, quenched and tuned with Zephyr-Lux stabilizing lattices.",
+    "intendedWielder": "Commissioned for Gale-Seraph Kaelis of Cloud 9 fulfilling Spears and Polearms mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-25",
@@ -286,7 +310,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 5,906 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Hollow Titanium-Brass, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Zephyros the Cloud-Sovereign Wyrm fulfilling Sacred Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-ash-8",
@@ -348,8 +380,8 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "ashenfell"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Dormant",
     "firstAppearanceChapterId": null,
@@ -360,7 +392,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "1294 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Vulcanite Damascus & Tempered Obsidian Slag, quenched and tuned with Ignis stabilizing lattices.",
+    "intendedWielder": "Commissioned for Pyro-Saint Marcus Salt-Burner fulfilling Spears and Polearms mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-2",
@@ -432,7 +472,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "c. 2,367 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Storm-Glass Crystal, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Aiolos-Thal, The High Firmament Breath fulfilling Sacred Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-kael-8",
@@ -494,8 +542,8 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "ashenfell"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Dormant",
     "firstAppearanceChapterId": null,
@@ -506,7 +554,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "845 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Sub-Zero Frost-Iron & Leviathan Bone, quenched and tuned with Terra-Cryo stabilizing lattices.",
+    "intendedWielder": "Commissioned for Master Engineer Torvald Steam-Heart fulfilling Elemental Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-14",
@@ -578,7 +634,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "c. 3,284 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Geothermal Basalt Steel, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Skadi-Norr, The Pale Ocean Mother fulfilling Sacred Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-vir-8",
@@ -648,7 +712,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "c. 5,389 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Manifested Elemental & Transcendent Essence, quenched and tuned with Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Elder Thornback, The Moss Colossus fulfilling Elemental Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-26",
@@ -721,7 +793,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "c. 3,425 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Quenched Dusk-Silver, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Nyx-Eternum, The Sleepless Abyss fulfilling Sacred Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-saint-pier9-prism-key",
@@ -786,7 +866,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "nadirah"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -819,7 +898,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-skyfleet-era"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 1,180 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using White Electrum, Cloud-Silver, Violet Alignment Prism, quenched and tuned with Lux-Sol / Zephyr-Aero Spatial Lock stabilizing lattices.",
+    "intendedWielder": "Commissioned for Pier Nine Archival Harbor Master fulfilling Dimensional Artifacts mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Shatters prism facets if struck directly by unshielded Terra-Geo seismic shockwaves. Sustained operation imposes Self-sustaining harmonic lock crystal upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-3",
@@ -892,7 +979,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 5,748 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Mute-Matte Slate Alloy, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Erebus Nightshade-Origin fulfilling Armour and Protective Equipment mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-sol-10",
@@ -956,7 +1051,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "nadirah"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -968,7 +1062,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "c. 1,625 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz, quenched and tuned with Lux-Ignis stabilizing lattices.",
+    "intendedWielder": "Commissioned for Kaelor Vane, The Glass Paladin fulfilling Swords and Blades mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-15",
@@ -1040,7 +1142,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "c. 6,715 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Mineralized Vine-Steel, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Oberon the Verdant Stag-King fulfilling Armour and Protective Equipment mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Root-Bastion Sub-Soil Petrifaction Crypt following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-umb-9",
@@ -1101,7 +1211,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -1113,7 +1222,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "c. 2,335 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Void-Tempered Basalt & Cold Shadow-Silver, quenched and tuned with Terra-Umbra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sable of the Inverted Spire fulfilling Elemental Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-aeth-9",
@@ -1177,8 +1294,8 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": null,
@@ -1189,7 +1306,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "929 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Starlight Bronze & Monolithic Null-Quartz, quenched and tuned with Lux-Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for Choir-Master Ezekiel Prism-Voice fulfilling Magical Staffs and Wands mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-27",
@@ -1261,7 +1386,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 5,544 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Refractive Prism Glass, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ouroboros the World-Eater fulfilling Armour and Protective Equipment mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-5-4",
@@ -1333,7 +1466,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 929 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using High-Altitude White Electrum, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Aureon the Chronos-Prism fulfilling Shields and Defensive Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-nad-8",
@@ -1399,7 +1540,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -1411,7 +1551,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "c. 3,087 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Spin-Spun Wind-Alloy & Hollow Brass, quenched and tuned with Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for Matron Sylphina Trade-Wind fulfilling Swords and Blades mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-16",
@@ -1483,7 +1631,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "c. 1,572 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Caldera Slag-Bronze, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ignis-Valkyrie Pyrrha the Unquenched fulfilling Shields and Defensive Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-saint-twelve-null-prongs",
@@ -1564,9 +1720,24 @@ export const TIER_5_SAINT_ARTIFACTS = [
         "summary": "Zero locates twelve missing Null-Quartz prongs beside stolen Ignis boilers in Fifty-Fathom Bore."
       },
       {
+        "chapterId": 29,
+        "eventType": "Featured Presence",
+        "summary": "Featured in Chapter 29 (Conditioning in Limestone) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 31,
+        "eventType": "Featured Presence",
+        "summary": "Featured in Chapter 31 (Chalk Upon the Sovereign’s Hem) during Volume One: The Unwritten Absolute."
+      },
+      {
         "chapterId": 35,
         "eventType": "Shattered Resonance",
         "summary": "Improper tampering fractures Prism Gallery structural pillars."
+      },
+      {
+        "chapterId": 38,
+        "eventType": "Featured Presence",
+        "summary": "Featured in Chapter 38 (Structural Leverage Against the Mountain) during Volume One: The Unwritten Absolute."
       }
     ],
     "relatedCharacterIds": [
@@ -1575,7 +1746,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "c. 2,755 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Resonant Amethyst Null-Quartz & Lead-lined Copper Clamps, quenched and tuned with Terra-Geo / Lux Acoustic Nullification stabilizing lattices.",
+    "intendedWielder": "Commissioned for Halo Bore Containment Registry fulfilling Sealed Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Imbalanced intervals shatter nearby prisms before silencing the target fault. Sustained operation imposes Kinetic tuning strike + trace ambient resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Sustained structural rune-line shear during historical hostilities; surviving core plated inside stabilizing cradle at Halo Monolith Vaults & Sub-Spire Null Caches while partial re-calibration continues in 1492 AE."
   },
   {
     "id": "art-5-28",
@@ -1647,7 +1826,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "c. 1,713 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using White Marble Brass, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for General Cassius Dawnbreaker fulfilling Shields and Defensive Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-kael-7",
@@ -1710,8 +1897,8 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": null,
@@ -1722,7 +1909,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "320 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone, quenched and tuned with Cryo stabilizing lattices.",
+    "intendedWielder": "Commissioned for Warden Ulfhednar Fenris-Bane fulfilling Spears and Polearms mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-5",
@@ -1794,7 +1989,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 6,110 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Gilded Auric Bronze, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Seraphim-04, The Gilded Cherub fulfilling Dimensional Artifacts mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-ash-7",
@@ -1856,8 +2059,8 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "ashenfell"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Dormant",
     "firstAppearanceChapterId": null,
@@ -1868,7 +2071,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "1011 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Vulcanite Damascus & Tempered Obsidian Slag, quenched and tuned with Ignis-Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Automaton Colossus \"Brimstone-Zero\" fulfilling Bows and Ranged Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-17",
@@ -1940,7 +2151,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 6,353 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Hollow Titanium-Brass, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for The Cloud-Ship Sovereign \"Celestial Leviathan\" fulfilling Dimensional Artifacts mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-sol-9",
@@ -2003,8 +2222,8 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": null,
@@ -2015,7 +2234,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "1005 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Sun-Tempered Auric Steel & Solar Quartz, quenched and tuned with Lux stabilizing lattices.",
+    "intendedWielder": "Commissioned for Saint Calista of the Ember Mirror fulfilling Elemental Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-29",
@@ -2087,7 +2314,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 5,182 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Deep-Vein Frost-Iron, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Boreas the White-Beard Wyrm fulfilling Dimensional Artifacts mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-vir-7",
@@ -2152,8 +2387,8 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": null,
@@ -2164,7 +2399,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "716 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Living Iron-Oak & Mineralized Amber, quenched and tuned with Zephyr-Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Corsair-Druidess Morgana Tide-Root fulfilling Spears and Polearms mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-6",
@@ -2236,7 +2479,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "c. 2,641 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Geothermal Basalt Steel, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Saint-Seeress Astrid of the Boreal Auroras fulfilling Spears and Polearms mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-18",
@@ -2309,7 +2560,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "c. 3,558 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Quenched Dusk-Silver, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Moros the Hollow Warden fulfilling Spears and Polearms mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-30",
@@ -2369,7 +2628,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Dormant",
@@ -2381,7 +2639,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "c. 3,444 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Bioluminescent Resin, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Saint Galen the Seed-Keeper fulfilling Spears and Polearms mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-umb-8",
@@ -2444,7 +2710,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Dormant",
@@ -2456,7 +2721,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "c. 3,054 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Void-Tempered Basalt & Cold Shadow-Silver, quenched and tuned with Umbra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Lord Nocturne the Bone-Inquisitor fulfilling Swords and Blades mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-7",
@@ -2528,7 +2801,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 6,472 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Scrimshaw Leviathan Ivory, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Kael-Thas of the Iron Anvil fulfilling Sacred Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-aeth-8",
@@ -2592,7 +2873,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -2604,7 +2884,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 1,008 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Starlight Bronze & Monolithic Null-Quartz, quenched and tuned with Lux stabilizing lattices.",
+    "intendedWielder": "Commissioned for Saintess Lumina of the Unseen Pillar fulfilling Elemental Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-19",
@@ -2676,7 +2964,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 4,839 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Refractive Prism Glass, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vanguard Seraphia Sky-Spear fulfilling Sacred Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-hid-kael",
@@ -2750,7 +3046,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 5,889 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Sub-Zero Frost-Iron & Leviathan Bone, quenched and tuned with Cryo-Glacius stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ymir-Vane the Frost-Titan fulfilling Swords and Blades mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Dormant for centuries at a time within sub-ocean volcanic vents Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-31",
@@ -2822,7 +3126,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 5,063 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Smokeless Copper Brass, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Lady Carmilla of Dark Smoke fulfilling Sacred Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-nad-7",
@@ -2887,8 +3199,8 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "ashenfell"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Dormant",
     "firstAppearanceChapterId": null,
@@ -2899,7 +3211,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "1274 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Spin-Spun Wind-Alloy & Hollow Brass, quenched and tuned with Zephyr-Ignis stabilizing lattices.",
+    "intendedWielder": "Commissioned for Tempest-Baron Redbeard Corvus fulfilling Swords and Blades mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-8",
@@ -2959,7 +3279,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Dormant",
@@ -2971,7 +3290,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "c. 3,257 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Petrified Heartwood, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Corsair-Druidess Morgana Tide-Root fulfilling Sacred Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-sol-7",
@@ -3034,7 +3361,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -3046,7 +3372,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "c. 3,345 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Sun-Tempered Auric Steel & Solar Quartz, quenched and tuned with Zephyr-Lux stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sir Roland of the Unbent Knee fulfilling Spears and Polearms mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-20",
@@ -3118,7 +3452,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "c. 2,261 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using White Marble Brass, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sir Roland of the Unbent Knee fulfilling Sacred Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-32",
@@ -3190,7 +3532,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "c. 1,732 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Wyrm-Scale Composite, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Tempest-Baron Redbeard Corvus fulfilling Sacred Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-ash-6",
@@ -3252,8 +3602,8 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "ashenfell"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": null,
@@ -3264,7 +3614,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "890 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Vulcanite Damascus & Tempered Obsidian Slag, quenched and tuned with Ignis-Umbra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Lady Carmilla of Dark Smoke fulfilling Daggers and Assassination Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-9",
@@ -3336,7 +3694,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 6,538 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Vulcanite Cast Steel, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Pyro-Saint Marcus Salt-Burner fulfilling Armour and Protective Equipment mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-vir-6",
@@ -3396,8 +3762,8 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Dormant",
     "firstAppearanceChapterId": null,
@@ -3408,7 +3774,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "837 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber, quenched and tuned with Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Chimera-Prime Synthesis IX fulfilling Elemental Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-21",
@@ -3480,7 +3854,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 6,630 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Deep-Vein Frost-Iron, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Master Engineer Torvald Steam-Heart fulfilling Armour and Protective Equipment mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-kael-6",
@@ -3542,7 +3924,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Sealed",
@@ -3554,7 +3935,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "c. 1,061 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone, quenched and tuned with Ignis-Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Kael-Thas of the Iron Anvil fulfilling Elemental Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Frostspire Geothermal Dreadnought Anvils following continental containment audits; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-5-33",
@@ -3627,7 +4016,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 4,701 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Abyssal Void-Ore, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Lord Nocturne the Bone-Inquisitor fulfilling Armour and Protective Equipment mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-5-10",
@@ -3699,7 +4096,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "c. 3,010 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Storm-Glass Crystal, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Gale-Seraph Kaelis of Cloud 9 fulfilling Shields and Defensive Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-22",
@@ -3759,7 +4164,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Dormant",
@@ -3771,7 +4175,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "c. 3,699 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Bioluminescent Resin, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vesper-Vine, The Silent Strangler fulfilling Shields and Defensive Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-34",
@@ -3843,7 +4255,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "c. 3,718 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Pre-Genesis Primordial Axiom Repository using Translucent Null-Quartz, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for King Valen the Mirror-Crowned fulfilling Shields and Defensive Relics mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-nad-6",
@@ -3906,8 +4326,8 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": null,
@@ -3918,7 +4338,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "1153 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Spin-Spun Wind-Alloy & Hollow Brass, quenched and tuned with Zephyr-Lux stabilizing lattices.",
+    "intendedWielder": "Commissioned for Doctor Archimedes Hover fulfilling Elemental Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-sol-6",
@@ -3980,7 +4408,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Dormant",
@@ -3992,7 +4419,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "c. 2,626 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz, quenched and tuned with Lux stabilizing lattices.",
+    "intendedWielder": "Commissioned for Saintess Helena Mercy-Tear fulfilling Elemental Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-11",
@@ -4065,7 +4500,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 5,991 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Mute-Matte Slate Alloy, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Kaelgor the Deep-Sea Drill Serpent fulfilling Dimensional Artifacts mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-umb-7",
@@ -4129,7 +4572,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "nadirah"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -4141,7 +4583,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "c. 2,951 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Manifested Elemental & Transcendent Essence, quenched and tuned with Umbra-Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for The Whispering Raven-Oracle fulfilling Elemental Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-23",
@@ -4213,7 +4663,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "c. 6,268 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Mineralized Vine-Steel, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Goliath of the Root-Gate fulfilling Dimensional Artifacts mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Root-Bastion Sub-Soil Petrifaction Crypt following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-kael-5",
@@ -4276,7 +4734,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -4288,7 +4745,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "c. 3,492 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone, quenched and tuned with Cryo-Lux stabilizing lattices.",
+    "intendedWielder": "Commissioned for Saint-Seeress Astrid of the Boreal Auroras fulfilling Elemental Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-35",
@@ -4360,7 +4825,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 5,787 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Sun-Bleached Ironwood, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Kaelor Vane, The Glass Paladin fulfilling Dimensional Artifacts mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-vir-5",
@@ -4425,7 +4898,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "nadirah"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -4437,7 +4909,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "c. 1,484 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber, quenched and tuned with Terra-Lux stabilizing lattices.",
+    "intendedWielder": "Commissioned for Saint Galen the Seed-Keeper fulfilling Magical Staffs and Wands mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-5-12",
@@ -4509,7 +4989,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 1,298 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using High-Altitude White Electrum, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Pilgrim Icarus of Fallen Stars fulfilling Spears and Polearms mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-aeth-7",
@@ -4576,7 +5064,6 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Dormant",
@@ -4588,7 +5075,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 905 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Starlight Bronze & Monolithic Null-Quartz, quenched and tuned with Lux-Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for King Valen the Mirror-Crowned fulfilling Swords and Blades mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-ash-5",
@@ -4651,8 +5146,8 @@ export const TIER_5_SAINT_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Sealed",
     "firstAppearanceChapterId": null,
@@ -4663,7 +5158,15 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "1253 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag, quenched and tuned with Ignis stabilizing lattices.",
+    "intendedWielder": "Commissioned for Marshal Kane of the Black Powder fulfilling Bows and Ranged Weapons mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes Heavy Refined Rune-Catalyst Consumption upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Vulcanus Blast Citadels & Crucible Ring following continental containment audits; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-5-24",
@@ -4735,6 +5238,14 @@ export const TIER_5_SAINT_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "c. 1,987 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Caldera Slag-Bronze, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Khor-Drak, The Sunken Slag-Fiend fulfilling Spears and Polearms mandates within Saint-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Saint-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   }
 ];

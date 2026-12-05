@@ -66,7 +66,7 @@ export const WARS_DATA = [
     majorConsequences:
       'Birth of Halo Monolith spell-cancellation wards and ideological feud between Astraveth and Noxmourn lasting into 1492 AE.',
     historicalSignificance:
-      'Uncovered directly by Shadow Sovereign Vespera Nightshade inside Nox-Eternal during Chapter 1 (1492 AE).',
+      'Preserved across the Halo Monolith vaults beneath Astraveth (examined by High Scholar Aurelia Sunforge and Aetherion-Zero in Chapters 1–3, 1492 AE) while parallel fissure seals stir inside Nox-Eternal.',
   },
   {
     id: 'war-three-thrones',

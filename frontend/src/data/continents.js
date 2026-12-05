@@ -35,7 +35,15 @@ export const CONTINENTS_DATA = [
     description: 'Zarathune stands as the political epicenter of Aetheria. Its fertile valleys are guarded by massive fortress walls and sky-reaching marble towers that shine like beacons across the continent.',
     capitalCity: 'Aethelgard, City of Dawn',
     majorExport: 'Refined Solar Quartz, Diplomatic Treaties, Arcane Textiles',
-    militaryDoctrine: 'Heavy Sun-Knight Regiments & Flying Eagle Vanguard'
+    militaryDoctrine: 'Heavy Sun-Knight Regiments & Flying Eagle Vanguard',
+    historicalOrigin: 'Emergent alluvial plate lifted during the Era I Primordial Stabilization (c. 9,200 BCE), where solar-resonant quartz veins anchored temperate river basins amid polar glaciation.',
+    ancientCivilizations: ['Dawn-Marble Covenant', 'Early Valerius Solar Guilds', 'Littoral Precursor League (bordering the Sunken Trench)'],
+    extinctSpecies: ['Gilded Sky-Drakes (hunted into myth during Era II)', 'Pre-Schism Sun-Stag Colossi'],
+    majorWarsAndTransformations: ['Primordial Elemental War littoral subsidence creating SEC-01', 'War of Three Thrones (1,800–750 BCE) imperial heartland consolidation', 'Aegis Frontier Flashpoints (1475–1489 AE) western gun-line mobilization'],
+    uniqueResourcesAndMagic: ['Helios Solar Quartz', 'Meteoric Electrum-Steel', 'Crown-bound Lux-Celestia harmonic circuits'],
+    notableInhabitants: ['High King Julian Augustus Valerius', 'Crown Prince Helios Valerius', 'Aurora, Light-Weaver'],
+    landmarksAndRuins: ['Dawn Citadel & Solar Forge', 'Veritas Ballot-Proofhouse', 'Sunken Oceanic Arc Treasury (SEC-01 Offshore)', 'Sol-Caelum Sun Dial'],
+    armoryIds: ['arm-sol-aethelgard', 'arm-sol-veritas', 'arm-prim-sunken-arc']
   },
   {
     id: 'kaelros',
@@ -59,7 +67,15 @@ export const CONTINENTS_DATA = [
     description: 'A continent forged in perpetual winter. The warriors of Frosthollow carve geothermal cities into live volcanoes and ride armored frost-behemoths through blinding snowstorms.',
     capitalCity: 'Frostspire Hold',
     majorExport: 'Deep-Vein Frost-Iron, Leviathan Oil, Cryo-Runes',
-    militaryDoctrine: 'Geothermal Dreadnoughts & Frost-Rune Shocktroops'
+    militaryDoctrine: 'Geothermal Dreadnoughts & Frost-Rune Shocktroops',
+    historicalOrigin: 'Shattered sub-polar volcanic plate where magma fissures pierced ten-kilometer shelf ice during the Era I Elemental Cataclysm (c. 8,100 BCE), creating habitable geothermal calderas.',
+    ancientCivilizations: ['Archaic Fjord Rune-Smith Clans', 'Boreal Leviathan-Hunters of the First Thaw'],
+    extinctSpecies: ['Glacier-Back Mastodons', 'Abyssal Frost-Wyrms (migrated or slain before 1 AE)'],
+    majorWarsAndTransformations: ['Primordial Glaciation Lock (c. 5,600 BCE)', 'War of Three Thrones naval fjord sieges', '1492 AE Polar Armada Mobilization along SEC-01 & STR-05'],
+    uniqueResourcesAndMagic: ['Cryo-Frostfang Vein Cores', 'Sub-Glacial Leviathan Tallow', 'Geothermal Basalt-Steel'],
+    notableInhabitants: ['High Jarl Ragnar Iron-Blood', 'Ancestor-Jarl Skaldor Ice-Blood', 'Jarless Thora Frost-Wake'],
+    landmarksAndRuins: ['Frostspire Geothermal Anvils', 'Thunderhold Tidal Cliff Locks', 'Sub-Zero Shaft Alpha', 'Frozen Hull Graveyard'],
+    armoryIds: ['arm-kael-frostspire', 'arm-kael-thunderhold']
   },
   {
     id: 'virendra',
@@ -83,7 +99,15 @@ export const CONTINENTS_DATA = [
     description: 'Thornwyld is a wild, throbbing continent where trees grow miles into the sky. Its inhabitants weave runes directly into living plant DNA to create self-repairing organic battlements.',
     capitalCity: 'Yggdrasis, The Root-Spire',
     majorExport: 'Living Wood Armor, Regenerative Salves, Beast Cores',
-    militaryDoctrine: 'War-Beast Cavalry & Canopy Ranger Snipers'
+    militaryDoctrine: 'War-Beast Cavalry & Canopy Ranger Snipers',
+    historicalOrigin: 'Seeded in Era I (c. 7,600 BCE) when primordial Terra-Monolith sap reservoirs fused with giant angiosperm world-trees, lifting multi-tiered forest ecosystems miles above the damp basin floor.',
+    ancientCivilizations: ['Stone-Dryad Covenants', 'Bio-Arcane Canopy Weavers', 'Archaic Mycelial Builders of Root Sanctuary'],
+    extinctSpecies: ['Spine-Back Canopy Leviathans', 'Blight-Maw Spores (contained beneath Root-Bastion vaults)'],
+    majorWarsAndTransformations: ['Primordial Amber-Petrification Seal (c. 4,600 BCE)', 'War of Three Thrones border skirmishes', '1492 AE Defensive Pact along Emberfall & Verdant borders'],
+    uniqueResourcesAndMagic: ['Self-Regenerating Ironwood', 'Preservative Tree-Amber', 'Bio-Arcane Terra-Zephyr Grafts'],
+    notableInhabitants: ['Arch-Druidess Sylvana', 'Ranger General Sylvia', 'Sylvan World-Spirit (Rootbound)'],
+    landmarksAndRuins: ['Yggdrasis Root-Conservatory', 'Root-Bastion Petrifaction Crypt', 'Seven Oaks Conclave Ring', 'Verdant Coast Sky-Piers'],
+    armoryIds: ['arm-vir-yggdrasis', 'arm-vir-rootvault']
   },
   {
     id: 'ashenfell',
@@ -107,7 +131,15 @@ export const CONTINENTS_DATA = [
     description: 'The industrial power-house of the world. Heavy smoke billows from thousands of rune-foundries as Vulkrath crafts the guns, tanks, and cannons used in all continental conflicts.',
     capitalCity: 'Vulcanus Citadel',
     majorExport: 'Rune-Rifles, Heavy Steam Mortars, Fire-Salt Powder',
-    militaryDoctrine: 'Mass Armored Infantry & Railway Siege Artillery'
+    militaryDoctrine: 'Mass Armored Infantry & Railway Siege Artillery',
+    historicalOrigin: 'Born from continuous basalt shield eruptions in Era I (c. 8,400 BCE) where molten mineral plumes deposited thick bands of tungsten, sulfur, and Ignis-rich obsidian across cracked badlands.',
+    ancientCivilizations: ['Old Magma-Tamer Guilds', 'First Ashen Syndicate Forge-Lords', 'Black-Salt Cartels'],
+    extinctSpecies: ['Magma-Carapace Drakes', 'Cinder-Roach Swarms (domesticated or culled in early industrial expansion)'],
+    majorWarsAndTransformations: ['Primordial Elemental Rupture (8,400 BCE)', 'First Era Schism foundry arms race', 'Aegis Frontier Flashpoints artillery testing (1475–1489 AE)', '1492 AE Total Continental Mobilization'],
+    uniqueResourcesAndMagic: ['Meteoric Tungsten-Basalt', 'Sulfur-Nitrified Black-Salt', 'Pressurized Ignis-Prime Combustion Boilers'],
+    notableInhabitants: ['Arch-Marshal Darius Ignis', 'Kaldris the Unmelted (Sealed Core)', 'Emberfall Ordinance Overseers'],
+    landmarksAndRuins: ['Vulcanus Blast Citadels', 'Emberfall Steam & Pyre Works', 'Magma Trench Dike-Nine', 'Obsidian Rail Terminus'],
+    armoryIds: ['arm-ash-vulcanus', 'arm-ash-emberfall']
   },
   {
     id: 'nadirah',
@@ -131,7 +163,15 @@ export const CONTINENTS_DATA = [
     description: 'Suspended miles above the ocean by anti-gravity rune anomalies. Aetherion boasts vast fleets of sky-dreadnoughts and controls all aerial trade routes between continents.',
     capitalCity: 'Aero-Nadir Apex',
     majorExport: 'Anti-Gravity Engines, Wind-Crystal Batteries, Sky Maps',
-    militaryDoctrine: 'Aerial Battleship Squadrons & Sky-Diver Boarding Units'
+    militaryDoctrine: 'Aerial Battleship Squadrons & Sky-Diver Boarding Units',
+    historicalOrigin: 'Formed when geomagnetic lodestone strata fractured upward during the late Primordial War (c. 4,300 BCE), buoyed permanently by inverse Zephyr-gravity deposits above Aetheria’s equatorial gyre.',
+    ancientCivilizations: ['Lodestone Horizon Architects', 'Old Cloud-Archipelago Navigators', 'High Sky-Fleet Guilds'],
+    extinctSpecies: ['Stratospheric Roc Titans', 'Gale-Ray Leviathans (rare relics preserved in Hover-Spire)'],
+    majorWarsAndTransformations: ['Primordial Magnetic Inversion (c. 4,300 BCE)', 'War of Three Thrones sky-convoy blockades', '1492 AE Sky-Lane Patrols & Smuggler Pursuits (Arc II Theater)'],
+    uniqueResourcesAndMagic: ['Buoyant Lodestone Ore', 'Feather-Light Titanium-Aerogel', 'Condensed Lightning Wind-Crystals'],
+    notableInhabitants: ['Grand Admiral Tariq Al-Nadir', 'Vice-Admiral Mireya Wind-Chart', 'Kestrel-Fleet Privateers'],
+    landmarksAndRuins: ['Aero-Nadir Cloud-Shipyards', 'Hover-Spire Resonant Lathes', 'Nimbus Wind-Docks', 'Pier Nine Cloud-Tether'],
+    armoryIds: ['arm-nad-aeronadir', 'arm-nad-hoverspire']
   },
   {
     id: 'umbralis',
@@ -155,7 +195,15 @@ export const CONTINENTS_DATA = [
     description: 'A treacherous continent of twilight chasms and hidden underworld empires. Noxmourn shapes world history from the shadows through covert intelligence, poison, and void magic.',
     capitalCity: 'Nox-Eternal',
     majorExport: 'Covert Intelligence, Void-Ore Blades, Veil-Cloaks',
-    militaryDoctrine: 'Veil-Walker Assassins & Subterranean Drill Fleets'
+    militaryDoctrine: 'Veil-Walker Assassins & Subterranean Drill Fleets',
+    historicalOrigin: 'Carved across vast limestone and obsidian karst vaults that collapsed beneath ocean trenches after the First Era Schism (c. 2,780 BCE), illuminated solely by deep mineral glow and Void rifts.',
+    ancientCivilizations: ['Proto-Noxmourn Seal-Wardens', 'Seven-Mask Conclave Founding Houses', 'Dusk-Veil Assassin Guilds'],
+    extinctSpecies: ['Pale Trench Serpents', 'Sunless Shadow-Stalkers (confined to Void Gate rifts)'],
+    majorWarsAndTransformations: ['First Era Schism tectonic veil-collapse (2,780–2,750 BCE)', 'War of Three Thrones subterranean covert interventions', '1492 AE Cold Stalemate & Deep Drill Mobilization'],
+    uniqueResourcesAndMagic: ['Light-Absorbing Void-Ore', 'Bioluminescent Void-Mercury', 'Umbra-Abyss Shadow Silk'],
+    notableInhabitants: ['Shadow Sovereign Vespera Nightshade', 'Dreadlord Malakor', 'Erebus (Void Leviathan — Sealed/Dormant)'],
+    landmarksAndRuins: ['Nox-Eternal Crypt Forges', 'Abyssal Void Gate Lock-Vaults', 'Eclipse Trench Shadow Market', 'Dusk Spire'],
+    armoryIds: ['arm-umb-noxeternal', 'arm-umb-voidgate']
   },
   {
     id: 'aethelheim',
@@ -179,6 +227,14 @@ export const CONTINENTS_DATA = [
     description: 'The holiest site on Aetheria where the 49 Supremes periodically gather. Its crystalline towers channel energy directly from the astral cosmos.',
     capitalCity: 'The Zenith Spire',
     majorExport: 'Supreme Artifacts, Celestial Catalyst Shards, Spell Grimoires',
-    militaryDoctrine: 'Rune-Paladins & Astral Energy Behemoths'
+    militaryDoctrine: 'Rune-Paladins & Astral Energy Behemoths',
+    historicalOrigin: 'Oldest stabilized continental anchor on Aetheria (Pre-Genesis c. 10,000+ BCE), formed atop prismatic crystal shelves where astral resonance naturally suppresses seismic drift.',
+    ancientCivilizations: ['Pre-Genesis Axiom Architects', 'First-Era Astral Ward-Masons', 'Celestial Concordat Academies'],
+    extinctSpecies: ['Starlight Choir Constructs (mostly dormant inside Zenith vaults)', 'Null-Moth Leviathans'],
+    majorWarsAndTransformations: ['Primordial Axiom Sealing', 'First Era Schism spell-cancellation ward construction (2,780 BCE)', '1492 AE Halo Vault Three Breach & Arc I Containment'],
+    uniqueResourcesAndMagic: ['Starlight Prism-Quartz', 'Null-Granite Cancellation Blocks', 'Twelvefold Cancellation Brass'],
+    notableInhabitants: ['Aetherion-Zero (Lv 999)', 'High Supreme Arbiter Seraphon', 'High Scholar Aurelia Sunforge'],
+    landmarksAndRuins: ['The Zenith Spire & Concordat Reliquary', 'Halo Monolith Vaults (Vault Three)', 'Starlight Ring Sanctuary', 'Pre-Genesis Zero-Stratum Archive'],
+    armoryIds: ['arm-aeth-halomonolith', 'arm-aeth-zenith', 'arm-prim-pregenesis']
   }
 ];

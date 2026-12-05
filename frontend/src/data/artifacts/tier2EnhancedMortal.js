@@ -58,7 +58,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -72,6 +71,11 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
         "chapterId": 2,
         "eventType": "Modification & Discovery",
         "summary": "Zero corrects Vane’s Fifth Circuit flaw in three pinched copper tweaks."
+      },
+      {
+        "chapterId": 3,
+        "eventType": "Featured Presence",
+        "summary": "Featured in Chapter 3 (Margins of the Broken Slate) during Volume One: The Unwritten Absolute."
       }
     ],
     "relatedCharacterIds": [
@@ -79,7 +83,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "1486 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Burnished Copper, Micro-Etched Solar Quartz Filament, Blown Crown Glass, quenched and tuned with Lux-Sol (Pure Zero-Bleed Coherence) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Apothecary Old Bram fulfilling Rune Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Fragile crown glass housing breaks if dropped. Sustained operation imposes Trace dust (near-zero waste) upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-zero-compass",
@@ -141,7 +153,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "nadirah"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -151,7 +162,28 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       10,
       40,
       44,
-      45
+      45,
+      46,
+      47,
+      50,
+      51,
+      57,
+      60,
+      62,
+      65,
+      69,
+      72,
+      78,
+      79,
+      82,
+      85,
+      93,
+      96,
+      99,
+      105,
+      108,
+      109,
+      110
     ],
     "chapterAppearances": [
       {
@@ -160,9 +192,129 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
         "summary": "Zero takes a dropped surveyor’s brass compass and cloak near Vault Three."
       },
       {
+        "chapterId": 10,
+        "eventType": "Featured Presence",
+        "summary": "Featured in Chapter 10 (Corsair Clouds and Cold Brass) during Volume One: The Unwritten Absolute."
+      },
+      {
         "chapterId": 40,
         "eventType": "Recovered & Recalibrated",
         "summary": "Zero reclaims his compass after exposing circuit falsification across Vane tables."
+      },
+      {
+        "chapterId": 44,
+        "eventType": "Featured Presence",
+        "summary": "Featured in Chapter 44 (Horizon From the South Rail) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 45,
+        "eventType": "Featured Presence",
+        "summary": "Featured in Chapter 45 (Down Into the Brass Wind) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 46,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 46 (Brass Harbors of the Lower Sky) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 47,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 47 (The Governor Choke in Vane's Coil) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 50,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 50 (Casting Off for Stormhaven) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 51,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 51 (Into the Wind-Shear Lanes) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 57,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 57 (The Coded Brass Cylinder) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 60,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 60 (Ascending to Hover-Spire) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 62,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 62 (The Outer Turbine Archives) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 65,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 65 (Dual-Phase Flywheel on Bench Six) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 69,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 69 (Grounding the Spinning Wheel) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 72,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 72 (Chains Beneath the Crystal Reef) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 78,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 78 (Broken Chains on the Western Reefs) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 79,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 79 (Triangle Arrays Over White Foam) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 82,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 82 (Shakedown Off Reef Three) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 85,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 85 (Twin Dampers on the Spine) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 93,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 93 (Night Watch in the Cloud Eddy) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 96,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 96 (Cradle of the Violet Scream) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 99,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 99 (Inverting the Double Arc) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 105,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 105 (New Skin Over Copper Scars) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 108,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 108 (Rails, Brass, and Eastern Dispatches) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 109,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 109 (The Twentieth Ring in Open Channel) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 110,
+        "eventType": "Arc II Deployment",
+        "summary": "Featured in Chapter 110 (Solid Ground Under Iron Roads) during Volume One: The Unwritten Absolute."
       }
     ],
     "relatedCharacterIds": [
@@ -170,7 +322,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "1484 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Precision Engraved Brass, Ruby Pivots, Null-Quartz Hair-Sliver, quenched and tuned with Lux-Sol / Zephyr Resonance Needle stabilizing lattices.",
+    "intendedWielder": "Commissioned for Halo Quarry Survey Corps fulfilling Rune Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "High electromagnetic discharge near overloaded Ignis turbines temporarily spins the needle. Sustained operation imposes Passive ambient field induction upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-nullified-carbine",
@@ -233,7 +393,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "ashenfell"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Sealed",
@@ -260,7 +419,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "1488 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Vulcanite Rifled Steel, Engraved Brass Receiver, Oiled Walnut, quenched and tuned with Ignis-Vulkan (Deadened) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Halo Quarry Three Watchman fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Primer chamber remains permanently inertial-locked. Sustained operation imposes 1 Ignis-Salt Primer per 6 rounds upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Veritas Gunsmith Charter Foundries following continental containment audits; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-enh-halo-cryo-collar",
@@ -319,7 +486,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Damaged",
@@ -339,7 +505,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "1479 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Frost-Iron Alloy & Vulcanized Asbestos Gasket, quenched and tuned with Cryo-Glacius Pressure Coolant stabilizing lattices.",
+    "intendedWielder": "Commissioned for Halo Conduit Maintenance Division fulfilling Elemental Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Compromised gasket fails under torsion wrenches or thermal shock. Sustained operation imposes Cryo coolant loop upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Sustained structural rune-line shear during historical hostilities; surviving core plated inside stabilizing cradle at Halo Monolith Vaults & Sub-Spire Null Caches while partial re-calibration continues in 1492 AE."
   },
   {
     "id": "art-enh-3",
@@ -400,7 +574,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -410,7 +583,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "1160 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Sun-Tempered Auric Steel & Solar Quartz with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Grand Reach of Caelumgard Strike Officers fulfilling Elemental Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-63",
@@ -481,7 +662,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "1114 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ash-Crags Military Command Strike Officers fulfilling Elemental Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-43",
@@ -542,7 +731,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -552,7 +740,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "1134 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Living Iron-Oak & Mineralized Amber with Lux Catalyst Core, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Root-Bastion Druidic Theocracy Strike Officers fulfilling Elemental Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Umbra Void Absorption; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-23",
@@ -613,7 +809,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -623,7 +818,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "742 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Sub-Zero Frost-Iron & Leviathan Bone with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Stormhaven Maritime Realm Strike Officers fulfilling Elemental Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-1",
@@ -684,7 +887,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -694,7 +896,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "918 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Grand Sun Kingdom of Aethelgard Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-21",
@@ -755,7 +965,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -765,7 +974,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "984 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone with Lux Catalyst Core, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for High Jarls Kingdom of Frostspire Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Umbra Void Absorption; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-61",
@@ -836,7 +1053,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "872 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Iron Citadel of Vulcanus Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-41",
@@ -897,7 +1122,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -907,7 +1131,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "892 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Canopy Sovereign Kingdom of Yggdrasis Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-27",
@@ -978,7 +1210,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "258 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag with Lux Catalyst Core, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Basalt Blast Fortress Domain Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Umbra Void Absorption; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-67",
@@ -1039,7 +1279,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -1050,7 +1289,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "630 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Void-Tempered Basalt & Cold Shadow-Silver with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Obsidian Chasm Mining Kingdom Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-47",
@@ -1121,7 +1368,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "328 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Spin-Spun Wind-Alloy & Hollow Brass with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Strato-Haven Guild Fleetland Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-7",
@@ -1182,7 +1437,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -1192,7 +1446,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "354 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Biom-Synthesis Guildland Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-rune-cryo-steel-greatsword",
@@ -1254,8 +1516,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -1267,7 +1527,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "604 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Geothermal Rib-Carving Clans of Frostspire Hold Vanguard fulfilling Swords and Blades mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Requires continuous ambient vapor or frost-vein crystals; thermal backlash destabilizes matrices inside deep calderas. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-rune-frost-vein-great-axe",
@@ -1328,8 +1596,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -1341,7 +1607,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "712 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Geothermal Rib-Carving Clans of Frostspire Hold Vanguard fulfilling Rune Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Requires continuous ambient vapor or frost-vein crystals; thermal backlash destabilizes matrices inside deep calderas. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-rune-ignis-lever-action-carbi",
@@ -1403,8 +1677,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-three-thrones",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -1417,7 +1689,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "292 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Basalt Caldera Smiths of Vulcanus & Pyro-Salt Guilds Vanguard fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Sustained overcharge melts uncooled brass chambers unless insulated with obsidian salts. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-rune-ignis-rune-sniper-rifle",
@@ -1479,8 +1759,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-three-thrones",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -1493,7 +1771,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "992 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Basalt Caldera Smiths of Vulcanus & Pyro-Salt Guilds Vanguard fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Sustained overcharge melts uncooled brass chambers unless insulated with obsidian salts. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-rune-living-iron-oak-staff",
@@ -1556,8 +1842,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "ashenfell"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-three-thrones",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -1570,7 +1854,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "475 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Root-Spires of Yggdrasis & Basalt Bastion Builders Vanguard fulfilling Magical Staffs and Wands mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zero structural conductivity in deep stratospheric sky-realms isolated from lithic bedrock. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-rune-shadow-rune-revolvers",
@@ -1633,8 +1925,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental",
       "war-ascension-convergence"
@@ -1648,7 +1938,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "840 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Void-Tempered Basalt & Cold Shadow-Silver, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Shadow-Scribes of Nox-Eternal & Primordial Gateway Keepers Vanguard fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Unauthorized over-channeling erodes caster sanity and risks awakening sealed abyssal anomalies. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-rune-sol-rune-rifle",
@@ -1710,8 +2008,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
-      "war-three-thrones",
       "war-5th-continental",
       "war-ascension-convergence"
     ],
@@ -1724,7 +2020,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "1160 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sun-Quartz Temple Priesthood of Aethelgard & Zenith Monks Vanguard fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Peak output severely dampened inside total solar eclipses or dense Umbral Void singularities. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-rune-veil-step-obsidian-dagge",
@@ -1788,8 +2092,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental",
       "war-ascension-convergence"
@@ -1803,7 +2105,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "1460 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Void-Tempered Basalt & Cold Shadow-Silver, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Shadow-Scribes of Nox-Eternal & Primordial Gateway Keepers Vanguard fulfilling Daggers and Assassination Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Unauthorized over-channeling erodes caster sanity and risks awakening sealed abyssal anomalies. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-rune-zephyr-weave-recurve-bow",
@@ -1866,7 +2176,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -1879,7 +2188,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "357 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Spin-Spun Wind-Alloy & Hollow Brass, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for High-Altitude Wyrm-Watchers of Aero-Nadir & Hover-Spire Mechanists Vanguard fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Loses lift vector cohesion if tethered inside high-density Terra-Geo grounding arrays. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-64",
@@ -1950,7 +2267,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "509 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Spin-Spun Wind-Alloy & Hollow Brass with Terra Catalyst Core, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Altair Floating Citadel Realm Strike Officers fulfilling Spears and Polearms mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zephyr Vacuum Severance; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-4",
@@ -2011,7 +2336,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2021,7 +2345,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "233 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone with Terra Catalyst Core, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Boreal Glacial Principality Strike Officers fulfilling Spears and Polearms mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zephyr Vacuum Severance; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-44",
@@ -2092,7 +2424,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "1255 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Vulcanite Damascus & Tempered Obsidian Slag with Umbra Catalyst Core, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Emberfall Industrial Hegemony Strike Officers fulfilling Spears and Polearms mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lux-Sol Purifying Flash; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-24",
@@ -2153,7 +2493,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2163,7 +2502,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "379 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sylva Arch-Dominion Strike Officers fulfilling Spears and Polearms mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-53",
@@ -2224,7 +2571,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2234,7 +2580,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "1099 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz with Terra Catalyst Core, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Grand Sun Kingdom of Aethelgard Strike Officers fulfilling Elemental Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zephyr Vacuum Severance; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-28",
@@ -2305,7 +2659,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "541 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag with Umbra Catalyst Core, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vulcan Foundry Principality Strike Officers fulfilling Daggers and Assassination Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lux-Sol Purifying Flash; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-73",
@@ -2366,7 +2728,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2376,7 +2737,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "181 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for High Jarls Kingdom of Frostspire Strike Officers fulfilling Elemental Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-33",
@@ -2437,7 +2806,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -2448,7 +2816,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "385 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Void-Tempered Basalt & Cold Shadow-Silver with Umbra Catalyst Core, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Gloom-Spire Alchemy Patriarchate Strike Officers fulfilling Elemental Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lux-Sol Purifying Flash; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-13",
@@ -2519,7 +2895,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "359 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Spin-Spun Wind-Alloy & Hollow Brass with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Hover-Spire Anti-Grav Principality Strike Officers fulfilling Elemental Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-48",
@@ -2590,7 +2974,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "449 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Spin-Spun Wind-Alloy & Hollow Brass with Terra Catalyst Core, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Zephyr Corsairs Sovereign Dominion Strike Officers fulfilling Daggers and Assassination Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zephyr Vacuum Severance; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-8",
@@ -2651,7 +3043,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2661,7 +3052,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "717 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Flora-Vales Sovereign March Strike Officers fulfilling Daggers and Assassination Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-68",
@@ -2722,7 +3121,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -2733,7 +3131,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "671 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Void-Tempered Basalt & Cold Shadow-Silver with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Veil-Bound Espionage Directorate Strike Officers fulfilling Daggers and Assassination Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-42",
@@ -2794,7 +3200,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2804,7 +3209,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "1013 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber with Terra Catalyst Core, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Arbor Reach Principality Strike Officers fulfilling Swords and Blades mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zephyr Vacuum Severance; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-22",
@@ -2865,7 +3278,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -2875,7 +3287,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "621 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone with Umbra Catalyst Core, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ironmark Sovereign Clanland Strike Officers fulfilling Swords and Blades mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lux-Sol Purifying Flash; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-62",
@@ -2946,7 +3366,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "1235 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Vulcanite Damascus & Tempered Obsidian Slag with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Pyro-Salt Free Guilds Republic Strike Officers fulfilling Swords and Blades mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-2",
@@ -3007,7 +3435,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3017,7 +3444,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "1281 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Sun-Tempered Auric Steel & Solar Quartz with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Veritas Free Republic Strike Officers fulfilling Swords and Blades mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-31",
@@ -3088,7 +3523,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "1433 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Spin-Spun Wind-Alloy & Hollow Brass with Terra Catalyst Core, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Cloud-Crest Sky Patrol Domain Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zephyr Vacuum Severance; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-11",
@@ -3159,7 +3602,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "1407 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag with Umbra Catalyst Core, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ash-Crags Military Command Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lux-Sol Purifying Flash; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-71",
@@ -3220,7 +3671,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3230,7 +3680,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "423 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz with Umbra Catalyst Core, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Grand Duchy of Luminis Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lux-Sol Purifying Flash; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-51",
@@ -3291,7 +3749,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -3301,7 +3758,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "1341 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Starlight Bronze & Monolithic Null-Quartz with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Celestial Spire Kingdom of Zenith Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-46",
@@ -3372,7 +3837,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "207 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Vulcanite Damascus & Tempered Obsidian Slag with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Obsidian Munitions Union Strike Officers fulfilling Armour and Protective Equipment mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-66",
@@ -3433,7 +3906,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -3444,7 +3916,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "751 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Void-Tempered Basalt & Cold Shadow-Silver with Umbra Catalyst Core, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Subterranean Sovereign Kingdom of Nox-Eternal Strike Officers fulfilling Armour and Protective Equipment mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lux-Sol Purifying Flash; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-26",
@@ -3505,7 +3985,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3515,7 +3994,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "1427 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Living Iron-Oak & Mineralized Amber with Terra Catalyst Core, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Verdant Coast Free Ports Strike Officers fulfilling Armour and Protective Equipment mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zephyr Vacuum Severance; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-6",
@@ -3576,7 +4063,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3586,7 +4072,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "475 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Sub-Zero Frost-Iron & Leviathan Bone with Umbra Catalyst Core, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Frost-Vein Mining Directorate Strike Officers fulfilling Armour and Protective Equipment mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lux-Sol Purifying Flash; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-57",
@@ -3647,7 +4141,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3657,7 +4150,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "293 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Sub-Zero Frost-Iron & Leviathan Bone with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Glacius Free Fjord Confederation Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-17",
@@ -3718,7 +4219,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -3728,7 +4228,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "843 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Pre-Genesis Primordial Axiom Repository using Starlight Bronze & Monolithic Null-Quartz with Umbra Catalyst Core, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Starlight Ring Sanctuary Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lux-Sol Purifying Flash; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-77",
@@ -3789,7 +4297,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3799,7 +4306,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "665 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber with Umbra Catalyst Core, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Evergreen Canopy Commonwealth Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lux-Sol Purifying Flash; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-37",
@@ -3860,7 +4375,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -3870,7 +4384,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "869 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz with Terra Catalyst Core, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Holy Patriarchate of Sol-Caelum Strike Officers fulfilling Bows and Ranged Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zephyr Vacuum Severance; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-30",
@@ -3941,7 +4463,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "264 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Spin-Spun Wind-Alloy & Hollow Brass with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Nimbus Wind-Docks Free Republic Strike Officers fulfilling Rune Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-10",
@@ -4012,7 +4542,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "1286 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Vulcanite Damascus & Tempered Obsidian Slag with Terra Catalyst Core, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Pyro-Salt Free Guilds Republic Strike Officers fulfilling Rune Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zephyr Vacuum Severance; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-50",
@@ -4073,7 +4611,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -4084,7 +4621,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "1462 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Void-Tempered Basalt & Cold Shadow-Silver with Umbra Catalyst Core, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Eclipse Trench Free Syndicate Strike Officers fulfilling Rune Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lux-Sol Purifying Flash; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-ignition-boilers",
@@ -4146,7 +4691,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "ashenfell"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Destroyed",
@@ -4164,6 +4708,16 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
         "summary": "Found rigged to Bore timetables fifty fathoms below Halo."
       },
       {
+        "chapterId": 28,
+        "eventType": "Featured Presence",
+        "summary": "Featured in Chapter 28 (Schedule of the Fracture) during Volume One: The Unwritten Absolute."
+      },
+      {
+        "chapterId": 30,
+        "eventType": "Featured Presence",
+        "summary": "Featured in Chapter 30 (Fifth Resonance Through Stone) during Volume One: The Unwritten Absolute."
+      },
+      {
         "chapterId": 37,
         "eventType": "Neutralized",
         "summary": "Demolition charges disrupted amid gallery collapse."
@@ -4174,7 +4728,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "1480 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Riveted Basalt Cast Iron, Copper Ignis Coils, quenched and tuned with Ignis-Vulkan Pressure stabilizing lattices.",
+    "intendedWielder": "Commissioned for Smuggled Syndicate Cell fulfilling Elemental Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Prone to catastrophic thermal rupture if radiator bleed valves jam. Sustained operation imposes High Sol-Salt Crystal batch upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-70",
@@ -4235,7 +4797,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -4245,7 +4806,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "302 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Starlight Bronze & Monolithic Null-Quartz with Terra Catalyst Core, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ethereal Anchor Sovereign Watch Strike Officers fulfilling Rune Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zephyr Vacuum Severance; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-34",
@@ -4306,7 +4875,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -4316,7 +4884,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "748 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Starlight Bronze & Monolithic Null-Quartz with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Astral Prism High Theocracy Strike Officers fulfilling Spears and Polearms mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-5",
@@ -4377,7 +4953,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4387,7 +4962,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "1402 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Sub-Zero Frost-Iron & Leviathan Bone with Lux Catalyst Core, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Glacius Free Fjord Confederation Strike Officers fulfilling Shields and Defensive Relics mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Umbra Void Absorption; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-65",
@@ -4458,7 +5041,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-hoverspire",
+    "armoryName": "Hover-Spire Resonant Lathes & Lodestone Vault",
+    "creationDate": "388 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Hover-Spire Resonant Lathes & Lodestone Vault using Spin-Spun Wind-Alloy & Hollow Brass with Lux Catalyst Core, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Hover-Spire Anti-Grav Principality Strike Officers fulfilling Shields and Defensive Relics mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Umbra Void Absorption; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Hover-Spire Resonant Lathes & Lodestone Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-74",
@@ -4519,7 +5110,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4529,7 +5119,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "786 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ironmark Sovereign Clanland Strike Officers fulfilling Spears and Polearms mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-14",
@@ -4590,7 +5188,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -4601,7 +5198,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "480 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Void-Tempered Basalt & Cold Shadow-Silver with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Subterranean Sovereign Kingdom of Nox-Eternal Strike Officers fulfilling Spears and Polearms mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-25",
@@ -4662,7 +5267,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4672,7 +5276,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "500 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Evergreen Canopy Commonwealth Strike Officers fulfilling Shields and Defensive Relics mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-45",
@@ -4743,7 +5355,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "1376 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Vulcanite Damascus & Tempered Obsidian Slag with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ironclad Steam Directorate Strike Officers fulfilling Shields and Defensive Relics mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-54",
@@ -4804,7 +5424,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4814,7 +5433,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "656 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Sun-Tempered Auric Steel & Solar Quartz with Lux Catalyst Core, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Veritas Free Republic Strike Officers fulfilling Spears and Polearms mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Umbra Void Absorption; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-78",
@@ -4875,7 +5502,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4885,7 +5511,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "1270 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Living Iron-Oak & Mineralized Amber with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Verdant Coast Free Ports Strike Officers fulfilling Daggers and Assassination Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-58",
@@ -4946,7 +5580,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -4956,7 +5589,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "1140 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Sub-Zero Frost-Iron & Leviathan Bone with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Frost-Vein Mining Directorate Strike Officers fulfilling Daggers and Assassination Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-38",
@@ -5017,7 +5658,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5027,7 +5667,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "586 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Sun-Tempered Auric Steel & Solar Quartz with Lux Catalyst Core, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Aegis Fortress-Kingdom of Veritas Strike Officers fulfilling Daggers and Assassination Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Umbra Void Absorption; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-18",
@@ -5088,7 +5736,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -5098,7 +5745,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "964 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Starlight Bronze & Monolithic Null-Quartz with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ethereal Anchor Sovereign Watch Strike Officers fulfilling Daggers and Assassination Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-12",
@@ -5169,7 +5824,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "238 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Spin-Spun Wind-Alloy & Hollow Brass with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Altair Floating Citadel Realm Strike Officers fulfilling Swords and Blades mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-72",
@@ -5230,7 +5893,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5240,7 +5902,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "1350 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sovereign Principality of Aurumvale Strike Officers fulfilling Swords and Blades mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-32",
@@ -5301,7 +5971,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -5312,7 +5981,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "506 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Void-Tempered Basalt & Cold Shadow-Silver with Lux Catalyst Core, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Dusk-Veil Assassin Dominion Strike Officers fulfilling Swords and Blades mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Umbra Void Absorption; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-52",
@@ -5373,7 +6050,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -5383,7 +6059,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "1220 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Starlight Bronze & Monolithic Null-Quartz with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Halo Monolithic Commonwealth Strike Officers fulfilling Swords and Blades mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-29",
@@ -5454,7 +6138,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "662 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Spin-Spun Wind-Alloy & Hollow Brass with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for High Apex Cloud Kingdom of Aero-Nadir Strike Officers fulfilling Magical Staffs and Wands mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-war-relay-plates",
@@ -5518,7 +6210,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5539,7 +6230,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "1478 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Silvered Optical Quartz, Hinged Mahogany & Brass Case, quenched and tuned with Lux-Sol / Zephyr Carrier Wave stabilizing lattices.",
+    "intendedWielder": "Commissioned for Zarathune–Aetherion Liaison Command fulfilling Dimensional Artifacts mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Blocked by dense volcanic ash plumes or nocturnal cloud banks. Sustained operation imposes Minimal Solar Capacitor spark upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-69",
@@ -5600,7 +6299,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -5610,7 +6308,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-prim-pregenesis",
+    "armoryName": "Pre-Genesis Primordial Axiom Repository",
+    "creationDate": "550 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Pre-Genesis Primordial Axiom Repository using Starlight Bronze & Monolithic Null-Quartz with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Starlight Ring Sanctuary Strike Officers fulfilling Magical Staffs and Wands mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Pre-Genesis Primordial Axiom Repository, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-49",
@@ -5671,7 +6377,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -5682,7 +6387,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "570 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Void-Tempered Basalt & Cold Shadow-Silver with Lux Catalyst Core, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Abyssal Void Gate Bastion Strike Officers fulfilling Magical Staffs and Wands mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Umbra Void Absorption; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-9",
@@ -5753,7 +6466,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "596 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Iron Citadel of Vulcanus Strike Officers fulfilling Magical Staffs and Wands mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-36",
@@ -5814,7 +6535,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5824,7 +6544,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "990 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Radiant March of Aurelia Strike Officers fulfilling Armour and Protective Equipment mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-56",
@@ -5885,7 +6613,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5895,7 +6622,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "414 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Boreal Glacial Principality Strike Officers fulfilling Armour and Protective Equipment mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-76",
@@ -5956,7 +6691,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -5966,7 +6700,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "544 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber with Lux Catalyst Core, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sylva Arch-Dominion Strike Officers fulfilling Armour and Protective Equipment mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Umbra Void Absorption; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-16",
@@ -6027,7 +6769,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -6038,7 +6779,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "722 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Void-Tempered Basalt & Cold Shadow-Silver with Lux Catalyst Core, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Veil-Bound Espionage Directorate Strike Officers fulfilling Armour and Protective Equipment mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Umbra Void Absorption; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-20",
@@ -6099,7 +6848,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6109,7 +6857,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "863 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sovereign Principality of Aurumvale Strike Officers fulfilling Rune Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-80",
@@ -6180,7 +6936,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "557 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag with Zephyr Catalyst Core, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vulcan Foundry Principality Strike Officers fulfilling Rune Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Terra-Geo Grounding Anchor; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 2,500 Sky-Shard Cores upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-40",
@@ -6241,7 +7005,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6251,7 +7014,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "771 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone with Ignis Catalyst Core, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Nordspire Runic Bastion Strike Officers fulfilling Rune Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Cryo-Abyssal Submersion; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 1,200 Sol-Salt Shards / activation upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-60",
@@ -6312,7 +7083,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6322,7 +7092,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "993 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber with Lux Catalyst Core, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Flora-Vales Sovereign March Strike Officers fulfilling Rune Weapons mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Umbra Void Absorption; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 5,000 Celestial Catalyst Shards upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-55",
@@ -6383,7 +7161,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6393,7 +7170,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "535 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Sun-Tempered Auric Steel & Solar Quartz with Umbra Catalyst Core, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Grand Reach of Caelumgard Strike Officers fulfilling Shields and Defensive Relics mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lux-Sol Purifying Flash; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-15",
@@ -6454,7 +7239,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-aegis-flashpoints",
       "war-5th-continental"
     ],
@@ -6465,7 +7249,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "601 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Void-Tempered Basalt & Cold Shadow-Silver with Terra Catalyst Core, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Obsidian Chasm Mining Kingdom Strike Officers fulfilling Shields and Defensive Relics mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zephyr Vacuum Severance; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-35",
@@ -6526,7 +7318,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-first-era-schism",
       "war-ascension-convergence"
     ],
     "conditionStatus": "Active",
@@ -6536,7 +7327,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "627 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Starlight Bronze & Monolithic Null-Quartz with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Prism-Plateau Holy Monarchy Strike Officers fulfilling Shields and Defensive Relics mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-75",
@@ -6597,7 +7396,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6607,7 +7405,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "907 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Sub-Zero Frost-Iron & Leviathan Bone with Terra Catalyst Core, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Stormhaven Maritime Realm Strike Officers fulfilling Shields and Defensive Relics mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zephyr Vacuum Severance; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-79",
@@ -6678,7 +7484,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "1391 AE",
+    "creationDateType": "Confirmed",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Basalt Blast Fortress Domain Strike Officers fulfilling Magical Staffs and Wands mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-19",
@@ -6739,7 +7553,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6749,7 +7562,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "1085 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz with Cryo Catalyst Core, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Grand Duchy of Luminis Strike Officers fulfilling Magical Staffs and Wands mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Ignis-Vulkan Overcharge; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 950 Frost-Vein Crystals upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-59",
@@ -6810,7 +7631,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6820,7 +7640,15 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "1019 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber with Terra Catalyst Core, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Biom-Synthesis Guildland Strike Officers fulfilling Magical Staffs and Wands mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Zephyr Vacuum Severance; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 800 Obsidian Salts upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-enh-39",
@@ -6881,7 +7709,6 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-three-thrones",
       "war-5th-continental"
     ],
     "conditionStatus": "Active",
@@ -6891,6 +7718,14 @@ export const TIER_2_ENHANCED_MORTAL_ARTIFACTS = [
     "relatedCharacterIds": [],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "465 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Sub-Zero Frost-Iron & Leviathan Bone with Umbra Catalyst Core, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Thunderhold Jarl-Domain Strike Officers fulfilling Magical Staffs and Wands mandates within Enhanced Mortal Artifacts rank limits.",
+    "drawbacksAndCosts": "Lux-Sol Purifying Flash; overcharging strains barrel gaskets without cooling intervals. Sustained operation imposes 4,200 Abyssal Shadow Essence upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   }
 ];

@@ -67,7 +67,10 @@ export function KingdomDetailsPage() {
   const rulerStatusMeta = ruler ? getExistenceStatusMeta(ruler.existenceStatus || 'Alive') : null;
   const rulerRankMeta = ruler ? getGlobalLeaderRankMap().get(ruler.id) : null;
   const kingdomRoster = getKingdomLegendaryRoster(kingdom.id);
-  const kingdomDossier = resolveKingdomDossier(kingdom.id);
+  const rawDossier = resolveKingdomDossier(kingdom.id);
+  const enrichedKingdom = rawDossier?.kingdom || kingdom;
+  const kingdomArmory = rawDossier?.armory || null;
+  const kingdomDossier = rawDossier;
 
   return (
     <main className="min-h-screen bg-void-950 text-white pt-24 pb-20 px-4 md:px-12">
@@ -159,8 +162,70 @@ export function KingdomDetailsPage() {
                 <Sparkles className="w-5 h-5 text-gold-400" /> Historical & Geopolitical Chronicle
               </h2>
               <p className="text-sm sm:text-base text-gray-300 font-sans leading-relaxed">
-                {kingdom.description}
+                {enrichedKingdom.description}
               </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4 mt-4 border-t border-gray-800/80 text-xs">
+                <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
+                  <span className="text-[10px] font-mono uppercase text-gold-400 font-bold block">
+                    Foundation &amp; Founder ({enrichedKingdom.foundationDateType})
+                  </span>
+                  <div className="text-white font-semibold">{enrichedKingdom.foundationDate}</div>
+                  <div className="text-gray-400 font-sans">{enrichedKingdom.founder}</div>
+                </div>
+                <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
+                  <span className="text-[10px] font-mono uppercase text-emerald-400 font-bold block">
+                    Military Doctrine &amp; Organization
+                  </span>
+                  <div className="text-gray-200 font-sans leading-snug">{enrichedKingdom.militaryOrganization}</div>
+                </div>
+                <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
+                  <span className="text-[10px] font-mono uppercase text-sky-400 font-bold block">
+                    Government Structure
+                  </span>
+                  <div className="text-gray-300 font-sans leading-snug">{enrichedKingdom.governmentStructure}</div>
+                </div>
+                <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
+                  <span className="text-[10px] font-mono uppercase text-purple-400 font-bold block">
+                    Culture &amp; Traditions
+                  </span>
+                  <div className="text-gray-300 font-sans leading-snug">{enrichedKingdom.culturalTraditions}</div>
+                </div>
+              </div>
+
+              {enrichedKingdom.majorSettlements?.length > 0 && (
+                <div className="pt-4 mt-4 border-t border-gray-800/80 space-y-2 text-xs">
+                  <span className="text-[10px] font-mono uppercase text-gray-400 font-bold block">
+                    Major Settlements &amp; Strategic Citadels
+                  </span>
+                  <div className="flex flex-wrap gap-2">
+                    {enrichedKingdom.majorSettlements.map((s, idx) => (
+                      <span key={idx} className="px-2.5 py-1 rounded-lg bg-void-950 border border-gray-800 text-gray-300 font-mono text-[11px]">
+                        • {s}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {enrichedKingdom.historicalRulers?.length > 0 && (
+                <div className="pt-4 mt-4 border-t border-gray-800/80 space-y-2 text-xs">
+                  <span className="text-[10px] font-mono uppercase text-gold-400 font-bold block">
+                    Dynastic Succession &amp; Historical Rulers
+                  </span>
+                  <div className="space-y-2">
+                    {enrichedKingdom.historicalRulers.map((rEntry, idx) => (
+                      <div key={idx} className="p-3 rounded-xl bg-void-950 border border-gray-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div>
+                          <span className="font-mono text-[10px] text-emerald-400 block">{rEntry.period} • {rEntry.era}</span>
+                          <span className="font-serif font-bold text-white">{rEntry.rulerName}</span>
+                        </div>
+                        <span className="text-gray-400 font-sans text-[11px]">{rEntry.note}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
 
             {/* Strategic Resources & Industry */}
@@ -411,12 +476,22 @@ export function KingdomDetailsPage() {
                   )}
                   {kingdomDossier.artifacts?.length > 0 && (
                     <div className="md:col-span-2 p-4 rounded-xl bg-void-950 border border-amber-500/25 space-y-2.5">
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="text-[10px] font-mono uppercase font-bold text-amber-400 block">
-                          National Armory &amp; Grand Reliquary Holdings ({kingdomDossier.artifacts.length})
-                        </span>
-                        <Link to="/reliquary" className="text-[10px] font-mono text-gold-300 hover:underline">
-                          Open Reliquary →
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                          <span className="text-[10px] font-mono uppercase font-bold text-amber-400 block">
+                            National Armory &amp; Grand Reliquary Holdings ({kingdomDossier.artifacts.length})
+                          </span>
+                          {kingdomArmory && (
+                            <span className="text-[11px] text-gray-400 font-sans">
+                              {kingdomArmory.name} (Founded {kingdomArmory.foundedDate})
+                            </span>
+                          )}
+                        </div>
+                        <Link
+                          to={kingdomArmory ? `/reliquary?armory=${kingdomArmory.id}` : '/reliquary'}
+                          className="text-[10px] font-mono text-gold-300 hover:underline"
+                        >
+                          Inspect Royal Armory →
                         </Link>
                       </div>
                       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">

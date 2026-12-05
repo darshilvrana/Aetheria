@@ -31,6 +31,7 @@ import { CHAPTERS_DATA } from '../data/chapters.js';
 import { ALL_52_KINGDOMS, CONTINENTS_MAP_DATA } from '../data/worldMapData.js';
 import { resolveCharacterRunes } from '../data/worldGraph.js';
 import { ARTIFACTS_DATA, ARTIFACT_TIERS, ARTIFACT_CATEGORIES } from '../data/artifacts.js';
+import { ARMORIES_DATA, ARMORIES_BY_ID } from '../data/armories.js';
 import { enrichKingdomRecord, enrichLeaderRecord } from '../data/canonEnrichment.js';
 
 export function runWorldDataValidation() {
@@ -477,12 +478,36 @@ export function runWorldDataValidation() {
     for (const kid of art.associatedKingdomIds || []) {
       if (!kingdomIds.has(kid)) errors.push(`Artifact ${art.id} references unknown kingdomId ${kid}`);
     }
+    if (!art.armoryId || !ARMORIES_BY_ID[art.armoryId]) {
+      errors.push(`Artifact ${art.id} missing valid armoryId (${art.armoryId})`);
+    }
+    if (!art.creationDate || !art.creationProcess || !art.intendedWielder || !art.drawbacksAndCosts || !art.restorationOrSealingHistory) {
+      errors.push(`Artifact ${art.id} missing expanded provenance/history fields`);
+    }
+    const eraOrd = { primordial: 1, empire: 2, rune: 3, ascension: 4 };
+    const artOrd = eraOrd[art.creationEraId] || 3;
+    for (const wid of art.importantBattleIds || []) {
+      const warObj = WARS_DATA.find((w) => w.id === wid);
+      if (!warObj) errors.push(`Artifact ${art.id} references unknown battle ${wid}`);
+      else if ((eraOrd[warObj.eraId] || 3) < artOrd) {
+        errors.push(`Chronology contradiction: Artifact ${art.id} (${art.creationEraId}) cites older war ${wid} (${warObj.eraId})`);
+      }
+    }
     for (const cid of art.chapterIds || []) {
       const targetCh = CHAPTERS_DATA.find((c) => c.id === cid);
       if (!targetCh) errors.push(`Artifact ${art.id} references missing chapter ${cid}`);
       else if (!(targetCh.artifactIds || []).includes(art.id)) {
         errors.push(`Bidirectional link broken: Chapter ${cid} missing artifactId ${art.id}`);
       }
+    }
+  }
+
+  for (const armory of ARMORIES_DATA) {
+    if (!continentIdsSet.has(armory.continentId) || !kingdomIds.has(armory.kingdomId)) {
+      errors.push(`Armory ${armory.id} has invalid continentId or kingdomId`);
+    }
+    if (!armory.foundedDate || !armory.purpose || !armory.constructionMethod || !armory.historicalSignificance) {
+      errors.push(`Armory ${armory.id} missing core provenance fields`);
     }
   }
 
@@ -500,16 +525,52 @@ export function runWorldDataValidation() {
   if (!protagonist || protagonist.existenceStatus !== 'Sealed') {
     errors.push(`Protagonist tr-aeth-1 must have canonical existenceStatus 'Sealed', got ${protagonist?.existenceStatus}`);
   }
+  for (const c of CONTINENTS_DATA) {
+    if (!c.historicalOrigin || !c.ancientCivilizations?.length || !c.extinctSpecies?.length || !c.landmarksAndRuins?.length) {
+      errors.push(`Continent ${c.id} missing expanded world lore fields`);
+    }
+  }
   for (const k of KINGDOMS_DATA) {
     const ek = enrichKingdomRecord(k, LEADERS_DATA.find((l) => l.id === k.rulerLeaderId));
-    if (!ek?.royalDynastyOrInstitution || !ek?.governmentStructure || !ek?.historicalOrigin) {
+    if (
+      !ek?.royalDynastyOrInstitution ||
+      !ek?.governmentStructure ||
+      !ek?.historicalOrigin ||
+      !ek?.foundationDate ||
+      !ek?.founder ||
+      !ek?.royalArmoryId ||
+      !ek?.historicalRulers?.length ||
+      !ek?.majorSettlements?.length
+    ) {
       errors.push(`Kingdom ${k.id} missing enriched canon fields`);
     }
   }
+  const proseLeakPattern = /\b(?:ldr|tr|hid|k)-(?:sol|kael|vir|ash|nad|umb|aeth|\d+)[a-z0-9-]*\b|WarMapSection/;
   for (const l of LEADERS_DATA) {
     const el = enrichLeaderRecord(l, KINGDOMS_DATA.find((k) => k.id === l.kingdomId));
-    if (!el?.species || !el?.classification || !el?.characterDevelopment) {
+    if (
+      !el?.species ||
+      !el?.classification ||
+      !el?.characterDevelopment ||
+      !el?.birthDate ||
+      !el?.ageText ||
+      !el?.birthplace ||
+      !el?.ancestry ||
+      !el?.physicalAppearance ||
+      !el?.weaknesses?.length ||
+      !el?.combatAbilities?.length
+    ) {
       errors.push(`Leader ${l.id} missing enriched canon fields`);
+    }
+    const textCheck = [
+      l.biography,
+      l.powerRationale,
+      l.existenceStatusDetail,
+      ...(l.relationships || []),
+      ...(l.achievements || []),
+    ].join(' ');
+    if (proseLeakPattern.test(textCheck)) {
+      errors.push(`Leader ${l.id} (${l.name}) contains raw internal ID or component leak in prose`);
     }
   }
 
@@ -537,6 +598,7 @@ export function runWorldDataValidation() {
       activeFrontlinesCount: ACTIVE_FRONTLINES_DATA.length,
       runesCount: RUNES_DATA.length,
       artifactsCount: ARTIFACTS_DATA.length,
+      armoriesCount: ARMORIES_DATA.length,
       artifactTierCounts: tierCounts,
       artifactChapterLinksCount,
       chaptersCount: CHAPTERS_DATA.length,

@@ -32,7 +32,9 @@ export function SupremeDetailsPage() {
   const { playHover, playClick, playThunder } = useAudioContext();
   const [showAllChapters, setShowAllChapters] = useState(false);
 
-  const leader = getLeaderById(id);
+  const rawLeader = getLeaderById(id);
+  const dossierGraph = rawLeader ? resolveCharacterDossier(rawLeader.id) : null;
+  const leader = dossierGraph?.leader || rawLeader;
 
   useEffect(() => {
     if (leader) {
@@ -71,7 +73,6 @@ export function SupremeDetailsPage() {
   const canonicalException = CANONICAL_EXCEPTIONS_BY_LEADER_ID[leader.id] || null;
   const kingdomRoster = leader.kingdomId ? getKingdomLegendaryRoster(leader.kingdomId) : null;
   const legendSlot = kingdomRoster?.slots.find((s) => s.entityId === leader.id) || null;
-  const dossierGraph = resolveCharacterDossier(leader.id);
 
   const handleToggleDecrypt = () => {
     if (!isDecrypted) {
@@ -223,6 +224,27 @@ export function SupremeDetailsPage() {
                 <div className="text-xs font-mono text-gray-400">
                   Native Continent: <strong className="text-emerald-400">{getContinentName(leader.nativeContinentId || leader.continentId)}</strong> • Traversed:{' '}
                   <strong className="text-gold-300">{leader.travelledContinentIds.map((cid) => getContinentName(cid)).join(', ')}</strong>
+                </div>
+              )}
+
+              {(!leader.isHiddenExistence || isDecrypted) && (
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 pt-2 text-[11px] font-mono">
+                  <div className="px-3 py-2 rounded-xl bg-void-950 border border-gray-800">
+                    <span className="text-[9.5px] uppercase text-gray-500 block">Birth Date ({leader.birthDateType || 'Record'})</span>
+                    <span className="text-gold-300 font-bold">{leader.birthDate}</span>
+                  </div>
+                  <div className="px-3 py-2 rounded-xl bg-void-950 border border-gray-800">
+                    <span className="text-[9.5px] uppercase text-gray-500 block">Age &amp; Lifespan</span>
+                    <span className="text-emerald-300 font-bold">{leader.ageText}</span>
+                  </div>
+                  <div className="px-3 py-2 rounded-xl bg-void-950 border border-gray-800">
+                    <span className="text-[9.5px] uppercase text-gray-500 block">Birthplace</span>
+                    <span className="text-gray-200">{leader.birthplace}</span>
+                  </div>
+                  <div className="px-3 py-2 rounded-xl bg-void-950 border border-gray-800">
+                    <span className="text-[9.5px] uppercase text-gray-500 block">Lineage / Ancestry</span>
+                    <span className="text-purple-300">{leader.ancestry}</span>
+                  </div>
                 </div>
               )}
             </div>
@@ -407,6 +429,15 @@ export function SupremeDetailsPage() {
                   : leader.biography}
               </p>
 
+              {(!leader.isHiddenExistence || isDecrypted) && leader.physicalAppearance && (
+                <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 text-xs font-sans space-y-1">
+                  <span className="font-mono text-[10px] uppercase font-bold text-sky-400 block">
+                    Physical Appearance &amp; Presence
+                  </span>
+                  <p className="text-gray-300 leading-relaxed">{leader.physicalAppearance}</p>
+                </div>
+              )}
+
               {(!leader.isHiddenExistence || isDecrypted) && (leader.achievements?.length > 0 || leader.majorBattles?.length > 0 || leader.relationships?.length > 0) && (
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-3 border-t border-gray-800/80 text-xs font-sans">
                   {leader.achievements?.length > 0 && (
@@ -470,6 +501,41 @@ export function SupremeDetailsPage() {
                   </div>
                 ))}
               </div>
+
+              {(!leader.isHiddenExistence || isDecrypted) && (leader.supernaturalAbilities?.length > 0 || leader.passiveAbilities?.length > 0 || leader.skillsAndTalents?.length > 0) && (
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-3 pt-2 text-xs">
+                  {leader.supernaturalAbilities?.length > 0 && (
+                    <div className="p-3.5 rounded-xl bg-void-950 border border-purple-500/25 space-y-1.5">
+                      <span className="font-mono text-[10px] uppercase font-bold text-purple-400 block">Supernatural Arts</span>
+                      <ul className="space-y-1 text-gray-300 font-sans">
+                        {leader.supernaturalAbilities.map((ab, i) => (
+                          <li key={i}>• {ab}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {leader.passiveAbilities?.length > 0 && (
+                    <div className="p-3.5 rounded-xl bg-void-950 border border-sky-500/25 space-y-1.5">
+                      <span className="font-mono text-[10px] uppercase font-bold text-sky-400 block">Passive Auras</span>
+                      <ul className="space-y-1 text-gray-300 font-sans">
+                        {leader.passiveAbilities.map((ab, i) => (
+                          <li key={i}>• {ab}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {leader.skillsAndTalents?.length > 0 && (
+                    <div className="p-3.5 rounded-xl bg-void-950 border border-emerald-500/25 space-y-1.5">
+                      <span className="font-mono text-[10px] uppercase font-bold text-emerald-400 block">Special Skills &amp; Talents</span>
+                      <ul className="space-y-1 text-gray-300 font-sans">
+                        {leader.skillsAndTalents.map((sk, i) => (
+                          <li key={i}>• {sk}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                </div>
+              )}
 
               {(!leader.isHiddenExistence || isDecrypted) && dossierGraph?.artifacts?.length > 0 && (
                 <div className="pt-4 border-t border-gray-800/80 space-y-2.5">

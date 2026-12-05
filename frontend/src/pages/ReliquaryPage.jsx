@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
   Sword,
@@ -17,6 +17,7 @@ import {
   Globe,
   Clock,
   ArrowUpDown,
+  Building2,
 } from 'lucide-react';
 import { AetheriaSelect } from '../components/ui/AetheriaSelect.jsx';
 import {
@@ -29,6 +30,7 @@ import { CONTINENTS_DATA, getContinentName } from '../data/continents.js';
 import { KINGDOMS_DATA } from '../data/worldData.js';
 import { RUNES_DATA } from '../data/runes.js';
 import { ERAS_DATA } from '../data/eras.js';
+import { ARMORIES_DATA, ARMORIES_BY_ID } from '../data/armories.js';
 import { apiClient } from '../services/api.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
 
@@ -36,6 +38,7 @@ const PAGE_SIZE = 24;
 
 export function ReliquaryPage() {
   const { playHover, playClick } = useAudioContext();
+  const [searchParams, setSearchParams] = useSearchParams();
 
   const [selectedTier, setSelectedTier] = useState('all');
   const [selectedCategory, setSelectedCategory] = useState('all');
@@ -43,6 +46,11 @@ export function ReliquaryPage() {
   const [selectedKingdom, setSelectedKingdom] = useState('all');
   const [selectedRune, setSelectedRune] = useState('all');
   const [selectedEra, setSelectedEra] = useState('all');
+  const [selectedArmory, setSelectedArmory] = useState(() => {
+    const param = searchParams.get('armory');
+    return param && ARMORIES_BY_ID[param] ? param : 'all';
+  });
+  const [showArmoriesPanel, setShowArmoriesPanel] = useState(() => Boolean(searchParams.get('armory')));
   const [sortBy, setSortBy] = useState('power-desc');
   const [searchQuery, setSearchQuery] = useState('');
   const [page, setPage] = useState(1);
@@ -70,6 +78,7 @@ export function ReliquaryPage() {
           kingdom: selectedKingdom === 'all' ? '' : selectedKingdom,
           rune: selectedRune === 'all' ? '' : selectedRune,
           era: selectedEra === 'all' ? '' : selectedEra,
+          armory: selectedArmory === 'all' ? '' : selectedArmory,
           search: searchQuery.trim(),
           sort: sortBy,
           page,
@@ -97,6 +106,7 @@ export function ReliquaryPage() {
     selectedKingdom,
     selectedRune,
     selectedEra,
+    selectedArmory,
     searchQuery,
     sortBy,
     page,
@@ -120,6 +130,7 @@ export function ReliquaryPage() {
       if (selectedKingdom !== 'all' && !(art.associatedKingdomIds || []).includes(selectedKingdom)) return false;
       if (selectedRune !== 'all' && !(art.runeIds || []).includes(selectedRune)) return false;
       if (selectedEra !== 'all' && art.creationEraId !== selectedEra) return false;
+      if (selectedArmory !== 'all' && art.armoryId !== selectedArmory) return false;
       if (!q) return true;
       return (
         art.name.toLowerCase().includes(q) ||
@@ -143,6 +154,7 @@ export function ReliquaryPage() {
     selectedKingdom,
     selectedRune,
     selectedEra,
+    selectedArmory,
     searchQuery,
     sortBy,
   ]);
@@ -174,6 +186,8 @@ export function ReliquaryPage() {
     setSelectedKingdom('all');
     setSelectedRune('all');
     setSelectedEra('all');
+    setSelectedArmory('all');
+    setSearchParams({}, { replace: true });
     setSearchQuery('');
     setSortBy('power-desc');
     setPage(1);
@@ -203,8 +217,75 @@ export function ReliquaryPage() {
             <span className="text-gold-400 font-bold">8 Power Classifications</span>
             <span className="text-gray-600">•</span>
             <span className="text-sky-300">{ARTIFACT_CATEGORIES.length} Weapon &amp; Relic Categories</span>
+            <span className="text-gray-600">•</span>
+            <button
+              type="button"
+              onClick={() => {
+                playClick();
+                setShowArmoriesPanel((p) => !p);
+              }}
+              className="text-amber-300 font-bold hover:text-gold-300 underline decoration-dotted cursor-pointer flex items-center gap-1"
+            >
+              <Building2 className="w-3.5 h-3.5" /> {ARMORIES_DATA.length} Royal Armories &amp; Ancient Vaults
+            </button>
           </div>
         </div>
+
+        {/* Collapsible Royal Armories, Imperial Arsenals & Ancient Vaults Registry */}
+        {showArmoriesPanel && (
+          <div className="p-6 rounded-2xl bg-void-900 border border-amber-500/35 space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-gray-800 pb-3">
+              <div>
+                <h2 className="font-serif font-bold text-lg text-white flex items-center gap-2">
+                  <Building2 className="w-5 h-5 text-gold-400" /> Royal Armories, Imperial Arsenals &amp; Ancient Vaults ({ARMORIES_DATA.length})
+                </h2>
+                <p className="text-xs text-gray-400 font-sans mt-0.5">
+                  Click any foundry or repository to filter its forged blades, containment relics, and sovereign treasuries below.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowArmoriesPanel(false)}
+                className="p-1.5 rounded-lg bg-void-950 border border-gray-800 text-gray-400 hover:text-white cursor-pointer"
+                aria-label="Hide armories registry"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+              {ARMORIES_DATA.map((arm) => {
+                const isSelectedArm = selectedArmory === arm.id;
+                return (
+                  <button
+                    key={arm.id}
+                    type="button"
+                    onClick={() => {
+                      playClick();
+                      const next = isSelectedArm ? 'all' : arm.id;
+                      setSelectedArmory(next);
+                      setSearchParams(next === 'all' ? {} : { armory: next }, { replace: true });
+                      setPage(1);
+                    }}
+                    className={`p-3.5 rounded-xl border text-left transition-all cursor-pointer space-y-1.5 ${
+                      isSelectedArm
+                        ? 'bg-amber-500/15 border-gold-400 shadow-[0_0_15px_rgba(245,158,11,0.2)]'
+                        : 'bg-void-950 border-gray-800 hover:border-gold-500/40'
+                    }`}
+                  >
+                    <div className="flex items-center justify-between gap-1 text-[10px] font-mono">
+                      <span className="text-gold-400 font-bold uppercase">{arm.category}</span>
+                      <span className="text-emerald-400">{arm.foundedDate}</span>
+                    </div>
+                    <div className="font-serif font-bold text-sm text-white leading-snug">{arm.name}</div>
+                    <div className="text-[11px] text-gray-400 font-sans line-clamp-2">{arm.purpose}</div>
+                    <div className="text-[10px] font-mono text-sky-300 truncate">{getContinentName(arm.continentId)} • {arm.currentCondition.split('(')[0].trim()}</div>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        )}
 
         {/* 8-Tier Horizontal Navigation Strip */}
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-9 gap-2">
@@ -397,6 +478,28 @@ export function ReliquaryPage() {
                   value: e.id,
                   label: e.name,
                   badge: e.roman,
+                })),
+              ]}
+            />
+
+            <AetheriaSelect
+              ariaLabel="Filter by royal armory or vault"
+              icon={Building2}
+              variant="compact"
+              searchable
+              searchPlaceholder="Search armory or forge..."
+              value={selectedArmory}
+              onChange={(val) => {
+                setSelectedArmory(val);
+                setSearchParams(val === 'all' ? {} : { armory: val }, { replace: true });
+                setPage(1);
+              }}
+              options={[
+                { value: 'all', label: 'All Royal Armories & Vaults', badge: `${ARMORIES_DATA.length}` },
+                ...ARMORIES_DATA.map((arm) => ({
+                  value: arm.id,
+                  label: arm.name,
+                  meta: `${arm.category} • ${getContinentName(arm.continentId)}`,
                 })),
               ]}
             />

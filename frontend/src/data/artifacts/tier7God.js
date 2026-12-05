@@ -70,7 +70,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,984 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Hollow Titanium-Brass without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Zephyros the Cloud-Sovereign Wyrm fulfilling Creation and Destruction Relics mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-7-13",
@@ -142,7 +150,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 7,911 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Cold abyssal-pressure welding combined with coral-calcified Cryo-Lux stabilizers. inside Sunken Oceanic Arc & Leviathan Treasury, fusing Deep-Vein Frost-Iron without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Ymir-Vane the Frost-Titan fulfilling Creation and Destruction Relics mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-7-25",
@@ -214,7 +230,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,348 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Star-Iron Bronze without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Pilgrim Icarus of Fallen Stars fulfilling Creation and Destruction Relics mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-7-2",
@@ -287,7 +311,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,927 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Quenched Dusk-Silver without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Nyx-Eternum, The Sleepless Abyss fulfilling Creation and Destruction Relics mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-sol-2",
@@ -349,7 +381,6 @@ export const TIER_7_GOD_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -361,7 +392,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "c. 2,352 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Sun-quenched alloy tempering in liquid amber-oil followed by synchronized tri-choir Lux-Celestia harmonic etching. inside Aethelgard Solar Forge & Crown Vault, fusing Sun-Tempered Auric Steel & Solar Quartz without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Lady Theodora of the White Prism fulfilling Elemental Weapons mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-14",
@@ -433,7 +472,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "c. 7,892 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Amber compression sealing over Terra-Monolith tectonic cores, preserving volatile Era I flora toxins in inert stasis. inside Root-Bastion Sub-Soil Petrifaction Crypt, fusing Bioluminescent Resin without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Mycelior the Deep-Mind fulfilling Creation and Destruction Relics mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-26",
@@ -505,7 +552,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 7,405 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Cold abyssal-pressure welding combined with coral-calcified Cryo-Lux stabilizers. inside Sunken Oceanic Arc & Leviathan Treasury, fusing Solar Quartz Inlay without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Aurelius Sol-Invictus fulfilling Creation and Destruction Relics mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-kael-1",
@@ -581,7 +636,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 8,366 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Cold abyssal-pressure welding combined with coral-calcified Cryo-Lux stabilizers. inside Sunken Oceanic Arc & Leviathan Treasury, fusing Sub-Zero Frost-Iron & Leviathan Bone without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Skadi-Norr, The Pale Ocean Mother fulfilling Spears and Polearms mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-3",
@@ -653,7 +716,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,946 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Refractive Prism Glass without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Celestia Prime, The Starlight Weaver fulfilling Dimensional Artifacts mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-7-15",
@@ -725,7 +796,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,873 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Smokeless Copper Brass without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Vulcanus Prime, The Cinder Emperor fulfilling Dimensional Artifacts mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-aeth-3",
@@ -799,7 +878,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 8,529 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Starlight Bronze & Monolithic Null-Quartz without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Aureon the Chronos-Prism fulfilling Elemental Weapons mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-27",
@@ -871,7 +958,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 7,386 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Cold abyssal-pressure welding combined with coral-calcified Cryo-Lux stabilizers. inside Sunken Oceanic Arc & Leviathan Treasury, fusing Scrimshaw Leviathan Ivory without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Jarl Haldor World-Splitter fulfilling Dimensional Artifacts mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-vir-1",
@@ -945,7 +1040,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "c. 8,160 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Amber compression sealing over Terra-Monolith tectonic cores, preserving volatile Era I flora toxins in inert stasis. inside Root-Bastion Sub-Soil Petrifaction Crypt, fusing Living Iron-Oak & Mineralized Amber without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Mycelior the Deep-Mind fulfilling Elemental Weapons mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Root-Bastion Sub-Soil Petrifaction Crypt following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-7-4",
@@ -1017,7 +1120,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 7,889 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Cold abyssal-pressure welding combined with coral-calcified Cryo-Lux stabilizers. inside Sunken Oceanic Arc & Leviathan Treasury, fusing White Marble Brass without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for General Cassius Dawnbreaker fulfilling Magical Staffs and Wands mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-nad-2",
@@ -1092,7 +1203,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 8,147 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Spin-Spun Wind-Alloy & Hollow Brass without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Sovereign-Wing Seraphael of Altair fulfilling Spears and Polearms mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-16",
@@ -1164,7 +1283,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,854 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Wyrm-Scale Composite without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Arch-Skywright Iskandar Al-Nadir fulfilling Magical Staffs and Wands mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-umb-3",
@@ -1242,7 +1369,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "c. 8,625 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Amber compression sealing over Terra-Monolith tectonic cores, preserving volatile Era I flora toxins in inert stasis. inside Root-Bastion Sub-Soil Petrifaction Crypt, fusing Void-Tempered Basalt & Cold Shadow-Silver without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Malphasia, Mother of Black Alchemy fulfilling Elemental Weapons mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-5",
@@ -1314,7 +1449,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 7,908 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Cold abyssal-pressure welding combined with coral-calcified Cryo-Lux stabilizers. inside Sunken Oceanic Arc & Leviathan Treasury, fusing Deep-Vein Frost-Iron without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Boreas the White-Beard Wyrm fulfilling Royal Regalia mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-7-17",
@@ -1387,7 +1530,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,835 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Abyssal Void-Ore without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for First Mask \"Zero\", The Unseen Emperor fulfilling Royal Regalia mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-hid-ash",
@@ -1461,7 +1612,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 8,480 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Vulcanite Damascus & Tempered Obsidian Slag without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Ignis-Khor, The World-Core Forge Titan fulfilling Shields and Defensive Relics mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Constrained by planetary gravitational equilibrium; cannot leave the planetary core Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-6",
@@ -1533,7 +1692,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "c. 7,851 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Amber compression sealing over Terra-Monolith tectonic cores, preserving volatile Era I flora toxins in inert stasis. inside Root-Bastion Sub-Soil Petrifaction Crypt, fusing Bioluminescent Resin without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Saint Galen the Seed-Keeper fulfilling Sealed Weapons mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-18",
@@ -1605,7 +1772,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,816 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Translucent Null-Quartz without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for First Arbiter Solon the Fair fulfilling Sealed Weapons mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-7",
@@ -1677,7 +1852,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,870 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Smokeless Copper Brass without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Lady Carmilla of Dark Smoke fulfilling Creation and Destruction Relics mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-sol-1",
@@ -1753,7 +1936,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 7,583 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Cold abyssal-pressure welding combined with coral-calcified Cryo-Lux stabilizers. inside Sunken Oceanic Arc & Leviathan Treasury, fusing Sun-Tempered Auric Steel & Solar Quartz without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Aurelius Sol-Invictus fulfilling Spears and Polearms mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-19",
@@ -1825,7 +2016,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 7,797 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Cold abyssal-pressure welding combined with coral-calcified Cryo-Lux stabilizers. inside Sunken Oceanic Arc & Leviathan Treasury, fusing Sun-Bleached Ironwood without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Saintess Helena Mercy-Tear fulfilling Creation and Destruction Relics mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-aeth-2",
@@ -1901,7 +2100,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 8,548 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Starlight Bronze & Monolithic Null-Quartz without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Celestia Prime, The Starlight Weaver fulfilling Elemental Weapons mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-8",
@@ -1973,7 +2180,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,813 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Wyrm-Scale Composite without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Tempest-Baron Redbeard Corvus fulfilling Creation and Destruction Relics mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-20",
@@ -2045,7 +2260,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 7,291 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Cold abyssal-pressure welding combined with coral-calcified Cryo-Lux stabilizers. inside Sunken Oceanic Arc & Leviathan Treasury, fusing Quenched Glacier Alloy without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Warden Ulfhednar Fenris-Bane fulfilling Creation and Destruction Relics mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-umb-2",
@@ -2123,7 +2346,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 8,644 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Cold abyssal-pressure welding combined with coral-calcified Cryo-Lux stabilizers. inside Sunken Oceanic Arc & Leviathan Treasury, fusing Void-Tempered Basalt & Cold Shadow-Silver without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Erebus Nightshade-Origin fulfilling Magical Staffs and Wands mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-9",
@@ -2196,7 +2427,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,832 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Abyssal Void-Ore without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Lord Nocturne the Bone-Inquisitor fulfilling Dimensional Artifacts mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-7-21",
@@ -2268,7 +2507,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "c. 7,272 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Amber compression sealing over Terra-Monolith tectonic cores, preserving volatile Era I flora toxins in inert stasis. inside Root-Bastion Sub-Soil Petrifaction Crypt, fusing Symbiotic Iron-Oak without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Elder Thornback, The Moss Colossus fulfilling Dimensional Artifacts mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Root-Bastion Sub-Soil Petrifaction Crypt following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-7-10",
@@ -2340,7 +2587,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,968 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Translucent Null-Quartz without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Choir-Master Ezekiel Prism-Voice fulfilling Magical Staffs and Wands mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-22",
@@ -2412,7 +2667,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,329 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Obsidian-Tempered Iron without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Brynhild the Basalt Valkyrie fulfilling Magical Staffs and Wands mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-11",
@@ -2484,7 +2747,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 7,949 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Cold abyssal-pressure welding combined with coral-calcified Cryo-Lux stabilizers. inside Sunken Oceanic Arc & Leviathan Treasury, fusing Sun-Bleached Ironwood without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Kaelor Vane, The Glass Paladin fulfilling Royal Regalia mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-7-23",
@@ -2556,7 +2827,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,310 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Stratospheric Aluminum-Bronze without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Tempest-Behemoth \"Oculus Rex\" fulfilling Royal Regalia mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-7-12",
@@ -2628,7 +2907,15 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 7,930 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Cold abyssal-pressure welding combined with coral-calcified Cryo-Lux stabilizers. inside Sunken Oceanic Arc & Leviathan Treasury, fusing Quenched Glacier Alloy without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Morvenna the Frost-Bitten Hag fulfilling Sealed Weapons mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-7-24",
@@ -2701,6 +2988,14 @@ export const TIER_7_GOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 7,367 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Crystallized and bound through Slow century-long resonance bathing under condensed starlight beams to stabilize multi-elemental alloys without internal stress. inside Zenith Celestial Forges & Concordat Reliquary, fusing Subterranean Onyx without mortal blast-furnace seams.",
+    "intendedWielder": "Commissioned for Shadow-Cantor Lirien fulfilling Sealed Weapons mandates within God-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal God-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   }
 ];

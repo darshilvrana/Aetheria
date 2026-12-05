@@ -70,7 +70,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 5,639 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Vulcanite Cast Steel, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ignis-Khor, The World-Core Forge Titan fulfilling Swords and Blades mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-6-16",
@@ -142,7 +150,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 4,787 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Caldera Slag-Bronze, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ignis-Valkyrie Pyrrha the Unquenched fulfilling Spears and Polearms mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-vir-4",
@@ -204,7 +220,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Dormant",
@@ -216,7 +231,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "c. 765 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber, quenched and tuned with Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for Arch-Ranger Lycanthrope Vorn fulfilling Bows and Ranged Weapons mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-2",
@@ -288,7 +311,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 5,458 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Storm-Glass Crystal, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Aiolos-Thal, The High Firmament Breath fulfilling Magical Staffs and Wands mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-umb-6",
@@ -353,8 +384,8 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Dormant",
     "firstAppearanceChapterId": null,
@@ -365,7 +396,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "1100 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Void-Tempered Basalt & Cold Shadow-Silver, quenched and tuned with Umbra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Valkor of the Velvet Mirage fulfilling Elemental Weapons mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-nad-5",
@@ -438,7 +477,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 5,242 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Spin-Spun Wind-Alloy & Hollow Brass, quenched and tuned with Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vayu-Raja, The Stratospheric Hermit fulfilling Elemental Weapons mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-17",
@@ -510,7 +557,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 4,968 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Hollow Titanium-Brass, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for The Cloud-Ship Sovereign \"Celestial Leviathan\" fulfilling Dimensional Artifacts mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-kael-4",
@@ -570,7 +625,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -582,7 +636,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "c. 2,773 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone, quenched and tuned with Cryo stabilizing lattices.",
+    "intendedWielder": "Commissioned for Boreas the White-Beard Wyrm fulfilling Elemental Weapons mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-3",
@@ -655,7 +717,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 5,277 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Mute-Matte Slate Alloy, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Erebus Nightshade-Origin fulfilling Armour and Protective Equipment mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-sol-5",
@@ -721,7 +791,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "ashenfell"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Sealed",
@@ -733,7 +802,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "c. 1,907 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz, quenched and tuned with Ignis-Umbra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Valeria Ash-Crown fulfilling Swords and Blades mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Aethelgard Solar Forge & Crown Vault following continental containment audits; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-6-18",
@@ -806,7 +883,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 4,853 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Quenched Dusk-Silver, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Moros the Hollow Warden fulfilling Shields and Defensive Relics mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-ash-4",
@@ -868,7 +953,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "ashenfell"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -880,7 +964,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-ash-emberfall",
+    "armoryName": "Emberfall Steam & Pyre Ordinance Works",
+    "creationDate": "c. 1,542 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Emberfall Steam & Pyre Ordinance Works using Vulcanite Damascus & Tempered Obsidian Slag, quenched and tuned with Ignis-Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Hephaestus-VII, The Living Anvil fulfilling Elemental Weapons mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Emberfall Steam & Pyre Ordinance Works, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-aeth-6",
@@ -946,8 +1038,8 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Sealed",
     "firstAppearanceChapterId": null,
@@ -958,7 +1050,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "404 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Starlight Bronze & Monolithic Null-Quartz, quenched and tuned with Lux stabilizing lattices.",
+    "intendedWielder": "Commissioned for Arch-Scribe Thoth of Halo Monoliths fulfilling Magical Staffs and Wands mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Halo Monolith Vaults & Sub-Spire Null Caches following continental containment audits; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-6-4",
@@ -1030,7 +1130,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 6,544 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using High-Altitude White Electrum, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Aureon the Chronos-Prism fulfilling Spears and Polearms mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-19",
@@ -1102,7 +1210,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 5,034 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Sun-Bleached Ironwood, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Saintess Helena Mercy-Tear fulfilling Swords and Blades mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-vir-3",
@@ -1174,7 +1290,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "c. 6,722 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Living Iron-Oak & Mineralized Amber, quenched and tuned with Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Dryad-Matron Alura Mossvein fulfilling Elemental Weapons mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-5",
@@ -1246,7 +1370,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 6,363 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Gilded Auric Bronze, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Seraphim-04, The Gilded Cherub fulfilling Dimensional Artifacts mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-6-20",
@@ -1318,7 +1450,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 6,710 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using White Marble Brass, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sir Roland of the Unbent Knee fulfilling Magical Staffs and Wands mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-6",
@@ -1390,7 +1530,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 6,182 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Geothermal Basalt Steel, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Saint-Seeress Astrid of the Boreal Auroras fulfilling Shields and Defensive Relics mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-21",
@@ -1462,7 +1610,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 6,529 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Deep-Vein Frost-Iron, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Master Engineer Torvald Steam-Heart fulfilling Armour and Protective Equipment mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-kael-3",
@@ -1525,7 +1681,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "nadirah"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -1537,7 +1692,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-kael-thunderhold",
+    "armoryName": "Thunderhold Storm-Brine Vaults",
+    "creationDate": "c. 2,054 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Thunderhold Storm-Brine Vaults using Sub-Zero Frost-Iron & Leviathan Bone, quenched and tuned with Cryo-Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for Valkyrie Sigrun of the Eternal Storm fulfilling Spears and Polearms mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Thunderhold Storm-Brine Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-umb-5",
@@ -1600,7 +1763,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -1612,7 +1774,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-umb-voidgate",
+    "armoryName": "Abyssal Void Gate Forbidden Lock-Vaults",
+    "creationDate": "c. 1,513 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Abyssal Void Gate Forbidden Lock-Vaults using Void-Tempered Basalt & Cold Shadow-Silver, quenched and tuned with Terra-Umbra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Moros the Hollow Warden fulfilling Shields and Defensive Relics mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Abyssal Void Gate Forbidden Lock-Vaults, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-7",
@@ -1684,7 +1854,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "c. 6,001 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Mineralized Vine-Steel, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Chimera-Prime Synthesis IX fulfilling Swords and Blades mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Root-Bastion Sub-Soil Petrifaction Crypt following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-sol-4",
@@ -1748,7 +1926,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Dormant",
@@ -1760,7 +1937,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-aethelgard",
+    "armoryName": "Aethelgard Solar Forge & Crown Vault",
+    "creationDate": "c. 1,188 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aethelgard Solar Forge & Crown Vault using Sun-Tempered Auric Steel & Solar Quartz, quenched and tuned with Lux-Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for Seraphim-04, The Gilded Cherub fulfilling Spears and Polearms mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aethelgard Solar Forge & Crown Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-22",
@@ -1832,7 +2017,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "c. 4,472 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Bioluminescent Resin, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vesper-Vine, The Silent Strangler fulfilling Spears and Polearms mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-nad-4",
@@ -1897,8 +2090,8 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "kaelros"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": null,
@@ -1909,7 +2102,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "911 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Spin-Spun Wind-Alloy & Hollow Brass, quenched and tuned with Zephyr-Umbra stabilizing lattices.",
+    "intendedWielder": "Commissioned for The Cloud-Ship Sovereign \"Celestial Leviathan\" fulfilling Bows and Ranged Weapons mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-8",
@@ -1981,7 +2182,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 4,668 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Caldera Slag-Bronze, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Automaton Colossus \"Brimstone-Zero\" fulfilling Magical Staffs and Wands mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-ash-3",
@@ -2044,8 +2253,8 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "virendra"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Active",
     "firstAppearanceChapterId": null,
@@ -2056,7 +2265,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "205 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag, quenched and tuned with Ignis-Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ignis-Valkyrie Pyrrha the Unquenched fulfilling Spears and Polearms mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-23",
@@ -2128,7 +2345,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 6,891 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Smokeless Copper Brass, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Magma-Wraith Vaelor fulfilling Dimensional Artifacts mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-hid-vir",
@@ -2206,7 +2431,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 5,575 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Living Iron-Oak & Mineralized Amber, quenched and tuned with Terra-Sol stabilizing lattices.",
+    "intendedWielder": "Commissioned for Silveth-Aer, Mother of World-Trees fulfilling Magical Staffs and Wands mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Suffers severe trauma if ancient world-tree taproots are poisoned with industrial slag Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-9",
@@ -2278,7 +2511,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 4,487 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Hollow Titanium-Brass, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Matron Sylphina Trade-Wind fulfilling Armour and Protective Equipment mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-6-24",
@@ -2350,7 +2591,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 5,986 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Wyrm-Scale Composite, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Wind-Walker Lyra the Cloud-Bound fulfilling Shields and Defensive Relics mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-aeth-5",
@@ -2415,7 +2664,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "nadirah"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -2427,7 +2675,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-aeth-halomonolith",
+    "armoryName": "Halo Monolith Vaults & Sub-Spire Null Caches",
+    "creationDate": "c. 2,617 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Halo Monolith Vaults & Sub-Spire Null Caches using Starlight Bronze & Monolithic Null-Quartz, quenched and tuned with Lux-Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vanguard Seraphia Sky-Spear fulfilling Spears and Polearms mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Halo Monolith Vaults & Sub-Spire Null Caches, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-10",
@@ -2500,7 +2756,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 6,301 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Quenched Dusk-Silver, quenched and tuned with Terra-Geo (Terra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Sable of the Inverted Spire fulfilling Spears and Polearms mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Zephyr Vacuum Severance dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-25",
@@ -2573,7 +2837,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 5,805 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Abyssal Void-Ore, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for The Primordial Void Leviathan fulfilling Swords and Blades mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-6-11",
@@ -2645,7 +2917,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 6,482 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Refractive Prism Glass, quenched and tuned with Lux-Sol (Lux) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Construct-Judge \"Sanctum Alpha\" fulfilling Dimensional Artifacts mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Umbra Void Absorption dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-6-26",
@@ -2717,7 +2997,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 6,348 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Translucent Null-Quartz, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Herald Vesper-Lux fulfilling Magical Staffs and Wands mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-nad-3",
@@ -2782,8 +3070,8 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "aethelheim"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
-      "war-first-era-schism"
+      "war-aegis-flashpoints",
+      "war-5th-continental"
     ],
     "conditionStatus": "Dormant",
     "firstAppearanceChapterId": null,
@@ -2794,7 +3082,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era3-present-1492ae"
-    ]
+    ],
+    "armoryId": "arm-nad-aeronadir",
+    "armoryName": "Aero-Nadir Admiralty Cloud-Shipyards",
+    "creationDate": "468 AE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Aero-Nadir Admiralty Cloud-Shipyards using Spin-Spun Wind-Alloy & Hollow Brass, quenched and tuned with Zephyr stabilizing lattices.",
+    "intendedWielder": "Commissioned for Arch-Skywright Iskandar Al-Nadir fulfilling Swords and Blades mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Aero-Nadir Admiralty Cloud-Shipyards, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-12",
@@ -2866,7 +3162,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 6,663 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using White Marble Brass, quenched and tuned with Umbra-Void (Umbra) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vesper-Sol the Twin-Crowned Chimera fulfilling Shields and Defensive Relics mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Lux-Sol Purifying Flash dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Sunken Oceanic Arc & Leviathan Treasury, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-sol-3",
@@ -2930,7 +3234,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "ashenfell"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -2942,7 +3245,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-sol-veritas",
+    "armoryName": "Veritas Gunsmith Charter Foundries",
+    "creationDate": "c. 3,071 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Veritas Gunsmith Charter Foundries using Sun-Tempered Auric Steel & Solar Quartz, quenched and tuned with Terra-Lux stabilizing lattices.",
+    "intendedWielder": "Commissioned for General Cassius Dawnbreaker fulfilling Swords and Blades mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Veritas Gunsmith Charter Foundries, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-vir-2",
@@ -3005,7 +3316,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -3017,7 +3327,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-vir-yggdrasis",
+    "armoryName": "Yggdrasis Root-Conservatory & Seed-Vault",
+    "creationDate": "c. 2,203 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Yggdrasis Root-Conservatory & Seed-Vault using Living Iron-Oak & Mineralized Amber, quenched and tuned with Zephyr-Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Oberon the Verdant Stag-King fulfilling Elemental Weapons mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Yggdrasis Root-Conservatory & Seed-Vault, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-umb-4",
@@ -3082,7 +3400,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "ashenfell"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -3094,7 +3411,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-umb-noxeternal",
+    "armoryName": "Nox-Eternal Abyssal Crypt Forges",
+    "creationDate": "c. 2,232 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Nox-Eternal Abyssal Crypt Forges using Void-Tempered Basalt & Cold Shadow-Silver, quenched and tuned with Umbra stabilizing lattices.",
+    "intendedWielder": "Commissioned for First Mask \"Zero\", The Unseen Emperor fulfilling Daggers and Assassination Weapons mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Nox-Eternal Abyssal Crypt Forges, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-13",
@@ -3166,7 +3491,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-prim-sunken-arc",
+    "armoryName": "Sunken Oceanic Arc & Leviathan Treasury",
+    "creationDate": "c. 6,844 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Sunken Oceanic Arc & Leviathan Treasury using Deep-Vein Frost-Iron, quenched and tuned with Ignis-Vulkan (Ignis) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Ymir-Vane the Frost-Titan fulfilling Swords and Blades mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Cryo-Abyssal Submersion dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Sunken Oceanic Arc & Leviathan Treasury following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   },
   {
     "id": "art-ldr-tr-kael-2",
@@ -3230,7 +3563,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Dormant",
@@ -3242,7 +3574,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-kael-frostspire",
+    "armoryName": "Frostspire Geothermal Dreadnought Anvils",
+    "creationDate": "c. 1,335 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Frostspire Geothermal Dreadnought Anvils using Sub-Zero Frost-Iron & Leviathan Bone, quenched and tuned with Cryo-Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for Jarl Haldor World-Splitter fulfilling Swords and Blades mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Frostspire Geothermal Dreadnought Anvils, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-ash-2",
@@ -3306,7 +3646,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "solaria"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Dormant",
@@ -3318,7 +3657,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-ash-vulcanus",
+    "armoryName": "Vulcanus Blast Citadels & Crucible Ring",
+    "creationDate": "c. 3,254 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Vulcanus Blast Citadels & Crucible Ring using Vulcanite Damascus & Tempered Obsidian Slag, quenched and tuned with Ignis stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vulcanus Prime, The Cinder Emperor fulfilling Magical Staffs and Wands mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Vulcanus Blast Citadels & Crucible Ring, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-14",
@@ -3390,7 +3737,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-vir-rootvault",
+    "armoryName": "Root-Bastion Sub-Soil Petrifaction Crypt",
+    "creationDate": "c. 4,425 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Root-Bastion Sub-Soil Petrifaction Crypt using Bioluminescent Resin, quenched and tuned with Cryo-Glacius (Cryo) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Mycelior the Deep-Mind fulfilling Magical Staffs and Wands mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Ignis-Vulkan Overcharge dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Root-Bastion Sub-Soil Petrifaction Crypt, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-ldr-tr-aeth-4",
@@ -3457,7 +3812,6 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
       "umbralis"
     ],
     "importantBattleIds": [
-      "war-primordial-elemental",
       "war-first-era-schism"
     ],
     "conditionStatus": "Active",
@@ -3469,7 +3823,15 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era2-war-of-three-thrones"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 3,336 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Starlight Bronze & Monolithic Null-Quartz, quenched and tuned with Lux-Terra stabilizing lattices.",
+    "intendedWielder": "Commissioned for First Arbiter Solon the Fair fulfilling Magical Staffs and Wands mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Vulnerable to opposing counter-rune nullification under sustained duel exhaustion. Sustained operation imposes High Planar Leyline Draw upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Inspected and re-calibrated every decade by artificers of Zenith Celestial Forges & Concordat Reliquary, remaining combat-certified in 1492 AE."
   },
   {
     "id": "art-6-15",
@@ -3541,6 +3903,14 @@ export const TIER_6_DEMIGOD_ARTIFACTS = [
     ],
     "relatedEventIds": [
       "era1-mortal-rune-spark"
-    ]
+    ],
+    "armoryId": "arm-aeth-zenith",
+    "armoryName": "Zenith Celestial Forges & Concordat Reliquary",
+    "creationDate": "c. 4,606 BCE",
+    "creationDateType": "Estimated Period",
+    "creationProcess": "Forged and runically etched inside Zenith Celestial Forges & Concordat Reliquary using Smokeless Copper Brass, quenched and tuned with Zephyr-Aero (Zephyr) stabilizing lattices.",
+    "intendedWielder": "Commissioned for Vulcanus Prime, The Cinder Emperor fulfilling Armour and Protective Equipment mandates within Demigod-Tier Artifacts rank limits.",
+    "drawbacksAndCosts": "Bound by universal Demigod-Tier equilibrium; Terra-Geo Grounding Anchor dampens peak output. Sustained operation imposes Deep Continental Leyline Resonance upon the wielder’s meridian endurance.",
+    "restorationOrSealingHistory": "Locked inside weighted cancellation racks at Zenith Celestial Forges & Concordat Reliquary following Era I–II equilibrium treaties; periodically inspected before 1492 AE mobilization."
   }
 ];

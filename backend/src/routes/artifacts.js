@@ -15,6 +15,7 @@ export function createArtifactsRouter(pool) {
         rune = '',
         owner = '',
         era = '',
+        armory = '',
         status = '',
         search = '',
         sort = 'power-desc',
@@ -35,6 +36,10 @@ export function createArtifactsRouter(pool) {
       if (era) {
         params.push(String(era));
         conditions.push(`creation_era_id = $${params.length}`);
+      }
+      if (armory) {
+        params.push(String(armory));
+        conditions.push(`payload->>'armoryId' = $${params.length}`);
       }
       if (status) {
         params.push(String(status));
