@@ -24,6 +24,7 @@ import {
   getFrontlinesByCharacter,
   getFrontlinesByWar,
   getBattlesByWar,
+  getFutureBattlesByWar,
 } from './wars.js';
 import { ERAS_DATA, CONTINENT_CHRONICLES } from './eras.js';
 import { CHAPTERS_DATA } from './chapters.js';
@@ -618,7 +619,7 @@ export function resolveWarDossier(warId) {
     .map((aid) => getArtifactByIdOrSlug(aid))
     .filter(Boolean);
   const frontlines = getFrontlinesByWar(war.id);
-  const battles = getBattlesByWar(war.id);
+  const battles = [...getBattlesByWar(war.id), ...getFutureBattlesByWar(war.id)];
   const timelineEvents = getAllTimelineEvents().filter((ev) =>
     (war.relatedEventIds || []).includes(ev.id)
   );

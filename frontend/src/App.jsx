@@ -23,6 +23,7 @@ const ArtifactDetailsPage = lazyPage(() => import('./pages/ArtifactDetailsPage.j
 const SupremesPage = lazyPage(() => import('./pages/SupremesPage.jsx'), 'SupremesPage');
 const SupremeDetailsPage = lazyPage(() => import('./pages/SupremeDetailsPage.jsx'), 'SupremeDetailsPage');
 const WarsPage = lazyPage(() => import('./pages/WarsPage.jsx'), 'WarsPage');
+const WarDetailsPage = lazyPage(() => import('./pages/WarDetailsPage.jsx'), 'WarDetailsPage');
 const ChaptersPage = lazyPage(() => import('./pages/ChaptersPage.jsx'), 'ChaptersPage');
 const ChapterReaderPage = lazyPage(() => import('./pages/ChapterReaderPage.jsx'), 'ChapterReaderPage');
 const AdminChaptersPage = lazyPage(() => import('./pages/AdminChaptersPage.jsx'), 'AdminChaptersPage');
@@ -64,6 +65,7 @@ export default function App() {
                       <Route path="supremes" element={<SupremesPage />} />
                       <Route path="supremes/:id" element={<SupremeDetailsPage />} />
                       <Route path="wars" element={<WarsPage />} />
+                      <Route path="wars/:id" element={<WarDetailsPage />} />
                       <Route path="chapters" element={<ChaptersPage />} />
                       <Route path="chapters/:id" element={<ChapterReaderPage />} />
                       <Route path="admin" element={<AdminChaptersPage />} />

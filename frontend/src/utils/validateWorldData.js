@@ -26,7 +26,7 @@ import {
 import { ERAS_DATA, CONTINENT_CHRONICLES } from '../data/eras.js';
 import { CONTINENTS_DATA } from '../data/continents.js';
 import { RUNES_DATA, RUNE_BY_ID } from '../data/runes.js';
-import { WARS_DATA, ACTIVE_FRONTLINES_DATA, HISTORICAL_BATTLES_DATA } from '../data/wars.js';
+import { WARS_DATA, ACTIVE_FRONTLINES_DATA, HISTORICAL_BATTLES_DATA, FUTURE_BATTLES_DATA } from '../data/wars.js';
 import { CHAPTERS_DATA } from '../data/chapters.js';
 import { ALL_52_KINGDOMS, CONTINENTS_MAP_DATA } from '../data/worldMapData.js';
 import { resolveCharacterRunes } from '../data/worldGraph.js';
@@ -426,9 +426,9 @@ export function runWorldDataValidation() {
       if (!chapterIdsSet.has(chId)) errors.push(`War ${war.id} references unknown chapter ${chId}`);
     }
   }
-  for (const bat of HISTORICAL_BATTLES_DATA) {
-    if (!warIdsSet.has(bat.warId)) errors.push(`Historical battle ${bat.id} references unknown warId ${bat.warId}`);
-    if (!continentIdsSet.has(bat.continentId)) errors.push(`Historical battle ${bat.id} has invalid continent ${bat.continentId}`);
+  for (const bat of [...HISTORICAL_BATTLES_DATA, ...FUTURE_BATTLES_DATA]) {
+    if (!warIdsSet.has(bat.warId)) errors.push(`Battle ${bat.id} references unknown warId ${bat.warId}`);
+    if (!continentIdsSet.has(bat.continentId)) errors.push(`Battle ${bat.id} has invalid continent ${bat.continentId}`);
     for (const kid of bat.kingdomIds || []) if (!kingdomIds.has(kid)) errors.push(`Battle ${bat.id} invalid kingdom ${kid}`);
     for (const cid of bat.commanderIds || []) if (!leaderIds.has(cid)) errors.push(`Battle ${bat.id} invalid commander ${cid}`);
   }

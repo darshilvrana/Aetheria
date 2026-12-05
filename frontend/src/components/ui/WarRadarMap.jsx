@@ -19,7 +19,7 @@ import {
   ChevronLeft,
   ChevronRight,
   History,
-  Crown,
+  Sparkles,
 } from 'lucide-react';
 
 const DOMAIN_ICONS = {
@@ -28,6 +28,17 @@ const DOMAIN_ICONS = {
   aerial: Plane,
   naval: Anchor,
   covert: Eye,
+};
+
+// Carefully tuned radar watermark coordinates (kept in clean shoulder positions away from pins)
+const CONTINENT_LABEL_ANCHORS = {
+  kaelros: [18.5, 11.5],
+  solaria: [60.5, 12.2],
+  ashenfell: [13.5, 42.5],
+  nadirah: [43.5, 38.8],
+  aethelheim: [88.5, 29.0],
+  umbralis: [20.5, 90.0],
+  virendra: [67.0, 82.0],
 };
 
 function outlineToSvgPath(points = []) {
@@ -66,10 +77,9 @@ export function WarRadarMap({
   playHover,
   playClick,
 }) {
-  // Precompute real fractal continental SVG paths, islands, rivers & kingdom dots from worldMapData.js
   const mapGeometry = useMemo(() => {
     return CONTINENTS_WITH_AREAS.map((cont) => {
-      const centerRadar = projectWorldToRadar(cont.center[0], cont.center[1]);
+      const lbl = CONTINENT_LABEL_ANCHORS[cont.id] || [projectWorldToRadar(cont.center[0], cont.center[1]).x, projectWorldToRadar(cont.center[0], cont.center[1]).y];
       return {
         id: cont.id,
         name: cont.name.toUpperCase(),
@@ -77,7 +87,7 @@ export function WarRadarMap({
         coastPath: outlineToSvgPath(cont.outline),
         islandPaths: (cont.islandOutlines || []).map((isl) => outlineToSvgPath(isl.outline)),
         riverPaths: (cont.rivers || []).map((riv) => polylineToSvgPath(riv)),
-        center: centerRadar,
+        labelPos: { x: lbl[0], y: lbl[1] },
       };
     });
   }, []);
@@ -97,6 +107,7 @@ export function WarRadarMap({
     return WAR_ROUTES_DATA.filter((r) => {
       if (radarLayerMode === 'active') return r.mode === 'active';
       if (radarLayerMode === 'historical') return r.mode === 'historical';
+      if (radarLayerMode === 'future') return false;
       return true;
     }).filter((r) => {
       if (selectedContinentFilter === 'all') return true;
@@ -119,7 +130,7 @@ export function WarRadarMap({
       />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_40%,rgba(2,5,12,0.86)_100%)] pointer-events-none" />
 
-      {/* Authoritative SVG Continental Map, Rivers, Supply/Invasion Routes & Battle Halos */}
+      {/* Authoritative SVG Continental Map, Rivers, Invasion Routes & Battle Halos */}
       <svg
         viewBox="0 0 100 100"
         preserveAspectRatio="none"
@@ -148,7 +159,6 @@ export function WarRadarMap({
           ))}
         </defs>
 
-        {/* Natural 196-point Continental Coastlines, Islands & River Corridors */}
         {mapGeometry.map((cont) => {
           const isDimmed = selectedContinentFilter !== 'all' && selectedContinentFilter !== cont.id;
           return (
@@ -183,35 +193,31 @@ export function WarRadarMap({
           );
         })}
 
-        {/* Capital City Reference Dots */}
         {capitalDots.map((cap) => (
           <circle
             key={cap.id}
             cx={cap.x}
             cy={cap.y}
-            r="0.45"
+            r="0.42"
             fill="#FCD34D"
-            opacity="0.45"
+            opacity="0.42"
           />
         ))}
 
-        {/* Conflict Halos */}
         {markers.map((m) => {
-          const meta = WARFARE_DOMAIN_META[m.category] || WARFARE_DOMAIN_META.siege;
           const isSel = m.id === selectedMarker?.id;
           return (
             <circle
               key={`halo-${m.id}`}
               cx={m.coords.x}
               cy={m.coords.y}
-              r={isSel ? 10.5 : m.isActive ? 6.5 : 4.2}
+              r={isSel ? 10.2 : m.isActive ? 6.2 : 4.0}
               fill={`url(#war-zone-${m.category || 'siege'})`}
-              opacity={m.isActive ? 1 : isSel ? 0.9 : 0.45}
+              opacity={m.isActive ? 1 : isSel ? 0.9 : 0.42}
             />
           );
         })}
 
-        {/* Directional Strategic Invasion & Supply Arcs */}
         {visibleRoutes.map((route) => {
           const meta = WARFARE_DOMAIN_META[route.category] || WARFARE_DOMAIN_META.siege;
           const midX = (route.from.x + route.to.x) / 2;
@@ -236,31 +242,32 @@ export function WarRadarMap({
         })}
       </svg>
 
-      {/* Continent Geographic Labels */}
+      {/* Non-overlapping Continent Watermarks (positioned in clear upper/coastal shoulders) */}
       {mapGeometry.map((cont) => (
         <span
           key={`lbl-${cont.id}`}
-          style={{ left: `${cont.center.x}%`, top: `${cont.center.y}%` }}
-          className="absolute -translate-x-1/2 -translate-y-1/2 font-serif text-[8.5px] sm:text-[10px] tracking-[0.22em] text-gold-300/30 font-bold pointer-events-none uppercase whitespace-nowrap"
+          style={{ left: `${cont.labelPos.x}%`, top: `${cont.labelPos.y}%` }}
+          className="absolute -translate-x-1/2 -translate-y-1/2 font-serif text-[8.5px] sm:text-[10px] tracking-[0.22em] text-gold-300/40 font-bold pointer-events-none uppercase whitespace-nowrap z-0"
         >
           {cont.name}
         </span>
       ))}
 
-      {/* Top Overlay Strip: Radar Status + Active/Historical Toggle + Warfare Legend */}
-      <div className="relative z-20 flex flex-wrap items-center justify-between gap-2 p-3 pointer-events-auto">
-        <div className="flex flex-wrap items-center gap-2">
+      {/* Top Overlay Strip */}
+      <div className="relative z-30 flex flex-wrap items-center justify-between gap-2 p-3 pointer-events-none">
+        <div className="flex flex-wrap items-center gap-2 pointer-events-auto">
           <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-void-950/92 border border-gold-500/35 text-[10px] font-mono text-gray-200 backdrop-blur-md">
             <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#10B981]" />
             <span className="text-gold-400 font-bold tracking-wider">WAR RADAR</span>
-            <span className="text-gray-400">• {markers.length} Engagement{markers.length === 1 ? '' : 's'}</span>
+            <span className="text-gray-400">• {markers.length} Pin{markers.length === 1 ? '' : 's'}</span>
           </div>
 
-          <div className="inline-flex items-center p-0.5 rounded-full bg-void-950/92 border border-gray-800 text-[10px] font-mono backdrop-blur-md">
+          <div className="inline-flex flex-wrap items-center p-0.5 rounded-full bg-void-950/92 border border-gray-800 text-[10px] font-mono backdrop-blur-md">
             {[
-              { id: 'all', label: 'All (Active + History)' },
-              { id: 'active', label: 'Active (7)' },
-              { id: 'historical', label: 'Historical' },
+              { id: 'all', label: 'All' },
+              { id: 'active', label: 'Current (7)' },
+              { id: 'historical', label: 'Past History' },
+              { id: 'future', label: 'Possible Future' },
             ].map((mode) => (
               <button
                 key={mode.id}
@@ -282,7 +289,7 @@ export function WarRadarMap({
         </div>
 
         {/* Distinct 5-Domain Legend */}
-        <div className="hidden md:flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-void-950/92 border border-gray-800 text-[10px] font-mono text-gray-300 backdrop-blur-md">
+        <div className="hidden md:flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-void-950/92 border border-gray-800 text-[10px] font-mono text-gray-300 backdrop-blur-md pointer-events-auto">
           {Object.entries(WARFARE_DOMAIN_META).map(([key, meta]) => (
             <span key={key} className="flex items-center gap-1">
               <span className="w-2 h-2 rounded-full" style={{ backgroundColor: meta.hex }} />
@@ -292,13 +299,22 @@ export function WarRadarMap({
         </div>
       </div>
 
-      {/* Interactive Battle & Frontline Markers */}
+      {/* Interactive Fixed-Hitbox Battle & Frontline Markers (Zero Layout Shift on Hover!) */}
       {markers.map((marker) => {
         const meta = WARFARE_DOMAIN_META[marker.category] || WARFARE_DOMAIN_META.siege;
         const Icon = DOMAIN_ICONS[marker.category] || Swords;
         const isSelected = selectedMarker?.id === marker.id;
         const isHovered = hoveredMarker?.id === marker.id;
         const era = ERAS_DATA.find((e) => e.id === marker.eraId);
+
+        // Edge-aware tooltip orientation so cards never clip outside Radar borders
+        const flipDown = marker.coords.y < 24;
+        const alignEdge =
+          marker.coords.x < 18
+            ? 'left-0 translate-x-0'
+            : marker.coords.x > 82
+            ? 'right-0 left-auto translate-x-0'
+            : 'left-1/2 -translate-x-1/2';
 
         return (
           <button
@@ -319,88 +335,107 @@ export function WarRadarMap({
               left: `${marker.coords.x}%`,
               top: `${marker.coords.y}%`,
             }}
-            className={`absolute -translate-x-1/2 -translate-y-1/2 group cursor-pointer focus-visible:outline-none ${
-              isSelected ? 'z-30' : isHovered ? 'z-25' : marker.isActive ? 'z-20' : 'z-10'
+            className={`absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 flex items-center justify-center group cursor-pointer focus-visible:outline-none ${
+              isHovered ? 'z-50' : isSelected ? 'z-40' : marker.isActive ? 'z-20' : 'z-10'
             }`}
           >
-            <div className="relative flex items-center justify-center">
-              {marker.isActive && isSelected && !isLowPerf && (
-                <span
-                  className="absolute w-10 h-10 rounded-full animate-ping opacity-30"
-                  style={{ backgroundColor: meta.hex }}
-                />
-              )}
+            {marker.isActive && isSelected && !isLowPerf && (
+              <span
+                className="absolute w-10 h-10 rounded-full animate-ping opacity-30 pointer-events-none"
+                style={{ backgroundColor: meta.hex }}
+              />
+            )}
 
-              {/* Active = Circular Node; Historical = Rotated Diamond Relic Emblem */}
-              <div
-                className={`flex items-center justify-center border-2 transition-all duration-200 ${
-                  marker.isActive ? 'w-7 h-7 rounded-full' : 'w-5 h-5 rounded-[4px] rotate-45'
-                } ${isSelected ? 'scale-125 border-white' : 'group-hover:scale-115'}`}
-                style={{
-                  borderColor: isSelected ? '#FFFFFF' : meta.hex,
-                  backgroundColor: isSelected
-                    ? meta.hex
-                    : marker.isActive
-                    ? 'rgba(6, 10, 20, 0.94)'
-                    : 'rgba(15, 23, 42, 0.88)',
-                }}
-              >
-                <Icon
-                  className={`${marker.isActive ? 'w-3.5 h-3.5' : 'w-2.5 h-2.5 -rotate-45'} ${
-                    isSelected ? 'text-void-950' : 'text-white'
-                  }`}
-                />
-              </div>
+            {/* Visual Pin Shape: Active Circle vs Historical Diamond vs Prophetic Future Dashed Circle */}
+            <div
+              className={`flex items-center justify-center transition-transform duration-150 pointer-events-none ${
+                marker.isActive
+                  ? 'w-7 h-7 rounded-full border-2'
+                  : marker.isFuture
+                  ? 'w-6 h-6 rounded-full border-2 border-dashed'
+                  : 'w-5 h-5 rounded-[4px] border-2 rotate-45'
+              } ${isSelected || isHovered ? 'scale-125 border-white shadow-[0_0_16px_rgba(255,255,255,0.45)]' : ''}`}
+              style={{
+                borderColor: isSelected || isHovered ? '#FFFFFF' : marker.isFuture ? '#C084FC' : meta.hex,
+                backgroundColor: isSelected
+                  ? meta.hex
+                  : marker.isActive
+                  ? 'rgba(6, 10, 20, 0.94)'
+                  : marker.isFuture
+                  ? 'rgba(59, 7, 100, 0.9)'
+                  : 'rgba(15, 23, 42, 0.9)',
+              }}
+            >
+              <Icon
+                className={`${marker.isActive ? 'w-3.5 h-3.5' : marker.isFuture ? 'w-3 h-3' : 'w-2.5 h-2.5 -rotate-45'} ${
+                  isSelected ? 'text-void-950' : 'text-white'
+                }`}
+              />
             </div>
 
-            {/* Marker Pill (always visible on selected/hovered/active frontlines, compact on historical) */}
-            {(isSelected || isHovered || marker.isActive) && (
+            {/* Compact Non-Blocking Pill (only Selected or Active Sector Short Code — never overlaps!) */}
+            {marker.isActive && !isHovered && !isSelected && (
+              <span className="pointer-events-none absolute top-full mt-0.5 left-1/2 -translate-x-1/2 px-1.5 py-0.2 rounded bg-void-950/90 border border-gray-800 text-[8.5px] font-mono font-bold text-gray-200 whitespace-nowrap shadow">
+                {marker.code}
+              </span>
+            )}
+
+            {/* Selected Marker Tag */}
+            {isSelected && !isHovered && (
               <div
-                className={`mt-1 px-2 py-0.5 rounded-md border text-[9px] sm:text-[9.5px] font-mono font-semibold whitespace-nowrap transition-all shadow-lg ${
-                  isSelected
-                    ? 'bg-void-950 text-gold-300 border-gold-400'
-                    : 'bg-void-950/92 text-gray-200 border-gray-800 group-hover:border-gold-500/50'
-                }`}
+                className={`pointer-events-none absolute ${
+                  flipDown ? 'top-full mt-1.5' : 'bottom-full mb-1.5'
+                } ${alignEdge} px-2.5 py-1 rounded-lg bg-void-950/95 border border-gold-400 text-[9.5px] font-mono font-bold text-gold-300 whitespace-nowrap shadow-xl`}
               >
-                {marker.code ? (
-                  <span className="text-red-400 mr-1 font-bold">{marker.code}</span>
-                ) : (
-                  <span className="text-gold-400 mr-1 font-bold">[{era?.roman || 'HIS'}]</span>
-                )}
-                <span className="max-w-[140px] truncate inline-block align-bottom">{marker.title}</span>
+                {marker.code ? `${marker.code} • ` : marker.isFuture ? '[ERA IV] ' : `[${era?.roman || 'HIS'}] `}
+                <span className="max-w-[175px] inline-block truncate align-bottom">{marker.title}</span>
               </div>
             )}
 
-            {/* Detailed Floating Hover Tooltip */}
-            {isHovered && !isSelected && (
-              <div className="hidden sm:block absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2.5 py-1.5 rounded-lg bg-void-950/95 border border-gold-500/50 text-left text-[10px] font-mono whitespace-nowrap shadow-2xl pointer-events-none z-40">
-                <div className="text-gold-400 font-bold">{marker.isActive ? 'ACTIVE 1492 AE FRONT' : `HISTORICAL BATTLE • ${marker.date}`}</div>
-                <div className="text-white font-serif font-bold text-xs">{marker.title}</div>
-                <div className="text-gray-400">{meta.label} Warfare • Click to Inspect</div>
+            {/* Clean Pointer-Events-None Floating Hover Card (Zero Flicker!) */}
+            {isHovered && (
+              <div
+                className={`pointer-events-none absolute ${
+                  flipDown ? 'top-full mt-2' : 'bottom-full mb-2'
+                } ${alignEdge} px-3 py-2 rounded-xl bg-void-950/95 border border-gold-400/80 text-left text-[10px] font-mono whitespace-nowrap shadow-2xl min-w-[190px]`}
+              >
+                <div className="flex items-center justify-between gap-2 text-[9px]">
+                  <span className={marker.isActive ? 'text-red-400 font-bold' : marker.isFuture ? 'text-purple-300 font-bold' : 'text-gold-400 font-bold'}>
+                    {marker.isActive ? `ACTIVE FRONT (${marker.code})` : marker.isFuture ? 'ERA IV PROPHETIC' : `${era?.roman || 'HIS'} • ${marker.date}`}
+                  </span>
+                  <span className="text-gray-400">{meta.label}</span>
+                </div>
+                <div className="text-white font-serif font-bold text-xs mt-0.5 max-w-[230px] truncate">{marker.title}</div>
+                <div className="text-emerald-300 text-[9px] mt-0.5">Click pin for full tactical briefing</div>
               </div>
             )}
           </button>
         );
       })}
 
-      {/* Bottom Status & Quick Stepping Bar */}
-      <div className="relative z-20 flex items-center justify-between gap-2 p-3 pointer-events-auto">
-        <div className="flex items-center gap-2 bg-void-950/92 px-3 py-1 rounded-full border border-red-500/35 text-[10px] font-mono text-red-300 backdrop-blur-md">
+      {/* Bottom Status & Stepping Bar */}
+      <div className="relative z-30 flex items-center justify-between gap-2 p-3 pointer-events-none">
+        <div className="flex items-center gap-2 bg-void-950/92 px-3 py-1 rounded-full border border-gray-800 text-[10px] font-mono backdrop-blur-md pointer-events-auto">
           {selectedMarker?.isActive ? (
             <>
               <AlertTriangle className="w-3.5 h-3.5 text-red-400 shrink-0" />
-              <span>ACTIVE 1492 AE COMBAT SECTOR</span>
+              <span className="text-red-300">ACTIVE 1492 AE COMBAT SECTOR</span>
+            </>
+          ) : selectedMarker?.isFuture ? (
+            <>
+              <Sparkles className="w-3.5 h-3.5 text-purple-400 shrink-0" />
+              <span className="text-purple-300">ERA IV PROPHETIC SCENARIO</span>
             </>
           ) : (
             <>
               <History className="w-3.5 h-3.5 text-gold-400 shrink-0" />
-              <span className="text-gold-300">HISTORICAL ARCHIVE RECORD ({selectedMarker?.date})</span>
+              <span className="text-gold-300">HISTORICAL ARCHIVE ({selectedMarker?.date || 'Record'})</span>
             </>
           )}
         </div>
 
         {markers.length > 0 && (
-          <div className="flex items-center gap-1.5 bg-void-950/92 px-2 py-1 rounded-full border border-gray-800 backdrop-blur-md">
+          <div className="flex items-center gap-1.5 bg-void-950/92 px-2 py-1 rounded-full border border-gray-800 backdrop-blur-md pointer-events-auto">
             <button
               type="button"
               onClick={() => onStepMarker(-1)}

@@ -1063,10 +1063,122 @@ export const WARS_DATA = [
   // ERA IV — THE IMPENDING ASCENSION (Post-1492 AE Prophetic Horizon)
   // =========================================================================
   {
+    id: 'war-ascension-gateway-crisis',
+    name: 'Projected Abyssal Gateway Crisis & Titan Awakening',
+    eraId: 'ascension',
+    startDate: 'Post-1492 AE (Forecast)',
+    endDate: 'Unresolved Horizon',
+    duration: 'Unresolved Prophetic Horizon',
+    sortOrder: 1493,
+    conflictType: 'Prophetic Planetary Crisis & Titan Awakening',
+    categories: ['Continental Wars', 'Elemental Wars', 'Primordial Conflicts', 'Extinction-Level Conflicts'],
+    status: 'PROPHETIC NEAR HORIZON • CONDITIONAL RISK',
+    outcomeCategory: 'Prophetic',
+    verificationStatus: 'Prophetic',
+    canonProvenance: 'Prophetic Horizon',
+    isActive: false,
+    locationSummary: 'The Void Gate (Noxmourn), Zenith Pillars (Astraveth) & Deep Mantle Calderas',
+    continentIds: ['umbralis', 'aethelheim', 'nadirah', 'kaelros', 'virendra', 'ashenfell', 'solaria'],
+    participatingKingdomIds: ['k-umb-1', 'k-umb-2', 'k-aeth-2', 'k-nad-7', 'k-kael-1', 'k-vir-1', 'k-ash-1'],
+    participatingEmpireIds: ['emp-umbralis', 'emp-aethelheim', 'emp-kaelros', 'emp-ashenfell', 'emp-virendra'],
+    commanderIds: ['ldr-umb-2', 'ldr-aeth-6', 'hid-1', 'hid-kael', 'hid-vir', 'hid-ash'],
+    runeIds: ['umbra-abyss', 'lux-celestia', 'cryo-frostfang', 'terra-monolith', 'ignis-prime'],
+    artifactIds: ['art-ldr-hid-1', 'art-ldr-hid-kael', 'art-ldr-hid-vir', 'art-ldr-hid-ash'],
+    relatedEventIds: ['era4-gateway-telemetry', 'era4-seal-and-awakening-risk'],
+    chapterIds: [2, 27, 45, 74, 110],
+    causeAndBackground:
+      'Cumulative 5th Continental War mana exhaustion, excessive magma tapping beneath Vulkrath, and Sunken Trench seismic blasting threaten to fracture sealed Era I vaults.',
+    immediateTrigger:
+      'Projected involuntary pulse of the 7th Sovereign Pillar combined with Void Gate autonomous rune rewrites below Dreadlord Malakor’s post.',
+    strategicObjectives: [
+      { faction: 'Imperial Containment Wardens', goal: 'Maintain containment seals over The Primordial Void Leviathan and transition reactors off mantle tapping.' },
+      { faction: 'Stirring Titans & Resurrecting Ancients', goal: 'Punish surface trespassers breaking Era I slumber covenants.' },
+    ],
+    militaryFormationsAndStrategies:
+      'Emergency null-frequency dampening cordons around breached vaults vs continent-scale elemental awakenings.',
+    campaignTimeline: [
+      { phase: 'Gateway Anomaly Signals', date: 'Forecast: Near Post-1492 AE', summary: 'Autonomous seal glyph rewrites spike inside Nox-Eternal and Cloud-Crest telemetry.' },
+      { phase: 'Mantle & Frost Awakening Risk', date: 'Conditional Horizon', summary: 'Ymir-Vane, Silveth-Aer, and Ignis-Khor stir if continental war escalates unchecked.' },
+    ],
+    keyBattles: [
+      'Forecast: Abyssal Gateway Breach beneath Nox-Eternal',
+      'Forecast: Stirring of the Dormant Continental Guardians (Ignis-Khor & Ymir-Vane)',
+    ],
+    turningPoints: [
+      'Whether mortal empires halt mantle escalation before containment chains snap.',
+    ],
+    militaryStrengthComparison: 'Lv 65–100 mortal armies potentially outmatched by waking Lv 135–780 guardians.',
+    casualtyEstimate: 'Conditional — potentially catastrophic collapse of frontline capital provinces.',
+    territorialChanges: 'Threatens spatial tears across Cloud-Crest Watch and Noxmourn trenches.',
+    outcome: 'Conditional Near-Horizon Threat (Preventable / Unwritten)',
+    treatyOrResolution: 'Forecast crisis prior to Era IV bifurcation; no concluded resolution.',
+    winners: ['Unresolved'],
+    losers: ['Unresolved'],
+    majorConsequences:
+      'Forces either unified cross-continental de-escalation or catastrophic titan confrontation.',
+    historicalSignificance:
+      'Immediate near-future escalation extrapolated in Eras IV (`era4-gateway-telemetry`, `era4-seal-and-awakening-risk`).',
+  },
+  {
+    id: 'war-ascension-starlight-defense',
+    name: 'Six-Element Reality Defense Coalition (Divergent Path A)',
+    eraId: 'ascension',
+    startDate: 'Post-1492 AE (Forecast Path A)',
+    endDate: 'Hypothesized Era IV Equilibrium',
+    duration: 'Unresolved Divergent Future',
+    sortOrder: 1520,
+    conflictType: 'Beyond-Runepunk Planetary Defense Convergence',
+    categories: ['Elemental Wars', 'Rune Wars', 'Continental Wars'],
+    status: 'PROPHETIC DIVERGENCE • PATH A (ASCENSION)',
+    outcomeCategory: 'Prophetic',
+    verificationStatus: 'Prophetic',
+    canonProvenance: 'Prophetic Horizon',
+    isActive: false,
+    locationSummary: 'The Zenith Spire, Starlight Ring (Astraveth), Hover-Spire & Root Sanctuary',
+    continentIds: ['aethelheim', 'nadirah', 'solaria', 'virendra'],
+    participatingKingdomIds: ['k-aeth-1', 'k-aeth-3', 'k-aeth-4', 'k-nad-5', 'k-sol-2'],
+    participatingEmpireIds: ['emp-aethelheim', 'emp-nadirah', 'emp-solaria', 'emp-virendra'],
+    commanderIds: ['ldr-aeth-4', 'ldr-sol-2', 'tr-aeth-1'],
+    runeIds: ['lux-celestia', 'zephyr-tempest', 'terra-monolith', 'ignis-prime', 'cryo-frostfang', 'umbra-abyss'],
+    artifactIds: ['art-prim-ch1-zero-tablet', 'art-enh-war-relay-plates', 'art-saint-pier9-prism-key'],
+    relatedEventIds: ['era4-beyond-runepunk-convergence'],
+    chapterIds: [1, 3, 44, 60, 110],
+    causeAndBackground:
+      'Optimistic prophetic divergence wherein Zenith Ring architects, Hover-Spire mechanists, and Thornwyld bio-weavers abandon combustion warfare for harmonious Six-Element weaving.',
+    immediateTrigger:
+      'Linking Aetherion anti-gravity pylons directly with Astraveth Starlight Rings to close opening spatial rifts.',
+    strategicObjectives: [
+      { faction: 'United Astral-Mechanist Coalition', goal: 'Seal dimensional rifts without triggering explosive backlash or biosphere collapse.' },
+    ],
+    militaryFormationsAndStrategies:
+      'Synchronized zero-waste six-element reality lattices weaving protective continent-wide shields.',
+    campaignTimeline: [
+      { phase: 'Six-Element Integration', date: 'Forecast: Divergent Path A', summary: 'Runepunk steam-boilers replaced by unified Starlight-Gravity conduits.' },
+      { phase: 'Coalition Defense', date: 'Hypothesized Horizon', summary: 'Rift surges contained peacefully alongside surviving ancient guardians.' },
+    ],
+    keyBattles: [
+      'Forecast: Starlight Ring Calibration & Rift Closure Convergence',
+    ],
+    turningPoints: [
+      'Successful non-destructive synthesis of all six elemental sanctums.',
+    ],
+    militaryStrengthComparison: 'Allied mortal engineers (Lv 75–93) harmonized with Zenith prism infrastructure.',
+    casualtyEstimate: 'Minimal if achieved prior to full Abyssal Gateway rupture.',
+    territorialChanges: 'Dissolution of hostile trade blockades into a planetary defense network.',
+    outcome: 'Hypothesized Beyond-Runepunk Planetary Cohesion',
+    treatyOrResolution: 'Projected Six-Element Planetary Compact (Unwritten Future).',
+    winners: ['United Sovereign Civilizations (Hypothesized Path A)'],
+    losers: ['Militarized Scarcity & Rift Instability'],
+    majorConsequences:
+      'Allows humanity to thrive alongside ancient custodians without breaking the Lv 100 biological ceiling.',
+    historicalSignificance:
+      'Represents the hopeful Era IV convergence scenario forecast in `era4-beyond-runepunk-convergence`.',
+  },
+  {
     id: 'war-ascension-convergence',
     name: 'Prophesied Convergence & Trial of Ouroboros',
     eraId: 'ascension',
-    startDate: 'Post-1492 AE (Forecast)',
+    startDate: 'Post-1492 AE (Ultimate Forecast)',
     endDate: 'Unresolved Horizon',
     duration: 'Unresolved Prophetic Horizon',
     sortOrder: 1600,
@@ -1091,7 +1203,7 @@ export const WARS_DATA = [
     immediateTrigger:
       'Forecast rupture of the 7th Sovereign Pillar Anchor coupled with Ouroboros awakening telemetry.',
     strategicObjectives: [
-      { faction: 'Unified Continental Defense (Divergent Path)', goal: 'Achieve balanced Six-Element Ascension beyond Level 1,000 Lock.' },
+      { faction: 'Unified Continental Defense (Divergent Path)', goal: 'Resolve the Lv 999 -> Lv 1,000 Cosmic Balance Lock without biosphere collapse.' },
       { faction: 'Ouroboros Judgment Cycle', goal: 'Reset unstable planar biosphere if equilibrium fails.' },
     ],
     militaryFormationsAndStrategies:
@@ -1102,8 +1214,7 @@ export const WARS_DATA = [
     ],
     keyBattles: [
       'Forecast: Breach of the 7th Sovereign Pillar Anchor',
-      'Forecast: Conditional Awakening of Mantle & Abyssal Titans',
-      'Forecast: Six-Element Convergence vs World Unmaking Cycle',
+      'Forecast: Trial of Ouroboros & Level 1,000 Boundary Resolution',
     ],
     turningPoints: [
       'Wholly dependent on Aetherion-Zero’s mortal-to-Absolute climb and continental unity.',
@@ -1367,7 +1478,7 @@ export const HISTORICAL_BATTLES_DATA = [
     outcome: 'Northern Calderas Frozen & Balanced',
     casualties: 'Prehistoric magma-drake packs repelled',
     tacticalSummary: 'Ymir-Vane locked Arctic volcanic fissures beneath stable blue-glacier shells.',
-    coords: projectWorldToRadar(-12.2, -8.8),
+    coords: projectWorldToRadar(-15.4, -9.8),
   },
   {
     id: 'bat-triple-dawn-seal',
@@ -1735,4 +1846,59 @@ export function getFrontlinesByCharacter(leaderId) {
 
 export function getBattlesByWar(warId) {
   return HISTORICAL_BATTLES_DATA.filter((b) => b.warId === warId);
+}
+
+// =========================================================================
+// POSSIBLE FUTURE FLASHPOINTS (ERA IV PROPHETIC HORIZON MARKERS FOR RADAR)
+// =========================================================================
+export const FUTURE_BATTLES_DATA = [
+  {
+    id: 'fut-void-gate-breach',
+    warId: 'war-ascension-gateway-crisis',
+    eraId: 'ascension',
+    name: 'Forecast: Abyssal Gateway Breach & Awakening Titans',
+    date: 'Post-1492 AE (Near Forecast)',
+    continentId: 'umbralis',
+    kingdomIds: ['k-umb-2', 'k-ash-1'],
+    commanderIds: ['ldr-umb-2', 'hid-1', 'hid-ash'],
+    category: 'covert',
+    outcome: 'Prophetic Conditional Threat',
+    casualties: 'Risk of Seal Collapse Beneath Void Gate',
+    tacticalSummary: 'Projected rupture of Malakor’s subterranean containment gates if 5th Continental War mana discharge continues.',
+    coords: projectWorldToRadar(-15.2, 11.4),
+  },
+  {
+    id: 'fut-starlight-defense',
+    warId: 'war-ascension-starlight-defense',
+    eraId: 'ascension',
+    name: 'Forecast: Six-Element Starlight Ring Lattice (Path A)',
+    date: 'Post-1492 AE (Divergent Path A)',
+    continentId: 'nadirah',
+    kingdomIds: ['k-nad-5', 'k-aeth-1'],
+    commanderIds: ['ldr-aeth-4', 'ldr-sol-2'],
+    category: 'aerial',
+    outcome: 'Hypothesized Planetary Rift Closure',
+    casualties: 'Projected Zero-Waste Defense Transition',
+    tacticalSummary: 'Harmonic alignment combining Aetherion anti-gravity pylons with Astraveth Starlight Rings.',
+    coords: projectWorldToRadar(-2.6, 2.2),
+  },
+  {
+    id: 'fut-ouroboros-trial',
+    warId: 'war-ascension-convergence',
+    eraId: 'ascension',
+    name: 'Forecast: Trial of Ouroboros & Seventh Pillar Resonance',
+    date: 'Post-1492 AE (Ultimate Horizon)',
+    continentId: 'aethelheim',
+    kingdomIds: ['k-aeth-1', 'k-aeth-3'],
+    commanderIds: ['hid-3', 'tr-aeth-1', 'ldr-aeth-1'],
+    category: 'siege',
+    outcome: 'Unwritten Ascension vs World Unmaking',
+    casualties: 'Planetary Equilibrium Threshold',
+    tacticalSummary: 'Final reckoning over the Level 999 -> Level 1,000 Cosmic Balance Lock.',
+    coords: projectWorldToRadar(24.6, 0.2),
+  },
+];
+
+export function getFutureBattlesByWar(warId) {
+  return FUTURE_BATTLES_DATA.filter((f) => f.warId === warId);
 }
