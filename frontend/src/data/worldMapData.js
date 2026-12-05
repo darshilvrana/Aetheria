@@ -90,6 +90,51 @@ export function fbm2D(x, z, seed = 1, octaves = 4) {
   return value;
 }
 
+// Ridged multifractal helper for sharp Earth-like mountain cordilleras & escarpments
+export function ridgedFbm2D(x, z, seed = 1, octaves = 4) {
+  let value = 0;
+  let amp = 0.5;
+  let freq = 1.0;
+  let weight = 1.0;
+  for (let o = 0; o < octaves; o++) {
+    const n = fbm2D(x * freq, z * freq, seed + o * 31, 1);
+    let signal = 1.0 - Math.abs(n);
+    signal = signal * signal * weight;
+    weight = Math.max(0.15, Math.min(1.0, signal * 1.65));
+    value += signal * amp;
+    freq *= 2.15;
+    amp *= 0.5;
+  }
+  return value;
+}
+
+// Planar map coordinates (canonical relative world positions) -> Proposed Spherical Lat/Lon Projection
+export function worldToLonLatRad(x, z) {
+  const lon = ((x - 2.0) / 27.5) * Math.PI;
+  const lat = -(z / 16.5) * (Math.PI * 0.43);
+  return { lon, lat };
+}
+
+export function lonLatRadToWorld(lon, lat) {
+  const x = 2.0 + (lon / Math.PI) * 27.5;
+  const z = -(lat / (Math.PI * 0.43)) * 16.5;
+  return { x, z };
+}
+
+export function worldToProposedLatLon(x, z) {
+  const { lon, lat } = worldToLonLatRad(x, z);
+  const latDeg = Number(((lat * 180) / Math.PI).toFixed(1));
+  const lonDeg = Number(((lon * 180) / Math.PI).toFixed(1));
+  const ns = latDeg >= 0 ? 'N' : 'S';
+  const ew = lonDeg >= 0 ? 'E' : 'W';
+  return {
+    latDeg,
+    lonDeg,
+    formattedLatLon: `${Math.abs(latDeg).toFixed(1)}°${ns}, ${Math.abs(lonDeg).toFixed(1)}°${ew}`,
+    provenance: 'Proposed Cartographic Projection (derived from canonical relative anchor)',
+  };
+}
+
 // Minimum distance from (x, z) to a polyline path (for carving river valleys)
 function distanceToPolyline(path, x, z) {
   let minD = Infinity;
@@ -112,83 +157,88 @@ function distanceToPolyline(path, x, z) {
 export function sampleContinentElevation(continent, x, z, precomputedSdf = null) {
   const sdf = precomputedSdf !== null ? precomputedSdf : getSignedDistanceToPolygon(continent.outline, x, z);
 
-  // Smooth coastal shelf & cliff drop outside coastline
+  // Smooth coastal shelf & abyssal slope outside coastline
   if (sdf < 0) {
-    // Smoothly descends below sea level (0) down to -0.18
-    return Math.max(-0.22, sdf * 0.48);
+    return Math.max(-0.26, sdf * 0.44);
   }
 
-  const basePlateau = continent.elevation * 0.72;
-  // Gentle coastal rise from shoreline into interior plains
-  const coastBlend = Math.min(1, sdf / 0.85);
+  const basePlateau = continent.elevation * 0.54;
+  // Natural stepped coastal rise from beach/shelf into interior basins
+  const coastBlend = Math.min(1, sdf / 0.72);
   const smoothCoast = coastBlend * coastBlend * (3 - 2 * coastBlend);
 
-  // Rolling continental relief using deterministic fBm
   const seed = continent.seed || 1;
-  const macroNoise = fbm2D(x * 0.32, z * 0.32, seed, 4);
-  const detailNoise = fbm2D(x * 0.95, z * 0.95, seed + 13, 3) * 0.08;
+  const macroNoise = fbm2D(x * 0.36, z * 0.36, seed, 4);
+  const microNoise = fbm2D(x * 1.45, z * 1.45, seed + 19, 3) * 0.085;
+  const ridgeDetail = ridgedFbm2D(x * 0.92, z * 0.92, seed + 41, 4);
 
-  // Tectonic mountain ridge uplift along mountainChain spine
-  let mountainUplift = 0;
+  // Sculpted tectonic cordillera spines (crisp ridged mountain belts instead of round bulbs)
+  let mountainMask = 0;
   if (continent.mountainChain && continent.mountainChain.length > 0) {
     for (let i = 0; i < continent.mountainChain.length; i++) {
       const m = continent.mountainChain[i];
-      const d = Math.hypot(x - m.x, z - m.z);
-      const radius = m.r * 1.95;
+      const warpX = x + fbm2D(x * 0.65, z * 0.65, seed + 7, 2) * 0.42;
+      const warpZ = z + fbm2D(x * 0.65 + 9.2, z * 0.65, seed + 11, 2) * 0.42;
+      const d = Math.hypot(warpX - m.x, warpZ - m.z);
+      const radius = m.r * 1.65;
       if (d < radius) {
-        const falloff = 1 - d / radius;
-        const ridgeNoise = 0.78 + 0.35 * (1 - Math.abs(fbm2D(x * 1.1, z * 1.1, seed + 29, 2)));
-        mountainUplift = Math.max(mountainUplift, falloff * falloff * m.h * 0.52 * ridgeNoise);
+        const t = 1 - d / radius;
+        mountainMask = Math.max(mountainMask, Math.pow(t, 1.45) * m.h * 0.56);
       }
     }
-    // Also bridge adjacent mountain peaks into continuous cordillera ridges
+    // Bridge consecutive peaks into continuous jagged mountain cordilleras
     for (let i = 0; i < continent.mountainChain.length - 1; i++) {
       const m1 = continent.mountainChain[i];
       const m2 = continent.mountainChain[i + 1];
       const abx = m2.x - m1.x;
       const abz = m2.z - m1.z;
       const lenSq = abx * abx + abz * abz || 1e-9;
-      if (lenSq < 18) {
-        const t = Math.max(0, Math.min(1, ((x - m1.x) * abx + (z - m1.z) * abz) / lenSq));
+      if (lenSq < 22) {
+        const warpX = x + fbm2D(x * 0.75, z * 0.75, seed + 23, 2) * 0.36;
+        const warpZ = z + fbm2D(x * 0.75 + 4.1, z * 0.75, seed + 31, 2) * 0.36;
+        const t = Math.max(0, Math.min(1, ((warpX - m1.x) * abx + (warpZ - m1.z) * abz) / lenSq));
         const px = m1.x + t * abx;
         const pz = m1.z + t * abz;
-        const d = Math.hypot(x - px, z - pz);
-        const avgR = ((m1.r + m2.r) * 0.5) * 1.35;
+        const d = Math.hypot(warpX - px, warpZ - pz);
+        const avgR = ((m1.r + m2.r) * 0.5) * 1.15;
         if (d < avgR) {
           const falloff = 1 - d / avgR;
           const avgH = (m1.h + m2.h) * 0.5;
-          mountainUplift = Math.max(mountainUplift, falloff * falloff * avgH * 0.34);
+          mountainMask = Math.max(mountainMask, Math.pow(falloff, 1.35) * avgH * 0.46);
         }
       }
     }
   }
 
-  // Carve subtle river valleys
+  const mountainUplift = mountainMask * (0.34 + ridgeDetail * 0.92);
+
+  // Carve winding river valleys
   let riverCarve = 0;
   if (continent.rivers && continent.rivers.length > 0) {
     for (let i = 0; i < continent.rivers.length; i++) {
       const d = distanceToPolyline(continent.rivers[i], x, z);
-      if (d < 0.42) {
-        const t = 1 - d / 0.42;
-        riverCarve = Math.max(riverCarve, t * t * 0.14);
+      if (d < 0.38) {
+        const t = 1 - d / 0.38;
+        riverCarve = Math.max(riverCarve, t * t * 0.13);
       }
     }
   }
 
   const h =
-    0.04 +
-    smoothCoast * (basePlateau + macroNoise * 0.14) +
-    detailNoise * smoothCoast +
-    mountainUplift * Math.min(1, sdf / 0.35) -
+    0.03 +
+    smoothCoast * (basePlateau + macroNoise * 0.13 + ridgeDetail * 0.06) +
+    microNoise * smoothCoast +
+    mountainUplift * Math.min(1, sdf / 0.32) -
     riverCarve * Math.min(1, sdf / 0.25);
 
-  return Math.max(0.02, h);
+  return Math.max(0.015, h);
 }
 
-// High-resolution Catmull-Rom coastline with outward-normal multi-octave fractal detail
-function generateNaturalCoastline(anchors, numPoints = 150, seed = 1, roughness = 0.22) {
+// High-resolution natural irregular coastline (bays, fjords, capes, peninsulas)
+// Ensures fractal indentations never clip nearby canonical kingdom coordinates.
+function generateNaturalCoastline(anchors, numPoints = 192, seed = 1, roughness = 0.48, protectedCoords = []) {
   const v3 = anchors.map(([x, z]) => new THREE.Vector3(x, 0, z));
-  const curve = new THREE.CatmullRomCurve3(v3, true, 'catmullrom', 0.35);
+  const curve = new THREE.CatmullRomCurve3(v3, true, 'catmullrom', 0.42);
   const rawPts = curve.getSpacedPoints(numPoints);
 
   return rawPts.slice(0, numPoints).map((p, idx) => {
@@ -197,19 +247,44 @@ function generateNaturalCoastline(anchors, numPoints = 150, seed = 1, roughness 
     const tx = next.x - prev.x;
     const tz = next.z - prev.z;
     const len = Math.hypot(tx, tz) || 1;
-    // Outward normal perpendicular to coastal tangent
     const nx = -tz / len;
     const nz = tx / len;
 
-    const n1 = fbm2D(p.x * 0.85, p.z * 0.85, seed * 11, 3);
-    const n2 = Math.sin((idx / numPoints) * Math.PI * 18 + seed * 3.1) * 0.18;
-    const offset = (n1 * 0.85 + n2) * roughness;
+    // Multi-frequency bays/peninsulas + rugged rocky coves
+    const nBay = fbm2D(p.x * 0.42, p.z * 0.42, seed * 11, 3) * 0.72;
+    const nCove = fbm2D(p.x * 1.15, p.z * 1.15, seed * 29, 3) * 0.42;
+    const nCliff = Math.sin((idx / numPoints) * Math.PI * 26 + seed * 4.3) * 0.14;
+    let offset = (nBay + nCove + nCliff) * roughness;
+
+    // Never push inward past any protected kingdom seat
+    if (offset < 0 && protectedCoords.length > 0) {
+      for (let k = 0; k < protectedCoords.length; k++) {
+        const [kx, kz] = protectedCoords[k];
+        const d = Math.hypot(p.x - kx, p.z - kz);
+        if (d < 1.15) {
+          offset = Math.max(offset, 0.08);
+          break;
+        }
+      }
+    }
 
     return [
       Number((p.x + nx * offset).toFixed(2)),
       Number((p.z + nz * offset).toFixed(2)),
     ];
   });
+}
+
+function generateIslandOutline(ix, iz, radius, seed = 1) {
+  const numPts = 20;
+  const pts = [];
+  for (let i = 0; i < numPts; i++) {
+    const ang = (i / numPts) * Math.PI * 2;
+    const n = fbm2D(Math.cos(ang) * 1.4 + ix, Math.sin(ang) * 1.4 + iz, seed + i * 0.1, 2);
+    const r = radius * (0.72 + (n * 0.5 + 0.5) * 0.62);
+    pts.push([Number((ix + Math.cos(ang) * r).toFixed(2)), Number((iz + Math.sin(ang) * r).toFixed(2))]);
+  }
+  return pts;
 }
 
 // ==========================================
@@ -857,10 +932,12 @@ const RAW_MAP_KINGDOMS = [
 
 export const ALL_52_KINGDOMS = RAW_MAP_KINGDOMS.map((mk) => {
   const canonical = CANONICAL_KINGDOM_BY_ID.get(mk.id);
-  if (!canonical) return mk;
+  const proposedCoords = worldToProposedLatLon(mk.coords[0], mk.coords[1]);
+  if (!canonical) return { ...mk, proposedCoords };
   const ruler = canonical.rulerLeaderId ? CANONICAL_LEADER_BY_ID.get(canonical.rulerLeaderId) : null;
   return {
     ...mk,
+    proposedCoords,
     name: canonical.name,
     continentId: canonical.continentId,
     capital: canonical.capital,
@@ -876,6 +953,57 @@ export const ALL_52_KINGDOMS = RAW_MAP_KINGDOMS.map((mk) => {
     governmentType: canonical.governmentType,
   };
 });
+
+export const KINGDOMS_BY_CONTINENT = ALL_52_KINGDOMS.reduce((acc, k) => {
+  if (!acc[k.continentId]) acc[k.continentId] = [];
+  acc[k.continentId].push(k);
+  return acc;
+}, {});
+
+/**
+ * Geography-aware Territorial Partitioning inside any Continent.
+ * Warps distances along tectonic/river ridge noise so all 52 kingdoms occupy
+ * distinct, natural geographical territories with organic watershed borders.
+ */
+export function sampleKingdomTerritoryAt(continent, wx, wz) {
+  const list = KINGDOMS_BY_CONTINENT[continent.id];
+  if (!list || list.length === 0) return null;
+
+  const seed = continent.seed || 1;
+  const warpX = fbm2D(wx * 0.58, wz * 0.58, seed + 77, 3) * 0.68;
+  const warpZ = fbm2D(wx * 0.58 + 13.7, wz * 0.58, seed + 93, 3) * 0.68;
+  const qx = wx + warpX;
+  const qz = wz + warpZ;
+
+  let bestK = list[0];
+  let bestD = Infinity;
+  let secondK = list[0];
+  let secondD = Infinity;
+
+  for (let i = 0; i < list.length; i++) {
+    const k = list[i];
+    const [kx, kz] = k.coords;
+    const rawDist = Math.hypot(qx - kx, qz - kz);
+    // Keep a small radius cleanly anchored around the capital seat
+    const anchorProtect = Math.hypot(wx - kx, wz - kz) < 0.72 ? -0.45 : 0;
+    const d = rawDist + anchorProtect;
+    if (d < bestD) {
+      secondD = bestD;
+      secondK = bestK;
+      bestD = d;
+      bestK = k;
+    } else if (d < secondD) {
+      secondD = d;
+      secondK = k;
+    }
+  }
+
+  return {
+    kingdom: bestK,
+    runnerUp: secondK,
+    borderDist: Math.max(0, (secondD - bestD) * 0.5),
+  };
+}
 
 // ==========================================
 // 7 CONTINENTS — EARTH-INSPIRED GLOBAL GEOGRAPHY
@@ -1222,18 +1350,41 @@ const RAW_CONTINENTS = [
   }
 ];
 
-// Pre-generate high-density natural coastlines (150 points per continent)
+// Pre-generate high-density natural coastlines & fractal island outlines
 const rawAreaValues = [];
 let totalCalculatedRawArea = 0;
 
+const COAST_ROUGHNESS_BY_CONTINENT = {
+  solaria: 0.48,
+  virendra: 0.48,
+  ashenfell: 0.54,
+  kaelros: 0.62,
+  umbralis: 0.50,
+  nadirah: 0.56,
+  aethelheim: 0.44,
+};
+
 export const CONTINENTS_MAP_DATA = RAW_CONTINENTS.map((c) => {
   const canonicalCont = CANONICAL_CONTINENT_BY_ID.get(c.id);
-  const naturalOutline = generateNaturalCoastline(c.anchors, 150, c.seed, 0.24);
+  const contKingdoms = KINGDOMS_BY_CONTINENT[c.id] || [];
+  const protectedCoords = contKingdoms.map((k) => k.coords);
+  const naturalOutline = generateNaturalCoastline(
+    c.anchors,
+    196,
+    c.seed,
+    COAST_ROUGHNESS_BY_CONTINENT[c.id] || 0.48,
+    protectedCoords
+  );
+  const islandOutlines = (c.islands || []).map((isl, idx) => ({
+    ...isl,
+    outline: generateIslandOutline(isl.x, isl.z, isl.r, c.seed * 7 + idx * 19),
+  }));
   const area = calculatePolygonArea(naturalOutline);
   rawAreaValues.push(area);
   totalCalculatedRawArea += area;
   return {
     ...c,
+    proposedCenterLatLon: worldToProposedLatLon(c.center[0], c.center[1]),
     ...(canonicalCont
       ? {
           name: canonicalCont.name,
@@ -1245,6 +1396,7 @@ export const CONTINENTS_MAP_DATA = RAW_CONTINENTS.map((c) => {
         }
       : {}),
     outline: naturalOutline,
+    islandOutlines,
     rawArea: area,
   };
 });

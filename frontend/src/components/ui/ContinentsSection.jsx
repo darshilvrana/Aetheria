@@ -9,6 +9,7 @@ import {
   LEADERS_DATA, 
   EMPIRES_DATA 
 } from '../../data/worldData.js';
+import { ALL_52_KINGDOMS, worldToProposedLatLon } from '../../data/worldMapData.js';
 import { useLoreContext } from '../../context/LoreContext.jsx';
 import { useAudioContext } from '../../context/AudioContext.jsx';
 import { 
@@ -20,7 +21,9 @@ import {
   Search, 
   Building2,
   Layers,
-  Landmark
+  Landmark,
+  MapPin,
+  Swords
 } from 'lucide-react';
 import { AetheriaSelect } from './AetheriaSelect.jsx';
 
@@ -30,12 +33,21 @@ const WorldGlobeCanvas = lazy(() =>
 
 const LEADER_BY_ID = new Map(LEADERS_DATA.map((l) => [l.id, l]));
 const KINGDOM_BY_ID = new Map(KINGDOMS_DATA.map((k) => [k.id, k]));
+const MAP_KINGDOM_BY_ID = new Map(ALL_52_KINGDOMS.map((k) => [k.id, k]));
 
 export function ContinentsSection() {
   const { selectedContinent, setSelectedContinent } = useLoreContext();
   const { playHover, playClick } = useAudioContext();
 
-  // Explorer & Modal states
+  // Clear focused kingdom automatically if continent switches to a different continent
+  React.useEffect(() => {
+    if (selectedMapKingdom && selectedMapKingdom.continentId !== selectedContinent?.id) {
+      setSelectedMapKingdom(null);
+    }
+  }, [selectedContinent, selectedMapKingdom]);
+
+  // Explorer, Side-Panel Selection & Modal states
+  const [selectedMapKingdom, setSelectedMapKingdom] = useState(null);
   const [activeKingdomModal, setActiveKingdomModal] = useState(null);
   const [activeEmpireModal, setActiveEmpireModal] = useState(null);
   const [showKingdomsDrawer, setShowKingdomsDrawer] = useState(false);
@@ -97,50 +109,148 @@ export function ContinentsSection() {
           </p>
         </div>
 
-        {/* Grid: 3D Globe + Active Continent Details Card */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          {/* Left: 3D Interactive World Globe */}
-          <div className="banner-preserve lg:col-span-7 bg-void-950/80 rounded-2xl border border-gray-800 p-3 sm:p-4 relative shadow-2xl overflow-hidden">
-            <div className="absolute top-3 left-3 right-3 z-10 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
-              <div className="flex items-center gap-2 bg-void-900/90 px-3 py-1 rounded-full border border-gray-800 text-[11px] font-mono text-gray-300">
-                <Globe className="w-3.5 h-3.5 text-emerald-400 animate-spin" /> Interactive WebGL Globe
-              </div>
-
-              <div className="hidden sm:flex items-center gap-2 bg-void-900/90 px-3 py-1 rounded-full border border-gray-800 text-[11px] font-mono text-gold-400">
-                <Crown className="w-3.5 h-3.5 text-gold-400" /> 52 Canonical Kingdoms
-              </div>
-            </div>
-
+        {/* Grid: Unobstructed 3D Globe + Separate Continent/Kingdom Information Panel */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          {/* Left: 3D Interactive World Globe (Top bar + Centered Globe + Bottom controls, zero overlap) */}
+          <div className="banner-preserve lg:col-span-7 bg-[#030914] rounded-2xl border border-gray-800 relative shadow-2xl overflow-hidden">
             <Suspense
               fallback={
-                <div className="w-full h-[380px] sm:h-[480px] md:h-[580px] flex items-center justify-center text-xs font-mono text-gold-400">
-                  Loading 3D World Globe...
+                <div className="w-full h-[380px] sm:h-[460px] md:h-[560px] flex items-center justify-center text-xs font-mono text-gold-400">
+                  Synthesizing 3D Planetary Terrain...
                 </div>
               }
             >
               <WorldGlobeCanvas
+                selectedKingdom={selectedMapKingdom}
                 onSelectKingdom={(mapKingdom) => {
-                  const fullKingdom =
-                    KINGDOM_BY_ID.get(mapKingdom.id) ||
-                    KINGDOMS_DATA.find((k) => k.name === mapKingdom.name) ||
-                    null;
-                  if (fullKingdom) setActiveKingdomModal(fullKingdom);
+                  if (!mapKingdom) {
+                    setSelectedMapKingdom(null);
+                    return;
+                  }
+                  const mapEntry = MAP_KINGDOM_BY_ID.get(mapKingdom.id) || mapKingdom;
+                  setSelectedMapKingdom(mapEntry);
                 }}
               />
             </Suspense>
           </div>
 
-          {/* Right: Selected Continent Lore Card */}
+          {/* Right: Dedicated Information Panel (Separate from Globe: Selected Kingdom OR Active Continent) */}
           <div className="lg:col-span-5">
             <AnimatePresence mode="wait">
-              <motion.div
-                key={selectedContinent.id}
-                initial={{ opacity: 0, x: 20 }}
-                animate={{ opacity: 1, x: 0 }}
-                exit={{ opacity: 0, x: -20 }}
-                transition={{ duration: 0.4 }}
-                className="p-8 rounded-2xl bg-void-950/90 border border-gray-800 shadow-2xl relative overflow-hidden"
-              >
+              {selectedMapKingdom ? (() => {
+                const fullK = KINGDOM_BY_ID.get(selectedMapKingdom.id) || selectedMapKingdom;
+                const ruler = fullK.rulerLeaderId ? LEADER_BY_ID.get(fullK.rulerLeaderId) : null;
+                const proposedCoord = selectedMapKingdom.coords
+                  ? worldToProposedLatLon(selectedMapKingdom.coords[0], selectedMapKingdom.coords[1])
+                  : null;
+                return (
+                  <motion.div
+                    key={`kingdom-${fullK.id}`}
+                    initial={{ opacity: 0, x: 18 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    exit={{ opacity: 0, x: -18 }}
+                    transition={{ duration: 0.3 }}
+                    className="p-6 sm:p-8 rounded-2xl bg-void-950/95 border border-gold-500/45 shadow-2xl space-y-5"
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="px-3 py-1 rounded-full text-[11px] font-mono font-bold uppercase bg-gold-500/15 text-gold-400 border border-gold-500/35 flex items-center gap-1.5">
+                        <Crown className="w-3.5 h-3.5" /> {selectedMapKingdom.isCapital ? 'Imperial Seat' : 'Sovereign Territory'}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          playClick();
+                          setSelectedMapKingdom(null);
+                        }}
+                        className="px-3 py-1 rounded-full text-[11px] font-mono text-gray-300 bg-void-900 border border-gray-700 hover:border-gold-400 hover:text-gold-400 cursor-pointer transition-colors"
+                      >
+                        ← Continent Overview
+                      </button>
+                    </div>
+
+                    <div>
+                      <span className="text-[11px] font-mono text-emerald-400 uppercase tracking-widest block">
+                        {getContinentName(fullK.continentId)} • {fullK.governmentType}
+                      </span>
+                      <h3 className="font-serif text-2xl sm:text-3xl font-extrabold text-white mt-0.5 leading-tight">
+                        {fullK.name}
+                      </h3>
+                      <p className="text-xs font-mono text-gray-400 flex flex-wrap items-center gap-1.5 mt-1.5">
+                        <MapPin className="w-3.5 h-3.5 text-gold-400 shrink-0" />
+                        <span>Capital: <strong className="text-gray-200">{fullK.capital}</strong></span>
+                      </p>
+                      {proposedCoord && (
+                        <p className="text-[10.5px] font-mono text-sky-400 mt-1" title={proposedCoord.provenance}>
+                          Proposed Projection: {proposedCoord.formattedLatLon}
+                        </p>
+                      )}
+                    </div>
+
+                    <p className="text-sm text-gray-300 leading-relaxed font-sans">
+                      {fullK.description}
+                    </p>
+
+                    <div className="grid grid-cols-2 gap-3 text-xs font-sans">
+                      <div className="p-3 rounded-lg bg-void-900/90 border border-gray-800">
+                        <span className="text-[10px] font-mono text-gray-500 uppercase block">Reigning Ruler</span>
+                        <span className="text-gold-300 font-semibold block truncate">{ruler?.name || fullK.rulerName || 'Royal Council'}</span>
+                      </div>
+                      <div className="p-3 rounded-lg bg-void-900/90 border border-gray-800">
+                        <span className="text-[10px] font-mono text-gray-500 uppercase block">Military Strength</span>
+                        <span className="text-emerald-400 font-mono font-bold flex items-center gap-1">
+                          <Swords className="w-3.5 h-3.5" /> {fullK.militaryStrength}/100
+                        </span>
+                      </div>
+                      <div className="p-3 rounded-lg bg-void-900/90 border border-gray-800">
+                        <span className="text-[10px] font-mono text-gray-500 uppercase block">Population</span>
+                        <span className="text-gray-200 font-mono font-semibold">{fullK.population}</span>
+                      </div>
+                      <div className="p-3 rounded-lg bg-void-900/90 border border-gray-800">
+                        <span className="text-[10px] font-mono text-gray-500 uppercase block">Status</span>
+                        <span className="text-amber-300 font-mono font-semibold truncate block">{fullK.currentStatus}</span>
+                      </div>
+                    </div>
+
+                    {fullK.resources?.length > 0 && (
+                      <div className="flex flex-wrap gap-1.5">
+                        {fullK.resources.map((res, idx) => (
+                          <span key={idx} className="px-2.5 py-1 rounded-full bg-void-900 border border-gray-800 text-[11px] font-mono text-gray-300">
+                            {res}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                      <Link
+                        to={`/kingdoms/${fullK.id}`}
+                        onClick={playClick}
+                        className="py-3 px-4 rounded-xl bg-gradient-to-r from-gold-500 to-amber-600 text-void-950 font-serif font-extrabold text-xs tracking-wider uppercase flex items-center justify-center gap-1.5 shadow-lg hover:brightness-110 transition-all"
+                      >
+                        Full Kingdom Page →
+                      </Link>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          playClick();
+                          setActiveKingdomModal(fullK);
+                        }}
+                        className="py-3 px-4 rounded-xl bg-void-900 border border-gold-500/40 text-gold-400 font-serif font-extrabold text-xs tracking-wider uppercase hover:bg-gold-500/10 transition-all cursor-pointer"
+                      >
+                        Inspect Quick Dossier
+                      </button>
+                    </div>
+                  </motion.div>
+                );
+              })() : (
+                <motion.div
+                  key={selectedContinent.id}
+                  initial={{ opacity: 0, x: 18 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  exit={{ opacity: 0, x: -18 }}
+                  transition={{ duration: 0.35 }}
+                  className="p-6 sm:p-8 rounded-2xl bg-void-950/90 border border-gray-800 shadow-2xl relative overflow-hidden"
+                >
                 <div className="flex items-center justify-between mb-4">
                   <span
                     className="px-3 py-1 rounded-full text-xs font-mono font-bold uppercase"
@@ -219,6 +329,29 @@ export function ContinentsSection() {
                   </div>
                 )}
 
+                {/* Clickable Territories of Selected Continent (Highlights territory directly on 3D Globe) */}
+                <div className="mb-6 space-y-2">
+                  <span className="text-[10px] font-mono text-gold-400 uppercase font-bold block">
+                    Sovereign Territories ({selectedContinent.kingdomsCount || 8} — Click to Highlight)
+                  </span>
+                  <div className="flex flex-wrap gap-1.5">
+                    {ALL_52_KINGDOMS.filter((k) => k.continentId === selectedContinent.id).map((k) => (
+                      <button
+                        key={k.id}
+                        type="button"
+                        onClick={() => {
+                          playClick();
+                          setSelectedMapKingdom(k);
+                        }}
+                        className="px-2.5 py-1 rounded-lg bg-void-900 border border-gray-800 hover:border-gold-400 text-[11px] font-mono text-gray-200 hover:text-gold-300 transition-colors cursor-pointer flex items-center gap-1"
+                      >
+                        {k.isCapital && <Crown className="w-2.5 h-2.5 text-gold-400" />}
+                        {k.capital.split(',')[0]}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
                 {/* Actions: View Kingdoms & View Empire */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <button
@@ -247,6 +380,7 @@ export function ContinentsSection() {
                   )}
                 </div>
               </motion.div>
+              )}
             </AnimatePresence>
           </div>
         </div>
@@ -261,6 +395,7 @@ export function ContinentsSection() {
                 onMouseEnter={playHover}
                 onClick={() => {
                   playClick();
+                  setSelectedMapKingdom(null);
                   setSelectedContinent(cont);
                 }}
                 className={`p-4 rounded-xl border text-center transition-all duration-200 cursor-pointer ${
