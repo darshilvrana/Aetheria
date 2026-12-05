@@ -10,7 +10,21 @@
 import { KINGDOMS_DATA, LEADERS_DATA, EMPIRES_DATA, getKingdomById, getLeaderById, getEmpireById } from './worldData.js';
 import { CONTINENTS_DATA, getContinentName } from './continents.js';
 import { RUNES_DATA, getRuneById, resolveRuneIdsFromAffinity } from './runes.js';
-import { WARS_DATA, ACTIVE_FRONTLINES_DATA, getWarsByContinent, getWarsByKingdom, getWarsByEmpire, getWarsByCharacter, getWarsByRune, getFrontlinesByKingdom, getFrontlinesByCharacter } from './wars.js';
+import {
+  WARS_DATA,
+  ACTIVE_FRONTLINES_DATA,
+  HISTORICAL_BATTLES_DATA,
+  getWarById,
+  getWarsByContinent,
+  getWarsByKingdom,
+  getWarsByEmpire,
+  getWarsByCharacter,
+  getWarsByRune,
+  getFrontlinesByKingdom,
+  getFrontlinesByCharacter,
+  getFrontlinesByWar,
+  getBattlesByWar,
+} from './wars.js';
 import { ERAS_DATA, CONTINENT_CHRONICLES } from './eras.js';
 import { CHAPTERS_DATA } from './chapters.js';
 import { GALLERY_DATA } from './gallery.js';
@@ -573,5 +587,57 @@ export function resolveArtifactDossier(artifactIdOrSlug) {
     chapters,
     relatedCharacters,
     relatedArtifacts,
+  };
+}
+
+/**
+ * Resolves a complete War Archive Dossier linking all factions, battles, frontlines,
+ * commanders, weapons, runes, timeline events, and verified novel chapters.
+ */
+export function resolveWarDossier(warId) {
+  const war = getWarById(warId);
+  if (!war) return null;
+
+  const era = ERAS_DATA.find((e) => e.id === war.eraId) || null;
+  const continents = (war.continentIds || [])
+    .map((cid) => CONTINENTS_DATA.find((c) => c.id === cid))
+    .filter(Boolean);
+  const kingdoms = (war.participatingKingdomIds || [])
+    .map((kid) => getKingdomById(kid))
+    .filter(Boolean);
+  const empires = (war.participatingEmpireIds || [])
+    .map((eid) => getEmpireById(eid))
+    .filter(Boolean);
+  const commanders = (war.commanderIds || [])
+    .map((id) => getLeaderById(id))
+    .filter(Boolean);
+  const runes = (war.runeIds || [])
+    .map((rid) => getRuneById(rid))
+    .filter(Boolean);
+  const artifacts = (war.artifactIds || [])
+    .map((aid) => getArtifactByIdOrSlug(aid))
+    .filter(Boolean);
+  const frontlines = getFrontlinesByWar(war.id);
+  const battles = getBattlesByWar(war.id);
+  const timelineEvents = getAllTimelineEvents().filter((ev) =>
+    (war.relatedEventIds || []).includes(ev.id)
+  );
+  const chapters = (war.chapterIds || [])
+    .map((cid) => CHAPTERS_DATA.find((ch) => ch.id === cid))
+    .filter(Boolean);
+
+  return {
+    war,
+    era,
+    continents,
+    kingdoms,
+    empires,
+    commanders,
+    runes,
+    artifacts,
+    frontlines,
+    battles,
+    timelineEvents,
+    chapters,
   };
 }

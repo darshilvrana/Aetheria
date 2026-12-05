@@ -26,7 +26,7 @@ import {
 import { ERAS_DATA, CONTINENT_CHRONICLES } from '../data/eras.js';
 import { CONTINENTS_DATA } from '../data/continents.js';
 import { RUNES_DATA, RUNE_BY_ID } from '../data/runes.js';
-import { WARS_DATA, ACTIVE_FRONTLINES_DATA } from '../data/wars.js';
+import { WARS_DATA, ACTIVE_FRONTLINES_DATA, HISTORICAL_BATTLES_DATA } from '../data/wars.js';
 import { CHAPTERS_DATA } from '../data/chapters.js';
 import { ALL_52_KINGDOMS, CONTINENTS_MAP_DATA } from '../data/worldMapData.js';
 import { resolveCharacterRunes } from '../data/worldGraph.js';
@@ -379,13 +379,21 @@ export function runWorldDataValidation() {
     }
   }
 
-  // 15. Wars, Frontlines, Timeline Lifespans & Webnovel Chapter Links
+  // 15. Wars, Battles, Frontlines, Timeline Lifespans & Webnovel Chapter Links
+  const eraOrdWar = { primordial: 1, empire: 2, rune: 3, ascension: 4 };
+  const allEventIdsSet = new Set(ERAS_DATA.flatMap((e) => (e.timelineEvents || []).map((ev) => ev.id)));
+  const chapterIdsSet = new Set(CHAPTERS_DATA.map((c) => c.id));
+  const artifactByIdMap = new Map(ARTIFACTS_DATA.map((a) => [a.id, a]));
+
   for (const war of WARS_DATA) {
     if (warIdsSet.has(war.id)) errors.push(`Duplicate war ID: ${war.id}`);
     warIdsSet.add(war.id);
     if (!eraIdsSet.has(war.eraId)) errors.push(`War ${war.id} references invalid eraId ${war.eraId}`);
-    if (!war.startDate || !war.endDate) errors.push(`War ${war.id} missing start/end dates`);
+    if (!war.startDate || !war.endDate || !war.duration) errors.push(`War ${war.id} missing start/end/duration`);
     if (!war.participatingKingdomIds?.length) errors.push(`War ${war.id} missing participatingKingdomIds`);
+    for (const cid of war.continentIds || []) {
+      if (!continentIdsSet.has(cid)) errors.push(`War ${war.id} references unknown continent ${cid}`);
+    }
     for (const kId of war.participatingKingdomIds || []) {
       if (!kingdomIds.has(kId)) errors.push(`War ${war.id} references unknown kingdom ${kId}`);
     }
@@ -394,10 +402,35 @@ export function runWorldDataValidation() {
     }
     for (const cId of war.commanderIds || []) {
       if (!leaderIds.has(cId)) errors.push(`War ${war.id} references unknown commander ${cId}`);
+      else if (war.sortOrder < 1430) {
+        const cmd = LEADERS_DATA.find((l) => l.id === cId);
+        if (cmd && !cmd.isHiddenExistence && cmd.powerLevel <= 100) {
+          errors.push(`Chronology violation: 1492 AE mortal commander ${cmd.id} assigned to pre-1430 war ${war.id}`);
+        }
+      }
     }
     for (const rId of war.runeIds || []) {
       if (!RUNE_BY_ID[rId]) errors.push(`War ${war.id} references unknown rune ${rId}`);
     }
+    for (const aId of war.artifactIds || []) {
+      const art = artifactByIdMap.get(aId);
+      if (!art) errors.push(`War ${war.id} references unknown artifact ${aId}`);
+      else if ((eraOrdWar[art.creationEraId] || 3) > (eraOrdWar[war.eraId] || 3)) {
+        errors.push(`Chronology violation: War ${war.id} (${war.eraId}) uses later-era artifact ${aId} (${art.creationEraId})`);
+      }
+    }
+    for (const evId of war.relatedEventIds || []) {
+      if (!allEventIdsSet.has(evId)) errors.push(`War ${war.id} references unknown timeline event ${evId}`);
+    }
+    for (const chId of war.chapterIds || []) {
+      if (!chapterIdsSet.has(chId)) errors.push(`War ${war.id} references unknown chapter ${chId}`);
+    }
+  }
+  for (const bat of HISTORICAL_BATTLES_DATA) {
+    if (!warIdsSet.has(bat.warId)) errors.push(`Historical battle ${bat.id} references unknown warId ${bat.warId}`);
+    if (!continentIdsSet.has(bat.continentId)) errors.push(`Historical battle ${bat.id} has invalid continent ${bat.continentId}`);
+    for (const kid of bat.kingdomIds || []) if (!kingdomIds.has(kid)) errors.push(`Battle ${bat.id} invalid kingdom ${kid}`);
+    for (const cid of bat.commanderIds || []) if (!leaderIds.has(cid)) errors.push(`Battle ${bat.id} invalid commander ${cid}`);
   }
   for (const front of ACTIVE_FRONTLINES_DATA) {
     if (!warIdsSet.has(front.warId)) errors.push(`Frontline ${front.id} references unknown warId ${front.warId}`);
@@ -508,6 +541,9 @@ export function runWorldDataValidation() {
     }
     if (!armory.foundedDate || !armory.purpose || !armory.constructionMethod || !armory.historicalSignificance) {
       errors.push(`Armory ${armory.id} missing core provenance fields`);
+    }
+    for (const sid of armory.signatureArtifactIds || []) {
+      if (!seenArtIds.has(sid)) errors.push(`Armory ${armory.id} references unknown signature artifact ${sid}`);
     }
   }
 

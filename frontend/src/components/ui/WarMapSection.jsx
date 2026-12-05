@@ -1,703 +1,891 @@
-import React, { useState, useMemo } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState, useMemo, useEffect } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useAudioContext } from '../../context/AudioContext.jsx';
 import { usePerformance } from '../../context/PerformanceContext.jsx';
-import { ACTIVE_FRONTLINES_DATA as FRONTLINES_DATA, WARS_DATA } from '../../data/wars.js';
-import { getKingdomById, getLeaderById, getEmpireById } from '../../data/worldData.js';
+import {
+  ACTIVE_FRONTLINES_DATA as FRONTLINES_DATA,
+  HISTORICAL_BATTLES_DATA,
+  WARS_DATA,
+  WAR_CLASSIFICATIONS,
+  WARFARE_DOMAIN_META,
+  getWarById,
+} from '../../data/wars.js';
+import { KINGDOMS_DATA, LEADERS_DATA, getKingdomById, getLeaderById } from '../../data/worldData.js';
+import { CONTINENTS_DATA, getContinentName } from '../../data/continents.js';
 import { getRuneById } from '../../data/runes.js';
 import { ERAS_DATA } from '../../data/eras.js';
-import { getContinentName } from '../../data/continents.js';
+import { AetheriaSelect } from './AetheriaSelect.jsx';
+import { WarRadarMap } from './WarRadarMap.jsx';
+import { WarDossierModal } from './WarDossierModal.jsx';
 import {
   Swords,
   ShieldAlert,
-  AlertTriangle,
-  Anchor,
-  Eye,
-  Plane,
-  Target,
   MapPin,
   Users,
   Skull,
-  ChevronLeft,
-  ChevronRight,
   Radio,
   History,
+  ScrollText,
+  Target,
+  Globe,
+  Clock,
+  Crown,
+  Filter,
+  Search,
+  Sparkles,
+  BookOpen,
+  Shield,
+  Plane,
+  Anchor,
+  Eye,
+  Compass,
+  Flame,
 } from 'lucide-react';
 
-const CATEGORY_META = {
-  siege: {
-    label: 'Siege',
-    icon: Swords,
-    hex: '#EF4444',
-    badgeClass: 'bg-red-500/15 text-red-400 border-red-500/40',
-    ringClass: 'border-red-500 bg-red-600/90',
-    glowShadow: '0 0 22px rgba(239, 68, 68, 0.7)',
-  },
-  aerial: {
-    label: 'Aerial',
-    icon: Plane,
-    hex: '#F59E0B',
-    badgeClass: 'bg-amber-500/15 text-amber-300 border-amber-500/40',
-    ringClass: 'border-amber-400 bg-amber-500/90',
-    glowShadow: '0 0 22px rgba(245, 158, 11, 0.7)',
-  },
-  espionage: {
-    label: 'Covert',
-    icon: Eye,
-    hex: '#C084FC',
-    badgeClass: 'bg-purple-500/15 text-purple-300 border-purple-500/40',
-    ringClass: 'border-purple-400 bg-purple-600/90',
-    glowShadow: '0 0 22px rgba(192, 132, 252, 0.7)',
-  },
-  naval: {
-    label: 'Naval',
-    icon: Anchor,
-    hex: '#00FF9D',
-    badgeClass: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/40',
-    ringClass: 'border-emerald-400 bg-emerald-600/90',
-    glowShadow: '0 0 22px rgba(0, 255, 157, 0.65)',
-  },
+const WAR_SYSTEM_TABS = [
+  { id: 'radar', label: 'War Radar', icon: Compass },
+  { id: 'active', label: 'Active Wars', icon: Radio },
+  { id: 'historical', label: 'Historical Wars', icon: History },
+  { id: 'battles', label: 'Battle Archives', icon: Swords },
+  { id: 'commanders', label: 'Military Commanders', icon: Users },
+  { id: 'treaties', label: 'Treaties & Consequences', icon: ScrollText },
+];
+
+const OUTCOME_OPTIONS = [
+  'All Outcomes',
+  'Ongoing Active',
+  'Concluded Victory',
+  'Stalemate / Pact',
+  'Pyrrhic / Extinct',
+  'Escalated',
+  'Prophetic',
+];
+
+const DOMAIN_ICONS = {
+  siege: Swords,
+  land: Shield,
+  aerial: Plane,
+  naval: Anchor,
+  covert: Eye,
 };
 
-// Connecting frontline supply & engagement arcs (SVG viewBox 0 0 100 100)
-const FRONTLINE_ARCS = [
-  { id: 'arc-1', from: 'front-1', to: 'front-2', path: 'M 34 39 Q 53 24 72 24', color: '#F59E0B' },
-  { id: 'arc-2', from: 'front-1', to: 'front-3', path: 'M 34 39 Q 24 53 20 69', color: '#EF4444' },
-  { id: 'arc-3', from: 'front-1', to: 'front-4', path: 'M 34 39 Q 45 50 54 58', color: '#EF4444' },
-  { id: 'arc-4', from: 'front-4', to: 'front-5', path: 'M 54 58 Q 68 62 80 71', color: '#00FF9D' },
-  { id: 'arc-5', from: 'front-3', to: 'front-5', path: 'M 20 69 Q 50 82 80 71', color: '#C084FC' },
-  { id: 'arc-6', from: 'front-2', to: 'front-5', path: 'M 72 24 Q 82 47 80 71', color: '#38BDF8' },
-];
-
-// Stylized continental landmass silhouettes matching Aetheria's 7 continents
-const CONTINENT_SILHOUETTES = [
-  { id: 'kaelros', name: 'FROSTHOLLOW', labelPos: [19, 19], d: 'M 9 14 L 18 11 L 26 16 L 31 13 L 35 19 L 30 27 L 19 29 L 11 24 Z' },
-  { id: 'solaria', name: 'ZARATHUNE', labelPos: [47, 25], d: 'M 33 32 L 37 19 L 47 14 L 58 17 L 64 26 L 59 35 L 49 34 L 41 42 L 31 41 Z' },
-  { id: 'ashenfell', name: 'VULKRATH', labelPos: [16, 47], d: 'M 7 37 L 19 34 L 27 42 L 24 53 L 14 55 L 6 47 Z' },
-  { id: 'nadirah', name: 'AETHERION', labelPos: [71, 31], d: 'M 64 20 L 73 16 L 81 22 L 78 32 L 68 34 L 62 27 Z' },
-  { id: 'umbralis', name: 'NOXMOURN', labelPos: [19, 77], d: 'M 10 64 L 24 62 L 30 71 L 24 83 L 16 88 L 11 76 Z' },
-  { id: 'virendra', name: 'THORNWYLD', labelPos: [54, 72], d: 'M 43 52 L 56 49 L 66 58 L 62 74 L 51 83 L 44 72 L 41 61 Z' },
-  { id: 'aethelheim', name: 'ASTRAVETH', labelPos: [84, 59], d: 'M 76 54 L 84 48 L 92 55 L 91 68 L 82 75 L 75 66 Z' },
-];
-
 export function WarMapSection() {
-  const [selectedId, setSelectedId] = useState(FRONTLINES_DATA[0].id);
-  const [hoveredId, setHoveredId] = useState(null);
-  const [activeFilter, setActiveFilter] = useState('all');
+  const [searchParams, setSearchParams] = useSearchParams();
+  const [activeTab, setActiveTab] = useState('radar');
+  const [radarLayerMode, setRadarLayerMode] = useState('all'); // 'all' | 'active' | 'historical'
+
+  // Shared Multi-Facet Filters (Continent, Kingdom, War Category, Era, Warfare Domain, Outcome, Search)
+  const [filterContinent, setFilterContinent] = useState('all');
+  const [filterKingdom, setFilterKingdom] = useState('all');
+  const [filterCategory, setFilterCategory] = useState('all');
+  const [filterEra, setFilterEra] = useState('all');
+  const [filterDomain, setFilterDomain] = useState('all');
+  const [filterOutcome, setFilterOutcome] = useState('All Outcomes');
+  const [searchQuery, setSearchQuery] = useState('');
+
+  const [selectedMarkerId, setSelectedMarkerId] = useState(FRONTLINES_DATA[0].id);
+  const [hoveredMarker, setHoveredMarker] = useState(null);
+  const [activeWarModalId, setActiveWarModalId] = useState(() => searchParams.get('war') || null);
 
   const { playHover, playClick } = useAudioContext();
   const { effectiveTier } = usePerformance();
   const isLowPerf = effectiveTier === 'low';
 
-  const visibleFrontlines = useMemo(() => {
-    if (activeFilter === 'all') return FRONTLINES_DATA;
-    return FRONTLINES_DATA.filter((f) => f.category === activeFilter);
-  }, [activeFilter]);
+  // Open ?war=<id> modal automatically when linked externally
+  useEffect(() => {
+    const paramWar = searchParams.get('war');
+    if (paramWar && getWarById(paramWar)) {
+      setActiveWarModalId(paramWar);
+    }
+  }, [searchParams]);
 
-  const selectedFrontline = useMemo(
-    () => FRONTLINES_DATA.find((f) => f.id === selectedId) || FRONTLINES_DATA[0],
-    [selectedId]
-  );
-
-  const selectedMeta = CATEGORY_META[selectedFrontline.category] || CATEGORY_META.siege;
-  const SelectedIcon = selectedMeta.icon;
-
-  const selectedIndex = FRONTLINES_DATA.findIndex((f) => f.id === selectedFrontline.id);
-
-  const handleStep = (dir) => {
+  const openWarModal = (warId) => {
     playClick();
-    const nextIdx = (selectedIndex + dir + FRONTLINES_DATA.length) % FRONTLINES_DATA.length;
-    setSelectedId(FRONTLINES_DATA[nextIdx].id);
+    setActiveWarModalId(warId);
+    setSearchParams({ war: warId }, { replace: true });
   };
 
-  const handleSelectFrontline = (front) => {
-    playClick();
-    setSelectedId(front.id);
+  const closeWarModal = () => {
+    setActiveWarModalId(null);
+    if (searchParams.get('war')) setSearchParams({}, { replace: true });
   };
 
-  const handleFilterChange = (cat) => {
+  // Unified filtered list of War Radar markers (Active 1492 AE Frontlines + Historical Battles)
+  const radarMarkers = useMemo(() => {
+    const activeItems = FRONTLINES_DATA.map((f) => ({
+      id: f.id,
+      warId: f.warId,
+      eraId: 'rune',
+      isActive: true,
+      code: f.code,
+      title: f.region,
+      subtitle: f.theater,
+      date: f.date,
+      category: f.category,
+      typeLabel: f.type,
+      intensity: f.intensity,
+      continentId: f.continentId,
+      kingdomIds: f.belligerentKingdomIds || [],
+      commanderIds: f.commanderIds || [],
+      runeIds: f.runeIds || [],
+      artifactIds: f.artifactIds || [],
+      chapterIds: f.chapterIds || [],
+      belligerents: f.belligerents,
+      casualties: f.casualtyEstimate,
+      impact: f.territorialImpact,
+      importance: f.strategicImportance,
+      coords: f.coords,
+    }));
+
+    const historicalItems = HISTORICAL_BATTLES_DATA.map((b) => {
+      const parentWar = getWarById(b.warId);
+      return {
+        id: b.id,
+        warId: b.warId,
+        eraId: b.eraId,
+        isActive: false,
+        code: null,
+        title: b.name,
+        subtitle: parentWar?.name || 'Historical Campaign',
+        date: b.date,
+        category: b.category,
+        typeLabel: `${WARFARE_DOMAIN_META[b.category]?.label || b.category} Campaign`,
+        intensity: parentWar?.outcomeCategory || 'HISTORICAL',
+        continentId: b.continentId,
+        kingdomIds: b.kingdomIds || [],
+        commanderIds: b.commanderIds || [],
+        runeIds: parentWar?.runeIds?.slice(0, 3) || [],
+        artifactIds: parentWar?.artifactIds?.slice(0, 3) || [],
+        chapterIds: parentWar?.chapterIds || [],
+        belligerents: parentWar ? `${(parentWar.winners || [])[0] || 'Faction A'} vs ${(parentWar.losers || [])[0] || 'Faction B'}` : 'Recorded Campaign',
+        casualties: b.casualties,
+        impact: b.outcome,
+        importance: b.tacticalSummary,
+        coords: b.coords,
+      };
+    });
+
+    const combined =
+      radarLayerMode === 'active'
+        ? activeItems
+        : radarLayerMode === 'historical'
+        ? historicalItems
+        : [...activeItems, ...historicalItems];
+
+    return combined.filter((m) => {
+      if (filterContinent !== 'all' && m.continentId !== filterContinent) return false;
+      if (filterKingdom !== 'all' && !m.kingdomIds.includes(filterKingdom)) return false;
+      if (filterEra !== 'all' && m.eraId !== filterEra) return false;
+      if (filterDomain !== 'all' && m.category !== filterDomain) return false;
+      const parentWar = getWarById(m.warId);
+      if (filterCategory !== 'all' && parentWar && !(parentWar.categories || []).includes(filterCategory)) return false;
+      if (filterOutcome !== 'All Outcomes' && parentWar && parentWar.outcomeCategory !== filterOutcome) return false;
+      return true;
+    });
+  }, [radarLayerMode, filterContinent, filterKingdom, filterEra, filterDomain, filterCategory, filterOutcome]);
+
+  const selectedMarker = useMemo(() => {
+    return radarMarkers.find((m) => m.id === selectedMarkerId) || radarMarkers[0] || null;
+  }, [radarMarkers, selectedMarkerId]);
+
+  const handleStepMarker = (dir) => {
+    if (!radarMarkers.length) return;
     playClick();
-    setActiveFilter(cat);
-    if (cat !== 'all') {
-      const firstMatch = FRONTLINES_DATA.find((f) => f.category === cat);
-      if (firstMatch && selectedFrontline.category !== cat) {
-        setSelectedId(firstMatch.id);
+    const curIdx = radarMarkers.findIndex((m) => m.id === selectedMarker?.id);
+    const nextIdx = (Math.max(0, curIdx) + dir + radarMarkers.length) % radarMarkers.length;
+    setSelectedMarkerId(radarMarkers[nextIdx].id);
+  };
+
+  // Filtered Wars across all 4 Eras for Archive & Treaties tabs
+  const filteredWars = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    return [...WARS_DATA]
+      .sort((a, b) => a.sortOrder - b.sortOrder)
+      .filter((w) => {
+        if (filterContinent !== 'all' && !w.continentIds.includes(filterContinent)) return false;
+        if (filterKingdom !== 'all' && !w.participatingKingdomIds.includes(filterKingdom)) return false;
+        if (filterEra !== 'all' && w.eraId !== filterEra) return false;
+        if (filterCategory !== 'all' && !(w.categories || []).includes(filterCategory)) return false;
+        if (filterOutcome !== 'All Outcomes' && w.outcomeCategory !== filterOutcome) return false;
+        if (!q) return true;
+        return (
+          w.name.toLowerCase().includes(q) ||
+          w.conflictType.toLowerCase().includes(q) ||
+          w.majorConsequences.toLowerCase().includes(q) ||
+          (w.treatyOrResolution || '').toLowerCase().includes(q)
+        );
+      });
+  }, [filterContinent, filterKingdom, filterEra, filterCategory, filterOutcome, searchQuery]);
+
+  // All 28 Named Engagements (7 Active + 21 Historical) for Battle Archives tab
+  const filteredBattles = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    const all = [
+      ...FRONTLINES_DATA.map((f) => ({
+        id: f.id,
+        warId: f.warId,
+        eraId: 'rune',
+        title: f.region,
+        date: f.date,
+        continentId: f.continentId,
+        kingdomIds: f.belligerentKingdomIds,
+        commanderIds: f.commanderIds,
+        category: f.category,
+        isActive: true,
+        outcome: f.territorialImpact,
+        casualties: f.casualtyEstimate,
+        summary: f.strategicImportance,
+      })),
+      ...HISTORICAL_BATTLES_DATA.map((b) => ({
+        id: b.id,
+        warId: b.warId,
+        eraId: b.eraId,
+        title: b.name,
+        date: b.date,
+        continentId: b.continentId,
+        kingdomIds: b.kingdomIds,
+        commanderIds: b.commanderIds,
+        category: b.category,
+        isActive: false,
+        outcome: b.outcome,
+        casualties: b.casualties,
+        summary: b.tacticalSummary,
+      })),
+    ];
+
+    return all.filter((b) => {
+      if (filterContinent !== 'all' && b.continentId !== filterContinent) return false;
+      if (filterKingdom !== 'all' && !(b.kingdomIds || []).includes(filterKingdom)) return false;
+      if (filterEra !== 'all' && b.eraId !== filterEra) return false;
+      if (filterDomain !== 'all' && b.category !== filterDomain) return false;
+      if (!q) return true;
+      return b.title.toLowerCase().includes(q) || b.summary.toLowerCase().includes(q) || b.date.toLowerCase().includes(q);
+    });
+  }, [filterContinent, filterKingdom, filterEra, filterDomain, searchQuery]);
+
+  // Military Commanders compiled cleanly across all documented wars
+  const warCommanders = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    const byId = new Map();
+    for (const war of WARS_DATA) {
+      if (filterEra !== 'all' && war.eraId !== filterEra) continue;
+      if (filterContinent !== 'all' && !war.continentIds.includes(filterContinent)) continue;
+      for (const cid of war.commanderIds || []) {
+        const ldr = getLeaderById(cid);
+        if (!ldr) continue;
+        if (!byId.has(cid)) {
+          byId.set(cid, { leader: ldr, wars: [] });
+        }
+        byId.get(cid).wars.push(war);
       }
     }
+    return [...byId.values()]
+      .filter((entry) => {
+        if (!q) return true;
+        return (
+          entry.leader.name.toLowerCase().includes(q) ||
+          (entry.leader.title || '').toLowerCase().includes(q) ||
+          entry.wars.some((w) => w.name.toLowerCase().includes(q))
+        );
+      })
+      .sort((a, b) => b.leader.powerLevel - a.leader.powerLevel);
+  }, [filterEra, filterContinent, searchQuery]);
+
+  const handleLocateBattleOnRadar = (battleId) => {
+    setActiveWarModalId(null);
+    if (searchParams.get('war')) setSearchParams({}, { replace: true });
+    setRadarLayerMode('all');
+    setFilterContinent('all');
+    setFilterKingdom('all');
+    setFilterEra('all');
+    setFilterDomain('all');
+    setFilterCategory('all');
+    setFilterOutcome('All Outcomes');
+    setSelectedMarkerId(battleId);
+    setActiveTab('radar');
   };
 
-  // Split "Faction A vs Faction B" cleanly for display
-  const belligerentParts = useMemo(() => {
-    const parts = selectedFrontline.belligerents.split(/\s+vs\s+/i);
-    return parts.length === 2 ? parts : [selectedFrontline.belligerents, null];
-  }, [selectedFrontline.belligerents]);
+  const resetFilters = () => {
+    playClick();
+    setFilterContinent('all');
+    setFilterKingdom('all');
+    setFilterCategory('all');
+    setFilterEra('all');
+    setFilterDomain('all');
+    setFilterOutcome('All Outcomes');
+    setSearchQuery('');
+  };
+
+  const selectedMeta = selectedMarker
+    ? WARFARE_DOMAIN_META[selectedMarker.category] || WARFARE_DOMAIN_META.siege
+    : WARFARE_DOMAIN_META.siege;
+  const SelectedIcon = selectedMarker ? DOMAIN_ICONS[selectedMarker.category] || Swords : Swords;
 
   return (
     <section
       id="wars"
-      className="relative py-14 md:py-20 px-4 sm:px-6 lg:px-10 bg-void-950 border-b border-gray-900 overflow-hidden"
+      className="relative py-12 md:py-16 px-4 sm:px-6 lg:px-10 bg-void-950 border-b border-gray-900 overflow-x-clip"
     >
-      {/* Restrained Atmospheric Background Glow */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(239,68,68,0.06),transparent_60%)] pointer-events-none" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(239,68,68,0.055),transparent_60%)] pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto relative z-10">
-        {/* Compact Command Section Header */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-8">
-          <div className="max-w-2xl">
+      <div className="max-w-7xl mx-auto relative z-10 space-y-7">
+        {/* Top Command Section Header */}
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+          <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/10 border border-red-500/30 text-red-400 text-[10.5px] font-mono uppercase tracking-[0.25em] mb-3">
               <Radio className="w-3 h-3 text-red-400" />
-              <span>Real-Time Strategic Command</span>
+              <span>Imperial Military Archive &amp; Live War Radar</span>
             </div>
-            <h2 className="font-serif text-2xl sm:text-4xl md:text-[42px] font-extrabold text-white tracking-wide leading-tight">
-              ACTIVE CONTINENTAL WAR FRONTLINES
-            </h2>
+            <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-wide leading-tight">
+              THE WARS OF AETHERIA
+            </h1>
             <p className="mt-2 text-xs sm:text-sm text-gray-400 font-sans leading-relaxed">
-              Monitor live siege engagements, sky-dreadnought clashes, covert void breaches, and astral naval blockades across the 5th Continental War.
+              Interactive geopolitical war radar and complete military chronicle spanning all four historical eras ({WARS_DATA.length} documented wars, {FRONTLINES_DATA.length} active 1492 AE theaters, and {HISTORICAL_BATTLES_DATA.length} historical engagements).
             </p>
           </div>
 
-          {/* Theater Category Filter Bar */}
-          <div className="flex flex-wrap items-center gap-1.5 p-1.5 rounded-xl bg-void-900/90 border border-gray-800 self-start lg:self-auto">
-            {[
-              { id: 'all', label: 'All (5)' },
-              { id: 'siege', label: 'Siege' },
-              { id: 'aerial', label: 'Aerial' },
-              { id: 'naval', label: 'Naval' },
-              { id: 'espionage', label: 'Covert' },
-            ].map((tab) => (
+          <div className="flex flex-wrap items-center gap-2 text-[11px] font-mono">
+            <span className="px-3 py-1.5 rounded-xl bg-void-900 border border-red-500/35 text-red-300 font-bold">
+              {FRONTLINES_DATA.length} Active Sectors (1492 AE)
+            </span>
+            <span className="px-3 py-1.5 rounded-xl bg-void-900 border border-gold-500/35 text-gold-400 font-bold">
+              {WARS_DATA.length} Recorded Wars • 4 Eras
+            </span>
+          </div>
+        </div>
+
+        {/* Dedicated War Navigation Tabs */}
+        <div className="flex items-center gap-1.5 p-1.5 rounded-2xl bg-void-900/95 border border-gray-800 overflow-x-auto">
+          {WAR_SYSTEM_TABS.map((tab) => {
+            const Icon = tab.icon;
+            const active = activeTab === tab.id;
+            return (
               <button
                 key={tab.id}
                 type="button"
-                onClick={() => handleFilterChange(tab.id)}
-                className={`px-3 py-1.5 rounded-lg text-[11px] font-mono uppercase tracking-wider transition-all cursor-pointer ${
-                  activeFilter === tab.id
-                    ? 'bg-gold-500 text-void-950 font-bold shadow-sm'
-                    : 'text-gray-400 hover:text-white hover:bg-void-950/60'
+                onClick={() => {
+                  playClick();
+                  setActiveTab(tab.id);
+                }}
+                className={`px-3.5 py-2 rounded-xl text-xs font-mono whitespace-nowrap flex items-center gap-1.5 cursor-pointer transition-all ${
+                  active
+                    ? 'bg-gold-500 text-void-950 font-bold shadow-md'
+                    : 'text-gray-300 hover:text-white hover:bg-void-950/70'
                 }`}
               >
-                {tab.label}
+                <Icon className="w-3.5 h-3.5 shrink-0" />
+                <span>{tab.label}</span>
               </button>
-            ))}
+            );
+          })}
+        </div>
+
+        {/* Multi-Facet Search & Filter Ribbon */}
+        <div className="p-4 rounded-2xl bg-void-900/90 border border-gray-800 space-y-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-2.5">
+            <div className="relative lg:col-span-2">
+              <Search className="w-3.5 h-3.5 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Search war, battle, treaty, commander..."
+                aria-label="Search wars and battles"
+                className="w-full pl-9 pr-3 py-2 rounded-xl bg-void-950 border border-gray-800 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-gold-500"
+              />
+            </div>
+
+            <AetheriaSelect
+              ariaLabel="Filter by continent"
+              icon={Globe}
+              variant="compact"
+              value={filterContinent}
+              onChange={setFilterContinent}
+              options={[
+                { value: 'all', label: 'All 7 Continents' },
+                ...CONTINENTS_DATA.map((c) => ({ value: c.id, label: c.name })),
+              ]}
+            />
+
+            <AetheriaSelect
+              ariaLabel="Filter by historical era"
+              icon={Clock}
+              variant="compact"
+              value={filterEra}
+              onChange={setFilterEra}
+              options={[
+                { value: 'all', label: 'All 4 Eras' },
+                ...ERAS_DATA.map((e) => ({ value: e.id, label: e.name, badge: e.roman })),
+              ]}
+            />
+
+            <AetheriaSelect
+              ariaLabel="Filter by war classification"
+              icon={Swords}
+              variant="compact"
+              searchable
+              searchPlaceholder="Filter classification..."
+              value={filterCategory}
+              onChange={setFilterCategory}
+              options={[
+                { value: 'all', label: 'All 13 War Types' },
+                ...WAR_CLASSIFICATIONS.map((c) => ({ value: c, label: c })),
+              ]}
+            />
+
+            <AetheriaSelect
+              ariaLabel="Filter by kingdom"
+              icon={Crown}
+              variant="compact"
+              searchable
+              searchPlaceholder="Search kingdom..."
+              value={filterKingdom}
+              onChange={setFilterKingdom}
+              options={[
+                { value: 'all', label: 'All 52 Kingdoms' },
+                ...KINGDOMS_DATA.filter((k) => filterContinent === 'all' || k.continentId === filterContinent).map((k) => ({
+                  value: k.id,
+                  label: k.name,
+                  meta: getContinentName(k.continentId),
+                })),
+              ]}
+            />
+
+            <AetheriaSelect
+              ariaLabel="Filter by outcome"
+              icon={Filter}
+              variant="compact"
+              value={filterOutcome}
+              onChange={setFilterOutcome}
+              options={OUTCOME_OPTIONS.map((o) => ({ value: o, label: o }))}
+            />
+          </div>
+
+          <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-gray-400">
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="text-gray-500">Domain:</span>
+              {['all', 'siege', 'land', 'aerial', 'naval', 'covert'].map((dom) => (
+                <button
+                  key={dom}
+                  type="button"
+                  onClick={() => {
+                    playClick();
+                    setFilterDomain(dom);
+                  }}
+                  className={`px-2 py-0.5 rounded border text-[10px] uppercase cursor-pointer transition-colors ${
+                    filterDomain === dom
+                      ? 'bg-gold-500 text-void-950 border-gold-400 font-bold'
+                      : 'bg-void-950 border-gray-800 text-gray-300 hover:border-gray-600'
+                  }`}
+                >
+                  {dom === 'all' ? 'All Domains' : WARFARE_DOMAIN_META[dom]?.label || dom}
+                </button>
+              ))}
+            </div>
+
+            <button
+              type="button"
+              onClick={resetFilters}
+              className="text-gold-400 hover:underline cursor-pointer"
+            >
+              Reset All Filters
+            </button>
           </div>
         </div>
 
-        {/* Main Strategic Interface: 8-Col Battlefield Map + 4-Col Intelligence Briefing */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-stretch">
-          {/* LEFT: Tactical Battlefield Radar Map */}
-          <div className="banner-preserve lg:col-span-8 rounded-2xl border border-gold-500/25 bg-[#040812] relative min-h-[340px] sm:min-h-[460px] lg:h-[520px] shadow-[0_20px_50px_rgba(0,0,0,0.75)] overflow-hidden select-none">
-            {/* Cartographic Grid & Subtle Vignette */}
-            <div
-              className="absolute inset-0 opacity-25 pointer-events-none"
-              style={{
-                backgroundImage:
-                  'linear-gradient(to right, rgba(56, 189, 248, 0.14) 1px, transparent 1px), linear-gradient(to bottom, rgba(56, 189, 248, 0.14) 1px, transparent 1px)',
-                backgroundSize: '10% 12.5%',
-              }}
-            />
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_45%,rgba(2,4,10,0.82)_100%)] pointer-events-none" />
-
-            {/* Tactical SVG Layer: Continents, Conflict Halos & Supply Frontline Arcs */}
-            <svg
-              viewBox="0 0 100 100"
-              preserveAspectRatio="none"
-              className="absolute inset-0 w-full h-full pointer-events-none"
-            >
-              <defs>
-                {FRONTLINES_DATA.map((f) => {
-                  const meta = CATEGORY_META[f.category];
-                  return (
-                    <radialGradient key={`grad-${f.id}`} id={`zone-${f.id}`}>
-                      <stop offset="0%" stopColor={meta.hex} stopOpacity="0.34" />
-                      <stop offset="60%" stopColor={meta.hex} stopOpacity="0.08" />
-                      <stop offset="100%" stopColor={meta.hex} stopOpacity="0" />
-                    </radialGradient>
-                  );
-                })}
-              </defs>
-
-              {/* Continental Landmasses */}
-              {CONTINENT_SILHOUETTES.map((cont) => (
-                <path
-                  key={cont.id}
-                  d={cont.d}
-                  fill="rgba(15, 23, 42, 0.65)"
-                  stroke="rgba(245, 158, 11, 0.24)"
-                  strokeWidth="0.28"
-                />
-              ))}
-
-              {/* Conflict Zone Heat Halos */}
-              {visibleFrontlines.map((f) => {
-                const isSel = f.id === selectedFrontline.id;
-                return (
-                  <circle
-                    key={`halo-${f.id}`}
-                    cx={f.coords.x}
-                    cy={f.coords.y}
-                    r={isSel ? 12 : 7.5}
-                    fill={`url(#zone-${f.id})`}
-                  />
-                );
-              })}
-
-              {/* Connecting Frontline Vector Paths */}
-              {FRONTLINE_ARCS.map((arc) => {
-                const isConnected =
-                  arc.from === selectedFrontline.id || arc.to === selectedFrontline.id;
-                return (
-                  <path
-                    key={arc.id}
-                    d={arc.path}
-                    fill="none"
-                    stroke={isConnected ? arc.color : 'rgba(148, 163, 184, 0.22)'}
-                    strokeWidth={isConnected ? '0.45' : '0.24'}
-                    strokeDasharray={isConnected ? '1.4 0.9' : '1 1.4'}
-                    opacity={isConnected ? 0.85 : 0.45}
-                  />
-                );
-              })}
-            </svg>
-
-            {/* Continent Watermark Labels */}
-            {CONTINENT_SILHOUETTES.map((cont) => (
-              <span
-                key={`lbl-${cont.id}`}
-                style={{ left: `${cont.labelPos[0]}%`, top: `${cont.labelPos[1]}%` }}
-                className="absolute -translate-x-1/2 -translate-y-1/2 font-serif text-[9px] sm:text-[10px] tracking-[0.26em] text-gold-400/25 font-bold pointer-events-none uppercase"
-              >
-                {cont.name}
-              </span>
-            ))}
-
-            {/* Top-Left Map Telemetry Badge */}
-            <div className="absolute top-3.5 left-3.5 z-20 flex items-center gap-2 px-3 py-1.5 rounded-full bg-void-950/90 border border-gold-500/30 text-[10px] font-mono text-gray-300 backdrop-blur-md">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#00FF9D]" />
-              <span className="text-gold-400 font-bold tracking-wider">AETHERIA WAR RADAR</span>
-              <span className="hidden sm:inline text-gray-500">• {visibleFrontlines.length} Active</span>
+        {/* ===================================================================== */}
+        {/* TAB 1: REDESIGNED WAR RADAR + INTELLIGENCE BRIEFING PANEL              */}
+        {/* ===================================================================== */}
+        {activeTab === 'radar' && (
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+            <div className="lg:col-span-8">
+              <WarRadarMap
+                markers={radarMarkers}
+                selectedMarker={selectedMarker}
+                hoveredMarker={hoveredMarker}
+                onSelectMarker={(m) => setSelectedMarkerId(m.id)}
+                onHoverMarker={setHoveredMarker}
+                onStepMarker={handleStepMarker}
+                radarLayerMode={radarLayerMode}
+                setRadarLayerMode={setRadarLayerMode}
+                selectedContinentFilter={filterContinent}
+                isLowPerf={isLowPerf}
+                playHover={playHover}
+                playClick={playClick}
+              />
             </div>
 
-            {/* Top-Right Compact Tactical Legend */}
-            <div className="hidden sm:flex absolute top-3.5 right-3.5 z-20 items-center gap-3 px-3 py-1.5 rounded-full bg-void-950/90 border border-gray-800 text-[10px] font-mono text-gray-300 backdrop-blur-md">
-              <span className="flex items-center gap-1">
-                <span className="w-2 h-2 rounded-full bg-red-500" /> Siege
-              </span>
-              <span className="flex items-center gap-1">
-                <span className="w-2 h-2 rounded-full bg-amber-400" /> Aerial
-              </span>
-              <span className="flex items-center gap-1">
-                <span className="w-2 h-2 rounded-full bg-emerald-400" /> Naval
-              </span>
-              <span className="flex items-center gap-1">
-                <span className="w-2 h-2 rounded-full bg-purple-400" /> Covert
-              </span>
-            </div>
-
-            {/* Interactive Frontline Markers */}
-            {visibleFrontlines.map((front) => {
-              const meta = CATEGORY_META[front.category] || CATEGORY_META.siege;
-              const Icon = meta.icon;
-              const isSelected = selectedFrontline.id === front.id;
-              const isHovered = hoveredId === front.id;
-
-              return (
-                <button
-                  key={front.id}
-                  type="button"
-                  onMouseEnter={() => {
-                    playHover();
-                    setHoveredId(front.id);
-                  }}
-                  onMouseLeave={() => setHoveredId(null)}
-                  onClick={() => handleSelectFrontline(front)}
-                  aria-pressed={isSelected}
-                  aria-label={`${front.region} (${front.category}) frontline marker`}
-                  style={{
-                    left: `${front.coords.x}%`,
-                    top: `${front.coords.y}%`,
-                  }}
-                  className={`absolute -translate-x-1/2 -translate-y-1/2 group cursor-pointer focus-visible:outline-none ${
-                    isSelected ? 'z-30' : isHovered ? 'z-20' : 'z-10'
-                  }`}
-                >
-                  <div className="relative flex items-center justify-center">
-                    {/* Pulse Ring on Active/Selected Marker */}
-                    {isSelected && !isLowPerf && (
-                      <span
-                        className="absolute w-11 h-11 rounded-full animate-ping opacity-35"
-                        style={{ backgroundColor: meta.hex }}
-                      />
-                    )}
-
-                    {/* Tactical Reticle Ring */}
-                    <span
-                      className={`absolute w-9 h-9 rounded-full border transition-all duration-300 ${
-                        isSelected
-                          ? 'scale-105 opacity-95'
-                          : 'scale-75 opacity-0 group-hover:scale-100 group-hover:opacity-65'
-                      }`}
-                      style={{ borderColor: meta.hex }}
-                    />
-
-                    {/* Category Marker Node */}
-                    <div
-                      className={`w-7 h-7 rounded-full flex items-center justify-center border-2 transition-all duration-200 ${
-                        isSelected
-                          ? 'scale-[1.15] border-white'
-                          : 'bg-void-950/95 group-hover:scale-110'
-                      }`}
-                      style={{
-                        borderColor: isSelected ? '#FFFFFF' : meta.hex,
-                        backgroundColor: isSelected ? meta.hex : 'rgba(6, 9, 17, 0.92)',
-                        boxShadow: isSelected || isHovered ? meta.glowShadow : '0 4px 12px rgba(0,0,0,0.8)',
-                      }}
+            {/* Right Briefing Card */}
+            <div className="lg:col-span-4 flex flex-col">
+              <div className="flex-1 rounded-2xl bg-void-900 border border-red-500/30 p-5 flex flex-col justify-between space-y-4">
+                {selectedMarker ? (
+                  <AnimatePresence mode="wait">
+                    <motion.div
+                      key={selectedMarker.id}
+                      initial={isLowPerf ? false : { opacity: 0, y: 8 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={isLowPerf ? undefined : { opacity: 0, y: -6 }}
+                      transition={{ duration: 0.2 }}
+                      className="space-y-3.5"
                     >
-                      <Icon
-                        className={`w-3.5 h-3.5 ${
-                          isSelected ? 'text-void-950' : 'text-white'
-                        }`}
-                      />
-                    </div>
-                  </div>
-
-                  {/* Marker Region Label Pill */}
-                  <div
-                    className={`mt-1.5 px-2 py-0.5 rounded-md border text-[9.5px] sm:text-[10px] font-mono font-semibold whitespace-nowrap transition-all duration-200 shadow-lg ${
-                      isSelected
-                        ? 'bg-void-950 text-gold-400 border-gold-400/80'
-                        : 'bg-void-950/90 text-gray-300 border-gray-800 group-hover:border-gold-500/50 group-hover:text-white'
-                    }`}
-                  >
-                    <span className="text-gray-500 mr-1 hidden md:inline">{front.code}</span>
-                    <span>{front.region}</span>
-                  </div>
-                </button>
-              );
-            })}
-
-            {/* Bottom-Left Combat Alert Status */}
-            <div className="absolute bottom-3.5 left-3.5 z-20 flex items-center gap-2 bg-void-950/92 px-3 py-1.5 rounded-full border border-red-500/35 text-[10px] font-mono text-red-400 backdrop-blur-md">
-              <AlertTriangle className="w-3.5 h-3.5 text-red-400 shrink-0" />
-              <span>HIGH INTENSITY COMBAT ZONE</span>
-            </div>
-
-            {/* Bottom-Right Quick Theater Navigation */}
-            <div className="absolute bottom-3.5 right-3.5 z-20 flex items-center gap-1.5 bg-void-950/92 px-2 py-1 rounded-full border border-gray-800 backdrop-blur-md">
-              <button
-                type="button"
-                onClick={() => handleStep(-1)}
-                aria-label="Previous Frontline"
-                className="p-1 rounded-full text-gray-400 hover:text-gold-400 hover:bg-void-900 transition-colors cursor-pointer"
-              >
-                <ChevronLeft className="w-3.5 h-3.5" />
-              </button>
-              <span className="text-[10px] font-mono text-gold-400 font-bold px-1">
-                {selectedIndex + 1}/{FRONTLINES_DATA.length}
-              </span>
-              <button
-                type="button"
-                onClick={() => handleStep(1)}
-                aria-label="Next Frontline"
-                className="p-1 rounded-full text-gray-400 hover:text-gold-400 hover:bg-void-900 transition-colors cursor-pointer"
-              >
-                <ChevronRight className="w-3.5 h-3.5" />
-              </button>
-            </div>
-          </div>
-
-          {/* RIGHT: Structured Live Military Intelligence Briefing */}
-          <div className="lg:col-span-4 flex flex-col">
-            <div className="flex-1 rounded-2xl bg-void-900/95 border border-red-500/30 shadow-[0_18px_45px_rgba(0,0,0,0.75)] relative overflow-hidden flex flex-col justify-between p-5 sm:p-6">
-              {/* Top Crimson-to-Gold Accent Hairline */}
-              <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-red-500/80 via-gold-400 to-emerald-400/60" />
-
-              <AnimatePresence mode="wait">
-                <motion.div
-                  key={selectedFrontline.id}
-                  initial={isLowPerf ? false : { opacity: 0, y: 8 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={isLowPerf ? undefined : { opacity: 0, y: -6 }}
-                  transition={{ duration: 0.2 }}
-                  className="space-y-4"
-                >
-                  {/* 1. Briefing Header & Threat Status */}
-                  <div className="flex items-center justify-between gap-2 pb-3 border-b border-gray-800/80">
-                    <div className="flex items-center gap-2 text-[10.5px] font-mono text-red-400 uppercase tracking-[0.18em] font-bold">
-                      <ShieldAlert className="w-3.5 h-3.5 text-red-400" />
-                      <span>Live Intel Briefing</span>
-                    </div>
-                    <div className="flex items-center gap-1.5">
-                      <span className="text-[10px] font-mono text-gray-400 px-2 py-0.5 rounded bg-void-950 border border-gray-800">
-                        {selectedFrontline.code}
-                      </span>
-                      <span className="text-[9.5px] font-mono font-bold px-2 py-0.5 rounded bg-red-500/15 text-red-400 border border-red-500/35">
-                        {selectedFrontline.intensity}
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* 2. Battle Name, Theater Location & Conflict Type */}
-                  <div>
-                    <div className="flex items-center gap-1.5 text-[11px] font-mono text-emerald-400 mb-1">
-                      <MapPin className="w-3 h-3 shrink-0" />
-                      <span>{selectedFrontline.theater}</span>
-                    </div>
-                    <h3 className="font-serif text-xl sm:text-2xl font-extrabold text-white leading-snug">
-                      {selectedFrontline.region}
-                    </h3>
-
-                    <div className="mt-2.5 flex items-center gap-2">
-                      <span
-                        className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold border ${selectedMeta.badgeClass}`}
-                      >
-                        <SelectedIcon className="w-3 h-3" />
-                        <span>{selectedFrontline.type}</span>
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* 3. Separated Intelligence Blocks */}
-                  <div className="space-y-2.5 font-sans text-xs pt-1">
-                    {/* Belligerents */}
-                    <div className="p-3 rounded-xl bg-void-950/90 border border-gray-800">
-                      <div className="flex items-center gap-1.5 font-mono text-gray-400 uppercase text-[9.5px] tracking-wider mb-1">
-                        <Users className="w-3 h-3 text-gold-400" />
-                        <span>Belligerents</span>
-                      </div>
-                      {belligerentParts[1] ? (
-                        <div className="flex flex-col gap-0.5">
-                          <span className="text-white font-semibold">{belligerentParts[0]}</span>
-                          <span className="text-[10px] font-mono text-red-400 uppercase tracking-widest">
-                            vs
-                          </span>
-                          <span className="text-gray-200 font-semibold">{belligerentParts[1]}</span>
-                        </div>
-                      ) : (
-                        <span className="text-gray-200 font-semibold">
-                          {selectedFrontline.belligerents}
+                      <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-gray-800">
+                        <span className="text-[10px] font-mono uppercase font-bold text-red-400 flex items-center gap-1.5">
+                          <ShieldAlert className="w-3.5 h-3.5" />
+                          {selectedMarker.isActive ? 'Live Combat Briefing' : 'Historical Engagement'}
                         </span>
-                      )}
-                    </div>
+                        <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-void-950 border border-gray-800 text-gold-300 font-bold">
+                          {selectedMarker.code || selectedMarker.date}
+                        </span>
+                      </div>
 
-                    {/* Estimated Casualties (Crimson Highlight) */}
-                    <div className="p-3 rounded-xl bg-void-950/90 border border-red-500/25 border-l-2 border-l-red-500">
-                      <div className="flex items-center gap-1.5 font-mono text-red-400/90 uppercase text-[9.5px] tracking-wider mb-1">
-                        <Skull className="w-3 h-3 text-red-400" />
-                        <span>Estimated Casualties</span>
+                      <div>
+                        <span className="text-[11px] font-mono text-emerald-400 flex items-center gap-1">
+                          <MapPin className="w-3 h-3 shrink-0" />
+                          {getContinentName(selectedMarker.continentId)} • {selectedMarker.subtitle}
+                        </span>
+                        <h2 className="font-serif text-xl font-extrabold text-white mt-0.5 leading-snug">
+                          {selectedMarker.title}
+                        </h2>
+                        <div className="flex flex-wrap items-center gap-2 mt-2">
+                          <span className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg text-[10.5px] font-mono font-bold border ${selectedMeta.badgeClass}`}>
+                            <SelectedIcon className="w-3 h-3" /> {selectedMarker.typeLabel}
+                          </span>
+                          <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-void-950 border border-gray-800 text-gray-300">
+                            {selectedMarker.date}
+                          </span>
+                        </div>
                       </div>
-                      <span className="text-red-400 font-bold text-[12.5px]">
-                        {selectedFrontline.casualtyEstimate}
-                      </span>
-                    </div>
 
-                    {/* Strategic Importance (Gold Highlight) */}
-                    <div className="p-3 rounded-xl bg-void-950/90 border border-gold-500/25 border-l-2 border-l-gold-500">
-                      <div className="flex items-center gap-1.5 font-mono text-gold-400 uppercase text-[9.5px] tracking-wider mb-1">
-                        <Target className="w-3 h-3 text-gold-400" />
-                        <span>Strategic Importance</span>
-                      </div>
-                      <span className="text-gold-400 font-semibold leading-relaxed block">
-                        {selectedFrontline.strategicImportance}
-                      </span>
-                    </div>
+                      <div className="space-y-2 text-xs">
+                        <div className="p-3 rounded-xl bg-void-950 border border-gray-800">
+                          <span className="text-[9.5px] font-mono uppercase text-gray-500 block mb-0.5">Belligerents</span>
+                          <p className="text-gray-200 font-semibold">{selectedMarker.belligerents}</p>
+                        </div>
+                        <div className="p-3 rounded-xl bg-void-950 border border-red-500/25 border-l-2 border-l-red-500">
+                          <span className="text-[9.5px] font-mono uppercase text-red-400 block mb-0.5">Casualties / Impact</span>
+                          <p className="text-red-300 font-semibold">{selectedMarker.casualties}</p>
+                        </div>
+                        <div className="p-3 rounded-xl bg-void-950 border border-gold-500/25 border-l-2 border-l-gold-500">
+                          <span className="text-[9.5px] font-mono uppercase text-gold-400 block mb-0.5">Tactical Summary</span>
+                          <p className="text-gray-300 leading-relaxed">{selectedMarker.importance}</p>
+                        </div>
 
-                    {/* Linked Kingdoms, Commanders & Runes */}
-                    <div className="p-3 rounded-xl bg-void-950/90 border border-gray-800 space-y-2">
-                      <div className="flex flex-wrap gap-1">
-                        {(selectedFrontline.commanderIds || []).slice(0, 3).map((cid) => {
-                          const cmd = getLeaderById(cid);
-                          if (!cmd) return null;
-                          return (
-                            <Link
-                              key={cid}
-                              to={`/supremes/${cid}`}
-                              className="px-2 py-0.5 rounded bg-void-900 border border-gray-800 hover:border-gold-500/40 text-[10px] font-mono text-gold-300"
-                            >
-                              {cmd.name.replace(/^(High King|High-King|Margrave|Shadow Sovereign|Ranger General|Prince|Arch-Marshal|Emperor|Arch-Druidess|Grand Admiral)\s+/i, '')} (Lv {cmd.powerLevel})
-                            </Link>
-                          );
-                        })}
+                        <div className="flex flex-wrap gap-1 pt-1">
+                          {selectedMarker.commanderIds.slice(0, 3).map((cid) => {
+                            const c = getLeaderById(cid);
+                            return c ? (
+                              <Link key={cid} to={`/supremes/${cid}`} className="px-2 py-0.5 rounded bg-void-950 border border-gray-800 hover:border-gold-400 text-[10px] font-mono text-gold-300">
+                                {c.name.split(',')[0]} (Lv {c.powerLevel})
+                              </Link>
+                            ) : null;
+                          })}
+                          {selectedMarker.kingdomIds.slice(0, 3).map((kid) => {
+                            const k = getKingdomById(kid);
+                            return k ? (
+                              <Link key={kid} to={`/kingdoms/${kid}`} className="px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/30 text-[10px] font-mono text-emerald-300">
+                                {k.capital.split(',')[0]}
+                              </Link>
+                            ) : null;
+                          })}
+                          {selectedMarker.runeIds.slice(0, 2).map((rid) => {
+                            const r = getRuneById(rid);
+                            return r ? (
+                              <Link key={rid} to="/runes" className="px-2 py-0.5 rounded bg-purple-500/10 border border-purple-500/30 text-[10px] font-mono text-purple-300">
+                                {r.glyph} {r.name}
+                              </Link>
+                            ) : null;
+                          })}
+                        </div>
                       </div>
-                      <div className="flex flex-wrap gap-1">
-                        {(selectedFrontline.belligerentKingdomIds || []).slice(0, 4).map((kid) => {
-                          const k = getKingdomById(kid);
-                          if (!k) return null;
-                          return (
-                            <Link
-                              key={kid}
-                              to={`/kingdoms/${kid}`}
-                              className="px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/30 text-[10px] font-mono text-emerald-300 hover:bg-emerald-500/20"
-                            >
-                              {k.capital.split(',')[0]}
-                            </Link>
-                          );
-                        })}
-                        {(selectedFrontline.runeIds || []).map((rid) => {
-                          const r = getRuneById(rid);
-                          if (!r) return null;
-                          return (
-                            <Link
-                              key={rid}
-                              to="/runes"
-                              className="px-2 py-0.5 rounded bg-void-900 border border-purple-500/30 text-[10px] font-mono text-purple-300"
-                            >
-                              {r.glyph} {r.name}
-                            </Link>
-                          );
-                        })}
-                      </div>
-                    </div>
+                    </motion.div>
+                  </AnimatePresence>
+                ) : (
+                  <div className="text-xs font-mono text-gray-400 p-4 text-center">
+                    No engagements match your current Radar filters.
                   </div>
-                </motion.div>
-              </AnimatePresence>
+                )}
 
-              {/* 4. Quick Frontline Sector Selector Footer */}
-              <div className="mt-4 pt-3 border-t border-gray-800/80">
-                <span className="text-[9.5px] font-mono uppercase tracking-wider text-gray-400 block mb-2">
-                  Select Theater Sector
-                </span>
-                <div className="grid grid-cols-5 gap-1.5">
-                  {FRONTLINES_DATA.map((front, idx) => {
-                    const active = front.id === selectedFrontline.id;
-                    const meta = CATEGORY_META[front.category];
-                    return (
-                      <button
-                        key={front.id}
-                        type="button"
-                        onClick={() => handleSelectFrontline(front)}
-                        title={front.region}
-                        className={`py-1.5 rounded-lg text-[10px] font-mono font-bold border transition-all cursor-pointer ${
-                          active
-                            ? 'bg-gold-500 text-void-950 border-gold-400 shadow-sm'
-                            : 'bg-void-950 text-gray-400 border-gray-800 hover:border-gray-600 hover:text-white'
-                        }`}
-                      >
-                        <span
-                          className="inline-block w-1.5 h-1.5 rounded-full mr-1 align-middle"
-                          style={{ backgroundColor: active ? '#030407' : meta.hex }}
-                        />
-                        0{idx + 1}
-                      </button>
-                    );
-                  })}
-                </div>
+                {selectedMarker?.warId && (
+                  <button
+                    type="button"
+                    onClick={() => openWarModal(selectedMarker.warId)}
+                    className="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-gold-500 to-amber-600 text-void-950 font-serif font-bold text-xs uppercase tracking-wider cursor-pointer shadow-lg hover:brightness-110 transition-all"
+                  >
+                    Open Full War Dossier →
+                  </button>
+                )}
               </div>
             </div>
           </div>
-        </div>
+        )}
 
-        {/* Canonical Historical & Active Wars Ledger Across All 4 Eras */}
-        <div className="mt-12 pt-10 border-t border-gray-900">
-          <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
-            <div>
-              <span className="text-[11px] font-mono text-gold-400 uppercase tracking-[0.25em] flex items-center gap-1.5 font-bold">
-                <History className="w-3.5 h-3.5" /> Synchronized Territorial War Registry
-              </span>
-              <h3 className="font-serif text-2xl sm:text-3xl font-extrabold text-white mt-1">
-                Major Canonical Wars &amp; Conflicts ({WARS_DATA.length} Recorded Across 4 Eras)
-              </h3>
+        {/* ===================================================================== */}
+        {/* TAB 2: ACTIVE WARS (1492 AE 5TH CONTINENTAL WAR & 7 FRONT SECTORS)     */}
+        {/* ===================================================================== */}
+        {activeTab === 'active' && (
+          <div className="space-y-6">
+            {WARS_DATA.filter((w) => w.isActive).map((activeWar) => (
+              <div key={activeWar.id} className="p-6 rounded-2xl bg-void-900 border border-red-500/45 space-y-4 shadow-xl">
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <span className="text-[11px] font-mono uppercase text-red-400 font-bold tracking-widest block">
+                      {activeWar.status} • {activeWar.startDate}
+                    </span>
+                    <h2 className="font-serif text-2xl sm:text-3xl font-black text-white">{activeWar.name}</h2>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => openWarModal(activeWar.id)}
+                    className="px-4 py-2 rounded-xl bg-gold-500 text-void-950 font-serif font-bold text-xs uppercase cursor-pointer"
+                  >
+                    Inspect Full Command Dossier →
+                  </button>
+                </div>
+                <p className="text-sm text-gray-300 font-sans leading-relaxed">{activeWar.causeAndBackground} {activeWar.majorConsequences}</p>
+              </div>
+            ))}
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              {FRONTLINES_DATA.map((front) => {
+                const meta = WARFARE_DOMAIN_META[front.category] || WARFARE_DOMAIN_META.siege;
+                const Icon = DOMAIN_ICONS[front.category] || Swords;
+                return (
+                  <div key={front.id} className="p-5 rounded-2xl bg-void-900 border border-gray-800 space-y-3 flex flex-col justify-between">
+                    <div className="space-y-2">
+                      <div className="flex items-center justify-between text-[10px] font-mono">
+                        <span className="text-gold-400 font-bold">{front.code} • {getContinentName(front.continentId)}</span>
+                        <span className={`px-2 py-0.5 rounded border font-bold ${meta.badgeClass}`}>
+                          <Icon className="w-3 h-3 inline mr-1" />{meta.label}
+                        </span>
+                      </div>
+                      <h3 className="font-serif font-bold text-lg text-white">{front.region}</h3>
+                      <p className="text-xs text-gray-300 font-sans">{front.belligerents}</p>
+                      <p className="text-[11px] text-red-300 font-mono">Casualties: {front.casualtyEstimate}</p>
+                      <p className="text-xs text-gray-400 font-sans">{front.strategicImportance}</p>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => handleLocateBattleOnRadar(front.id)}
+                      className="text-left text-xs font-mono text-emerald-400 hover:underline cursor-pointer pt-2 border-t border-gray-800"
+                    >
+                      Pinpoint on War Radar →
+                    </button>
+                  </div>
+                );
+              })}
             </div>
-            <Link
-              to="/timeline"
-              className="px-4 py-2 rounded-xl bg-void-900 border border-gold-500/35 text-xs font-mono text-gold-400 hover:bg-gold-500/10"
-            >
-              Inspect Era Chronology →
-            </Link>
           </div>
+        )}
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {WARS_DATA.map((war) => {
-              const era = ERAS_DATA.find((e) => e.id === war.eraId);
-              return (
-                <div
-                  key={war.id}
-                  className={`p-5 rounded-2xl border flex flex-col justify-between space-y-4 ${
-                    war.isActive
-                      ? 'bg-void-900/95 border-red-500/45 shadow-[0_0_25px_rgba(239,68,68,0.12)]'
-                      : 'bg-void-900/60 border-gray-800'
-                  }`}
-                >
-                  <div className="space-y-2.5">
-                    <div className="flex flex-wrap items-center justify-between gap-1.5 text-[10px] font-mono">
-                      <span className="px-2 py-0.5 rounded bg-void-950 border border-gray-800 text-gold-400 font-bold">
-                        {era ? `${era.roman}: ${war.startDate} – ${war.endDate}` : war.startDate}
-                      </span>
-                      <span
-                        className={`px-2 py-0.5 rounded border font-bold ${
-                          war.isActive
-                            ? 'bg-red-500/15 text-red-300 border-red-500/40'
-                            : war.verificationStatus === 'Prophetic'
-                            ? 'bg-purple-500/15 text-purple-300 border-purple-500/40'
-                            : 'bg-emerald-500/10 text-emerald-300 border-emerald-500/30'
-                        }`}
-                      >
-                        {war.status}
-                      </span>
+        {/* ===================================================================== */}
+        {/* TAB 3: HISTORICAL WARS ARCHIVE (CHRONOLOGICAL ALL 17 WARS & FILTERS)  */}
+        {/* ===================================================================== */}
+        {activeTab === 'historical' && (
+          <div className="space-y-4">
+            <div className="text-xs font-mono text-gray-400">
+              Showing <strong className="text-gold-400">{filteredWars.length}</strong> of {WARS_DATA.length} Canonical Wars (Chronological Order)
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+              {filteredWars.map((war) => {
+                const era = ERAS_DATA.find((e) => e.id === war.eraId);
+                return (
+                  <div
+                    key={war.id}
+                    className={`p-5 rounded-2xl border flex flex-col justify-between space-y-4 ${
+                      war.isActive
+                        ? 'bg-void-900 border-red-500/45 shadow-[0_0_25px_rgba(239,68,68,0.12)]'
+                        : 'bg-void-900/70 border-gray-800 hover:border-gold-500/40 transition-colors'
+                    }`}
+                  >
+                    <div className="space-y-2.5">
+                      <div className="flex flex-wrap items-center justify-between gap-1.5 text-[10px] font-mono">
+                        <span className="px-2 py-0.5 rounded bg-void-950 border border-gray-800 text-gold-400 font-bold">
+                          {era ? `${era.roman}: ${war.startDate} – ${war.endDate}` : war.startDate}
+                        </span>
+                        <span
+                          className={`px-2 py-0.5 rounded border font-bold ${
+                            war.isActive
+                              ? 'bg-red-500/15 text-red-300 border-red-500/40'
+                              : war.verificationStatus === 'Prophetic'
+                              ? 'bg-purple-500/15 text-purple-300 border-purple-500/40'
+                              : 'bg-emerald-500/10 text-emerald-300 border-emerald-500/30'
+                          }`}
+                        >
+                          {war.outcomeCategory}
+                        </span>
+                      </div>
+
+                      <h3 className="font-serif font-black text-lg text-white leading-snug">{war.name}</h3>
+                      <p className="text-[11px] font-mono text-emerald-400">{war.conflictType}</p>
+                      <p className="text-xs text-gray-300 font-sans leading-relaxed line-clamp-3">{war.causeAndBackground}</p>
+
+                      <div className="flex flex-wrap gap-1">
+                        {(war.categories || []).slice(0, 3).map((cat) => (
+                          <span key={cat} className="text-[9.5px] font-mono px-1.5 py-0.5 rounded bg-void-950 border border-gray-800 text-gray-300">
+                            {cat}
+                          </span>
+                        ))}
+                      </div>
                     </div>
 
-                    <h4 className="font-serif font-black text-lg text-white leading-snug">{war.name}</h4>
-                    <p className="text-[11px] font-mono text-emerald-400">{war.conflictType}</p>
-                    <p className="text-xs text-gray-300 font-sans leading-relaxed">{war.majorConsequences}</p>
-
-                    <div className="p-2.5 rounded-xl bg-void-950/90 border border-gray-800 text-[11px] space-y-1">
-                      <div>
-                        <span className="font-mono text-gray-500 uppercase text-[9.5px]">Territorial Impact: </span>
-                        <span className="text-gray-200">{war.territorialChanges}</span>
-                      </div>
-                      <div>
-                        <span className="font-mono text-red-400 uppercase text-[9.5px]">Losses: </span>
-                        <span className="text-red-300">{war.casualtyEstimate}</span>
-                      </div>
-                      <div>
-                        <span className="font-mono text-gold-400 uppercase text-[9.5px]">Outcome: </span>
-                        <span className="text-gold-300 font-semibold">{war.outcome}</span>
-                      </div>
+                    <div className="pt-3 border-t border-gray-800 flex items-center justify-between gap-2 text-xs">
+                      <span className="text-[10px] font-mono text-gray-400 truncate">{war.duration}</span>
+                      <button
+                        type="button"
+                        onClick={() => openWarModal(war.id)}
+                        className="px-3 py-1.5 rounded-lg bg-gold-500/15 border border-gold-500/40 text-gold-300 font-mono font-bold hover:bg-gold-500 hover:text-void-950 transition-colors cursor-pointer shrink-0"
+                      >
+                        Full War Profile →
+                      </button>
                     </div>
                   </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
 
-                  <div className="pt-3 border-t border-gray-800/80 space-y-2">
-                    <div className="flex flex-wrap gap-1">
-                      {war.commanderIds.slice(0, 4).map((cid) => {
-                        const cmd = getLeaderById(cid);
-                        if (!cmd) return null;
-                        return (
-                          <Link
-                            key={cid}
-                            to={`/supremes/${cid}`}
-                            className="text-[10px] font-mono px-2 py-0.5 rounded bg-void-950 border border-gray-800 text-gold-300 hover:border-gold-500/40"
-                          >
-                            {cmd.name.split(' ').slice(0, 2).join(' ')}
-                          </Link>
-                        );
-                      })}
+        {/* ===================================================================== */}
+        {/* TAB 4: BATTLE ARCHIVES (28 ACTIVE + HISTORICAL NAMED BATTLES)         */}
+        {/* ===================================================================== */}
+        {activeTab === 'battles' && (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {filteredBattles.map((bat) => {
+              const parentWar = getWarById(bat.warId);
+              const meta = WARFARE_DOMAIN_META[bat.category] || WARFARE_DOMAIN_META.siege;
+              return (
+                <div key={bat.id} className="p-5 rounded-2xl bg-void-900 border border-gray-800 space-y-3 flex flex-col justify-between">
+                  <div className="space-y-2">
+                    <div className="flex items-center justify-between gap-2 text-[10px] font-mono">
+                      <span className={bat.isActive ? 'text-red-400 font-bold' : 'text-gold-400 font-bold'}>
+                        {bat.date}
+                      </span>
+                      <span className={`px-2 py-0.5 rounded border font-bold ${meta.badgeClass}`}>
+                        {meta.label}
+                      </span>
                     </div>
-                    <div className="flex flex-wrap gap-1">
-                      {war.participatingKingdomIds.slice(0, 4).map((kid) => {
-                        const k = getKingdomById(kid);
-                        if (!k) return null;
-                        return (
-                          <Link
-                            key={kid}
-                            to={`/kingdoms/${kid}`}
-                            className="text-[9.5px] font-mono px-1.5 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/30 text-emerald-300"
-                          >
-                            {k.capital.split(',')[0]}
-                          </Link>
-                        );
-                      })}
-                      {war.continentIds.map((contId) => (
-                        <span key={contId} className="text-[9.5px] font-mono text-gray-500 px-1">
-                          {getContinentName(contId)}
-                        </span>
-                      ))}
-                    </div>
+                    <h3 className="font-serif font-bold text-base text-white">{bat.title}</h3>
+                    <p className="text-[11px] font-mono text-emerald-400">{getContinentName(bat.continentId)} • {parentWar?.name}</p>
+                    <p className="text-xs text-gray-300 font-sans">{bat.summary}</p>
+                    <p className="text-[11px] text-gray-400 font-sans">
+                      <strong>Outcome:</strong> {bat.outcome}
+                    </p>
+                  </div>
+                  <div className="flex items-center justify-between gap-2 pt-2 border-t border-gray-800 text-[11px] font-mono">
+                    <button
+                      type="button"
+                      onClick={() => handleLocateBattleOnRadar(bat.id)}
+                      className="text-emerald-400 hover:underline cursor-pointer"
+                    >
+                      Locate on Radar →
+                    </button>
+                    {parentWar && (
+                      <button
+                        type="button"
+                        onClick={() => openWarModal(parentWar.id)}
+                        className="text-gold-400 hover:underline cursor-pointer"
+                      >
+                        War Record
+                      </button>
+                    )}
                   </div>
                 </div>
               );
             })}
           </div>
-        </div>
+        )}
+
+        {/* ===================================================================== */}
+        {/* TAB 5: MILITARY COMMANDERS & SUPREME CHAMPIONS REGISTRY               */}
+        {/* ===================================================================== */}
+        {activeTab === 'commanders' && (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {warCommanders.map(({ leader, wars }) => (
+              <div key={leader.id} className="p-5 rounded-2xl bg-void-900 border border-gray-800 space-y-3 flex flex-col justify-between">
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between text-[10px] font-mono">
+                    <span className="text-gold-400 font-bold">Lv {leader.powerLevel} / 999</span>
+                    <span className="px-2 py-0.5 rounded bg-void-950 border border-gray-800 text-emerald-300">{leader.existenceStatus}</span>
+                  </div>
+                  <h3 className="font-serif font-bold text-lg text-white">{leader.name}</h3>
+                  <p className="text-[11px] font-mono text-gray-400">{leader.title} • {getContinentName(leader.continentId)}</p>
+                  <div className="space-y-1 pt-1">
+                    <span className="text-[10px] font-mono uppercase text-gray-500 block">Recorded Campaigns ({wars.length})</span>
+                    {wars.map((w) => (
+                      <button
+                        key={w.id}
+                        type="button"
+                        onClick={() => openWarModal(w.id)}
+                        className="block text-left text-[11px] font-sans text-gold-300 hover:underline cursor-pointer"
+                      >
+                        • {w.name} ({w.startDate})
+                      </button>
+                    ))}
+                  </div>
+                </div>
+                <Link
+                  to={`/supremes/${leader.id}`}
+                  onClick={playClick}
+                  className="text-xs font-mono text-emerald-400 hover:underline pt-2 border-t border-gray-800 block"
+                >
+                  Open Character Dossier →
+                </Link>
+              </div>
+            ))}
+          </div>
+        )}
+
+        {/* ===================================================================== */}
+        {/* TAB 6: TREATIES, SETTLEMENTS & HISTORICAL CONSEQUENCES LEDGER         */}
+        {/* ===================================================================== */}
+        {activeTab === 'treaties' && (
+          <div className="space-y-3">
+            {filteredWars.map((war) => {
+              const era = ERAS_DATA.find((e) => e.id === war.eraId);
+              return (
+                <div key={war.id} className="p-5 rounded-2xl bg-void-900 border border-gray-800 grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+                  <div className="lg:col-span-4 space-y-1">
+                    <span className="text-[10px] font-mono text-gold-400 font-bold">
+                      {era?.roman} • {war.startDate} – {war.endDate}
+                    </span>
+                    <h3 className="font-serif font-bold text-base text-white">{war.name}</h3>
+                    <p className="text-[11px] font-mono text-emerald-400">{war.outcome}</p>
+                  </div>
+                  <div className="lg:col-span-6 space-y-1 text-xs font-sans">
+                    <p className="text-gray-200">
+                      <strong className="text-sky-400 font-mono text-[10px] uppercase mr-1">Treaty / Settlement:</strong>
+                      {war.treatyOrResolution}
+                    </p>
+                    <p className="text-gray-400">
+                      <strong className="text-amber-400 font-mono text-[10px] uppercase mr-1">Consequences:</strong>
+                      {war.majorConsequences}
+                    </p>
+                  </div>
+                  <div className="lg:col-span-2 flex lg:justify-end">
+                    <button
+                      type="button"
+                      onClick={() => openWarModal(war.id)}
+                      className="px-3 py-2 rounded-xl bg-void-950 border border-gold-500/40 text-xs font-mono text-gold-300 hover:bg-gold-500 hover:text-void-950 cursor-pointer transition-colors"
+                    >
+                      Full Record →
+                    </button>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
       </div>
+
+      {/* Expandable Individual War Profile Modal */}
+      {activeWarModalId && (
+        <WarDossierModal
+          warId={activeWarModalId}
+          onClose={closeWarModal}
+          onLocateBattleOnRadar={handleLocateBattleOnRadar}
+        />
+      )}
     </section>
   );
 }

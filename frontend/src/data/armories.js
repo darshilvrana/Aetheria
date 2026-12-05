@@ -32,7 +32,7 @@ export const ARMORIES_DATA = [
     keeperLeaderId: 'ldr-sol-1',
     primaryRuneIds: ['lux-celestia', 'terra-monolith'],
     notableWarIds: ['war-three-thrones', 'war-aegis-flashpoints', 'war-5th-continental'],
-    signatureArtifactIds: ['art-ldr-ldr-sol-1', 'art-emp-sol-dawn-scepter', 'art-ldr-ldr-sol-2'],
+    signatureArtifactIds: ['art-ldr-ldr-sol-1', 'art-ldr-ldr-sol-3', 'art-ldr-ldr-sol-2'],
   },
   {
     id: 'arm-sol-veritas',
@@ -438,7 +438,7 @@ export const ARMORIES_DATA = [
     keeperLeaderId: 'tr-aeth-1',
     primaryRuneIds: ['lux-celestia', 'umbra-abyss', 'ignis-prime', 'cryo-frostfang'],
     notableWarIds: ['war-primordial-elemental'],
-    signatureArtifactIds: ['art-prim-zero-horizon-seal', 'art-ldr-hid-3', 'art-ldr-tr-aeth-1'],
+    signatureArtifactIds: ['art-prim-zero-horizon-seal', 'art-ldr-hid-3', 'art-prim-ch1-zero-tablet'],
   },
   {
     id: 'arm-prim-sunken-arc',
@@ -467,7 +467,7 @@ export const ARMORIES_DATA = [
     keeperLeaderId: null,
     primaryRuneIds: ['cryo-frostfang', 'umbra-abyss', 'lux-celestia'],
     notableWarIds: ['war-primordial-elemental', 'war-three-thrones', 'war-aegis-flashpoints', 'war-5th-continental'],
-    signatureArtifactIds: ['art-emp-sunken-arc-anchor', 'art-sov-coral-trident'],
+    signatureArtifactIds: ['art-ldr-tr-sol-11', 'art-ldr-tr-kael-1'],
   },
 ];
 
