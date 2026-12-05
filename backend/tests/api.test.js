@@ -57,24 +57,28 @@ test.after(async () => {
   if (pg) await pg.close();
 });
 
-test('Health check & seeded 50 chapters + 12 arcs metadata list without prose bloat', async () => {
+test('Health check & seeded 110 chapters + 12 arcs metadata list without prose bloat', async () => {
   const health = await reqJson('GET', '/api/health');
   assert.equal(health.status, 200);
   assert.equal(health.data.ok, true);
 
   const overview = await reqJson('GET', '/api/novel/overview');
   assert.equal(overview.status, 200);
-  assert.equal(overview.data.stats.publishedChapters, 50);
-  assert.equal(overview.data.stats.totalWords, 221150);
+  assert.equal(overview.data.stats.publishedChapters, 110);
+  assert.equal(overview.data.stats.totalWords, 458788);
   assert.equal(overview.data.roadmap.length, 12);
   const arc2 = overview.data.roadmap.find((a) => a.id === 'arc-2');
-  assert.equal(arc2?.publishedCount, 5);
+  assert.equal(arc2?.publishedCount, 65);
 
   const list = await reqJson('GET', '/api/chapters?limit=15&page=1');
   assert.equal(list.status, 200);
   assert.equal(list.data.items.length, 15);
-  assert.equal(list.data.pagination.total, 50);
+  assert.equal(list.data.pagination.total, 110);
   assert.equal(list.data.items[0].content, undefined, 'List endpoint must NOT include full prose');
+
+  const fullList = await reqJson('GET', '/api/chapters?limit=200&page=1');
+  assert.equal(fullList.status, 200);
+  assert.equal(fullList.data.items.length, 110);
 
   const ch46 = await reqJson('GET', '/api/chapters/46');
   assert.equal(ch46.status, 200);
@@ -82,6 +86,13 @@ test('Health check & seeded 50 chapters + 12 arcs metadata list without prose bl
   assert.ok(ch46.data.chapter.wordCount >= 3000);
   assert.equal(ch46.data.prevChapter.id, 45);
   assert.equal(ch46.data.nextChapter.id, 47);
+
+  const ch110 = await reqJson('GET', '/api/chapters/110');
+  assert.equal(ch110.status, 200);
+  assert.equal(ch110.data.chapter.arcId, 'arc-2');
+  assert.equal(ch110.data.chapter.protagonistLevel, 20);
+  assert.equal(ch110.data.prevChapter.id, 109);
+  assert.equal(ch110.data.nextChapter, null);
 
   const ch1 = await reqJson('GET', '/api/chapters/1');
   assert.equal(ch1.status, 200);

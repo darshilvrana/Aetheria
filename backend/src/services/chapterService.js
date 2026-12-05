@@ -96,7 +96,7 @@ export function createChapterService(db) {
       const total = countRes.rows[0]?.total || 0;
       const totalWords = countRes.rows[0]?.total_words || 0;
 
-      const safeLimit = Math.min(100, Math.max(1, Number(limit) || 50));
+      const safeLimit = Math.min(500, Math.max(1, Number(limit) || 50));
       const safePage = Math.max(1, Number(page) || 1);
       const offset = (safePage - 1) * safeLimit;
 

@@ -10,7 +10,7 @@ export const NOVEL_CONTINUITY_LEDGER = {
   currentHistoricalEraId: 'rune',
   currentCanonicalYear: '1492 AE',
   protagonistId: 'tr-aeth-1',
-  currentProtagonistLevel: 7,
+  currentProtagonistLevel: 20,
   chronologyOrder: [
     {
       chapterId: 1,
@@ -329,6 +329,172 @@ export const NOVEL_CONTINUITY_LEDGER = {
       plotConsequences: [
         'Aero-Nadir port dispatchers log Zero’s Halo Aurelia-countersigned transit slip, seeding a trace toward Grand Admiral Tariq Al-Nadir’s coastal intelligence desk.',
         'Commander Caelus Stratos impounds a dark-running decoy barge off Reef Three as corsairs gather near Stormhaven squalls.'
+      ],
+    },
+    {
+      chapterId: 60,
+      arcId: 'arc-2',
+      displayLabel: 'Chapters 51–60 (Stormhaven Crossing & Strato-Haven Drydock)',
+      title: 'Chapters 51–60: Corsair Sirens, Strato-Haven Cisterns & Ascent to Hover-Spire',
+      dateAnchor: '1492 AE — Days 13–18',
+      location: 'Stormhaven Wind-Lanes -> Strato-Haven Guild Fleetland -> Hover-Spire Ring (k-nad-3 -> k-nad-5)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute (Alias: "Zero")',
+          location: 'Arriving on Hover-Spire Anti-Grav Principality outer rings aboard mail-dirigible Silver Plumb',
+          injuries: 'Clean conditioning; minor rope abrasions healed',
+          knowledgeAcquired: [
+            'Deflected Mile Twelve corsair grapples cleanly via deck roll leverage and unlocked Level 8 Trained Mortal in storm rain.',
+            'Located smuggler ship Broken Gull sailing under forged Veritas/Zarathune papers in Strato-Haven Drydock Three.',
+            'Extracted Broken Gull’s coded brass dispatch cylinder naming contraband drops through Hover-Spire and Altair.',
+            'Rescued Pip from a four-man press-gang in Soot-Gate Alley cleanly and locked Level 9 Trained Mortal.'
+          ],
+          powerState: 'Lv 9 Trained Mortal • Strato-Haven foundry commendation & coded cylinder carried to Hover-Spire',
+        },
+      ],
+      plotConsequences: [
+        'Gale-Marrow enters three-week bronze keel-sheathing drydock in Strato-Haven under Captain Tessa Vance-Rye.',
+        'Zero travels upward to Hover-Spire Anti-Grav Principality to examine Grand Scholar Vane’s 500 BCE circuit patents.'
+      ],
+    },
+    {
+      chapterId: 70,
+      arcId: 'arc-2',
+      displayLabel: 'Chapters 61–70 (Hover-Spire Archives & Vault Four Surge)',
+      title: 'Chapters 61–70: Vane’s Four-Degree Choke, Serpent’s Ring Cores & Runaway Flywheel',
+      dateAnchor: '1492 AE — Days 19–25',
+      location: 'Hover-Spire Anti-Grav Principality -> East-South Freighter Kestrel Barge (k-nad-5 -> k-nad-2)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute (Alias: "Zero")',
+          location: 'Gliding south across Azure Great Basin toward Altair Floating Citadel Realm',
+          injuries: 'Palm brake-strap blisters dressed neatly with Old Bram’s green willow-salve',
+          knowledgeAcquired: [
+            'Proved Grand Scholar Vane deliberately skewed commercial copper return geometry by 4.5 degrees to throttle mortal intake below Elite levels.',
+            'Decoded Spur Nine contraband transfers linking Astral Prism auditor V. Krell directly to double-arc gravity cores inside Vault Four’s condemned rack.',
+            'Balanced Technician Kaelen Wren’s flywheel, later saving Vault Four pillars by grounding an unsanctioned surge test (`Level 10 -> Level 11 Trained Mortal`).'
+          ],
+          powerState: 'Lv 11 Trained Mortal • Escaped Hover-Spire cordon ahead of Prism auditors',
+        },
+      ],
+      plotConsequences: [
+        'Archivist Sera Orlov and machinist Kaelen Wren protect Zero’s ordinary transit record in Outer Patent Hall.',
+        'Auditor V. Krell’s Plateau agents miss Zero by hours as Kestrel Barge clears South Pier Seven for Altair.'
+      ],
+    },
+    {
+      chapterId: 80,
+      arcId: 'arc-2',
+      displayLabel: 'Chapters 71–80 (Altair Chains & Reunion in Strato-Haven)',
+      title: 'Chapters 71–80: Counterfeit Diplomatic Stones, Chain Gallery Mist & Bronze Keel',
+      dateAnchor: '1492 AE — Days 26–34',
+      location: 'Altair Floating Citadel Realm -> Strato-Haven Pier Eight (k-nad-2 -> k-nad-3)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute (Alias: "Zero")',
+          location: 'Reunited aboard refitted Gale-Marrow at Strato-Haven Timber Cradle Two',
+          injuries: 'Bruised knuckles recovered smoothly',
+          knowledgeAcquired: [
+            'Detected Serpent’s Ring frequency tampering on Beacon Four and counterfeit diplomatic relay stones aboard Courier Captain Lyss’s sloop.',
+            'Intercepted two Lv 16–17 syndicate blades in Chain Gallery Seven fog to save honest auditor Magister Fenn (`Level 12 -> Level 13 Trained Mortal`).',
+            'Calculated triangle-array collapse math for stripped anti-grav cores while sailing west aboard grain-schooner Cloud-Runner.'
+          ],
+          powerState: 'Lv 13 Trained Mortal • Altair Master Lamp Calibrator stamp earned cleanly under Harbor Master Corin',
+        },
+      ],
+      plotConsequences: [
+        'Magister Fenn is promoted under Sky Princess Zephyrina Aeros; Captain Varnell seals Altair smuggling routes.',
+        'Smugglers retreat onto Corsair Eyrie fringe caves as Commodore Evander Skyguard charters Gale-Marrow into a Stormhaven bullion convoy.'
+      ],
+    },
+    {
+      chapterId: 90,
+      arcId: 'arc-2',
+      displayLabel: 'Chapters 81–90 (Ground Dampers & Convoy Sail)',
+      title: 'Chapters 81–90: Mist Reef Skirmish, Spine Dampers & Freezing Cyclones',
+      dateAnchor: '1492 AE — Days 35–41',
+      location: 'Strato-Haven Foundries -> Mist Reef -> Stormhaven Wind-Lanes (k-nad-3, k-nad-6, k-nad-7)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute (Alias: "Zero")',
+          location: 'Aboard Gale-Marrow flanked by Iron Crown and Sea-Vane facing Black Gale silhouettes',
+          injuries: 'Cold wind-burn only; fifteen tuned rings stable',
+          knowledgeAcquired: [
+            'Repelled three corsair scouting skiffs off Mist Reef cleanly via deck pulley drop (`Level 14 Trained Mortal`).',
+            'Confirmed mutinous splinter Captain Vargo acts independently of Captain Vivienne Du Pont, purchasing Astral Prism gravity cores.',
+            'Fabricated twin dual-phase grounding dampers along Gale-Marrow’s spine in Quartermaster Brigg’s foundry and locked Level 15 atop an iced mast.'
+          ],
+          powerState: 'Lv 15 Trained Mortal • Prepared with copper bypass shunts, chamfered ballast pins, and ash spars',
+        },
+      ],
+      plotConsequences: [
+        'Cloud-Crest patrol frigates under Commander Caelus Stratos peel north at Buoy Six, leaving the three-barge convoy exposed to Black Gale.'
+      ],
+    },
+    {
+      chapterId: 100,
+      arcId: 'arc-2',
+      displayLabel: 'Chapters 91–100 (Arc II Climax: Stormhaven Gravity Well)',
+      title: 'Chapters 91–100: Towing Sea-Vane, Duelling Captain Vargo & The Localized Gravity Well',
+      dateAnchor: '1492 AE — Days 41–44 (Arc II Climax)',
+      location: 'Stormhaven Wind-Lanes -> Black Gale Prow Cradle (Aetherion Sky-Realm)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute (Alias: "Zero")',
+          location: 'Resting aboard battered Gale-Marrow alongside freed bullion convoy beneath clearing dusk stars',
+          injuries: 'Ruptured forearm capillaries and seared blistered palms wrapped cleanly in Old Bram’s willow-salve and Veritas linen; bones intact',
+          knowledgeAcquired: [
+            'Drove off Grey Kite at Sea-Vane’s bollard (`Lv 16 -> Lv 17`), crossed flying hawsers to Iron Crown, and parried Elite Mortal Captain Vargo (`Lv 24`) cleanly using Nine-Step momentum transfer.',
+            'Rotated the shrieking Serpent’s Ring middle collar 180 degrees with Pier Six copper bridge-straps—collapsing an overloaded Astral Prism capacitor inward into a localized gravity well that sank Vargo’s flagship without harming the convoy.',
+            'Locked Eighteenth Meridian Ring (`Level 18 Trained Mortal`) during calm recovery static.'
+          ],
+          powerState: 'Lv 18 Trained Mortal • Both seared palms bound cleanly; convoy saved intact',
+        },
+      ],
+      plotConsequences: [
+        'Iron Crown (bullion intact) and Sea-Vane (Veritas medical wounded safe) break clear of Stormhaven reefs.',
+        'Reef Three acoustic buoys record the localized gravity-well signature, triggering a Cloud-Crest rendezvous.'
+      ],
+    },
+    {
+      chapterId: 110,
+      arcId: 'arc-2',
+      displayLabel: 'Chapters 101–110 (Arc II Impact & Zarathune Landfall)',
+      title: 'Chapters 101–110: Tariq’s Crimson Dossier, Twentieth Ring & Landfall in Zarathune',
+      dateAnchor: '1492 AE — Days 44–52 (End of Arc II)',
+      location: 'Strato-Haven Muster -> Aero-Nadir Admiralty Spire -> Veritas Free Republic Seaport (Zarathune / k-sol-4)',
+      characterStates: [
+        {
+          leaderId: 'tr-aeth-1',
+          name: 'Aetherion-Zero, The Unwritten Absolute (Alias: "Zero")',
+          location: 'Stepping onto the iron freight roads of Veritas Free Republic, Zarathune (Start of Arc III)',
+          injuries: 'Seared palms fully healed beneath fresh copper callouses; zero lingering injury across twenty meridian rings',
+          knowledgeAcquired: [
+            'Passed Commodore Evander Skyguard’s inquiry cleanly as a coil mechanic before Aero-Nadir liaison Clerk Halloway traced Halo Slip 419-North.',
+            'Locked Level 19 Trained Mortal along Strato-Haven’s breakwater, parted warmly from Tessa, Brak, and Pip, and boarded eastbound freighter Tide-Strider.',
+            'Unlocked Twentieth Meridian Ring (`Level 20 — Threshold of Elite Mortal`) in mid-channel calm before disembarking onto Zarathune continental bedrock amidst escalating border mobilizations across Veritas Free Republic, Radiant March, and Vulkrath.'
+          ],
+          powerState: 'Lv 20 Trained Mortal Apex / Elite Mortal Threshold • Master Marine Mechanic & Halo transit papers, Old Bram’s dagger, compass, Serpent’s Ring wax seal, cipher field-book',
+        },
+        {
+          leaderId: 'ldr-nad-1',
+          name: 'Grand Admiral Tariq Al-Nadir',
+          location: 'High Apex Cloud Kingdom of Aero-Nadir Admiralty Spire (k-nad-1)',
+          injuries: 'None',
+          knowledgeAcquired: [
+            'Connected Nimbus Berth Twelve, Halo Slip 419-North (`Aurelia Sunforge’s seal`), Altair Chain Gallery, and Stormhaven’s localized gravity-well implosion onto one flagged crimson intelligence dossier.'
+          ],
+          powerState: 'Lv 95 Sovereign-Class Mortal • Tracking unidentified Halo wanderer’s eastbound trajectory toward Zarathune',
+        },
+      ],
+      plotConsequences: [
+        'Arc II (Chapters 46–110, 65 Chapters) concludes completely across Astraveth & Aetherion sky-lanes.',
+        'Grand Admiral Tariq Al-Nadir flags "Zero" across Aero-Nadir intelligence channels as the story enters Arc III: The Iron Roads of Zarathune.'
       ],
     },
   ],

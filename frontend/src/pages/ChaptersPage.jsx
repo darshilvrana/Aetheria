@@ -13,6 +13,7 @@ import { NOVEL_CONTINUITY_LEDGER } from '../data/novel/continuity.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
 import { useAuth } from '../context/AuthContext.jsx';
 import { apiClient } from '../services/api.js';
+import { AetheriaSelect } from '../components/ui/AetheriaSelect.jsx';
 import {
   BookOpen,
   Clock,
@@ -50,7 +51,8 @@ export function ChaptersPage() {
   const [activeTab, setActiveTab] = useState('published'); // 'published' | 'roadmap' | 'bible'
   const [showContinuity, setShowContinuity] = useState(false);
   const [revealAntagonistInfo, setRevealAntagonistInfo] = useState(false);
-  const [chapterRange, setChapterRange] = useState('all'); // 'all' | '1-15' | '16-30' | '31-45'
+  const [selectedArcFilter, setSelectedArcFilter] = useState('all'); // 'all' | 'arc-1' | 'arc-2' | ...
+  const [chapterRange, setChapterRange] = useState('all'); // 'all' | 'start-end'
   const [chapterSearch, setChapterSearch] = useState('');
 
   useEffect(() => {
@@ -281,56 +283,102 @@ export function ChaptersPage() {
         </div>
 
         {/* TAB 1: PUBLISHED CHAPTERS */}
-        {activeTab === 'published' && (
+        {activeTab === 'published' && (() => {
+          const arcFiltered = chaptersList.filter(
+            (ch) => selectedArcFilter === 'all' || ch.arcId === selectedArcFilter
+          );
+          const publishedArcOptions = [
+            { value: 'all', label: 'All Published Arcs', badge: `${chaptersList.length} Ch.` },
+            ...roadmapArcs
+              .filter((arc) => chaptersList.some((ch) => ch.arcId === arc.id))
+              .map((arc) => {
+                const count = chaptersList.filter((ch) => ch.arcId === arc.id).length;
+                return {
+                  value: arc.id,
+                  label: arc.title,
+                  meta: `Ch. ${arc.chapterStart}–${arc.chapterEnd} • ${arc.levelRange}`,
+                  badge: `${count}/${arc.plannedCount}`,
+                };
+              }),
+          ];
+
+          const chunkSize = 15;
+          const rangeOptions = [{ value: 'all', label: `All Shown`, badge: `${arcFiltered.length}` }];
+          if (arcFiltered.length > chunkSize) {
+            const minId = arcFiltered[0]?.id || 1;
+            const maxId = arcFiltered[arcFiltered.length - 1]?.id || minId;
+            for (let start = minId; start <= maxId; start += chunkSize) {
+              const end = Math.min(maxId, start + chunkSize - 1);
+              const countInSlice = arcFiltered.filter((c) => c.id >= start && c.id <= end).length;
+              if (countInSlice > 0) {
+                rangeOptions.push({
+                  value: `${start}-${end}`,
+                  label: `Ch. ${start}–${end}`,
+                  badge: `${countInSlice}`,
+                });
+              }
+            }
+          }
+
+          const visibleChapters = arcFiltered.filter((chapter) => {
+            if (chapterRange !== 'all') {
+              const [minStr, maxStr] = chapterRange.split('-');
+              const min = Number(minStr);
+              const max = Number(maxStr);
+              if (chapter.id < min || chapter.id > max) return false;
+            }
+            const q = chapterSearch.trim().toLowerCase();
+            if (!q) return true;
+            return (
+              chapter.title.toLowerCase().includes(q) ||
+              chapter.subtitle.toLowerCase().includes(q) ||
+              chapter.summary.toLowerCase().includes(q) ||
+              String(chapter.arcTitle || '').toLowerCase().includes(q)
+            );
+          });
+
+          return (
           <div className="space-y-6 mb-14">
-            {/* Search & Range Filter Bar */}
-            <div className="p-4 rounded-2xl bg-void-900/80 border border-gray-800 flex flex-wrap items-center justify-between gap-3">
-              <div className="flex flex-wrap items-center gap-1.5 text-xs font-mono">
-                {[
-                  { id: 'all', label: `All (${chaptersList.length})` },
-                  { id: '1-15', label: 'Ch 1–15' },
-                  { id: '16-30', label: 'Ch 16–30' },
-                  { id: '31-45', label: 'Ch 31–45' },
-                ].map((r) => (
-                  <button
-                    key={r.id}
-                    type="button"
-                    onClick={() => {
-                      playClick();
-                      setChapterRange(r.id);
-                    }}
-                    className={`px-3 py-1.5 rounded-lg border cursor-pointer transition-colors ${
-                      chapterRange === r.id
-                        ? 'bg-gold-500 text-void-950 border-gold-400 font-bold'
-                        : 'bg-void-950 border-gray-800 text-gray-300 hover:border-gold-500/40'
-                    }`}
-                  >
-                    {r.label}
-                  </button>
-                ))}
+            {/* Arc, Range & Search Filter Bar */}
+            <div className="p-4 rounded-2xl bg-void-900/80 border border-gray-800 grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
+              <div className="md:col-span-4">
+                <AetheriaSelect
+                  ariaLabel="Filter published chapters by story arc"
+                  icon={Layers}
+                  variant="compact"
+                  value={selectedArcFilter}
+                  onChange={(val) => {
+                    setSelectedArcFilter(val);
+                    setChapterRange('all');
+                  }}
+                  options={publishedArcOptions}
+                />
               </div>
-              <input
-                type="text"
-                value={chapterSearch}
-                onChange={(e) => setChapterSearch(e.target.value)}
-                placeholder="Filter chapters by title, keyword, or location..."
-                className="w-full sm:w-72 px-3.5 py-1.5 rounded-lg bg-void-950 border border-gray-800 text-xs font-mono text-gray-200 placeholder-gray-500 focus:outline-none focus:border-gold-500/60"
-              />
+
+              <div className="md:col-span-3">
+                <AetheriaSelect
+                  ariaLabel="Filter published chapters by chapter range"
+                  icon={BookOpen}
+                  variant="compact"
+                  value={chapterRange}
+                  onChange={setChapterRange}
+                  options={rangeOptions}
+                />
+              </div>
+
+              <div className="md:col-span-5">
+                <input
+                  type="text"
+                  value={chapterSearch}
+                  onChange={(e) => setChapterSearch(e.target.value)}
+                  placeholder="Search chapters by title, keyword, or location..."
+                  className="w-full px-3.5 py-2 rounded-xl bg-void-950 border border-gray-800 text-xs font-mono text-gray-200 placeholder-gray-500 focus:outline-none focus:border-gold-500/60"
+                />
+              </div>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {chaptersList.filter((chapter) => {
-                if (chapterRange === '1-15' && (chapter.id < 1 || chapter.id > 15)) return false;
-                if (chapterRange === '16-30' && (chapter.id < 16 || chapter.id > 30)) return false;
-                if (chapterRange === '31-45' && (chapter.id < 31 || chapter.id > 45)) return false;
-                const q = chapterSearch.trim().toLowerCase();
-                if (!q) return true;
-                return (
-                  chapter.title.toLowerCase().includes(q) ||
-                  chapter.subtitle.toLowerCase().includes(q) ||
-                  chapter.summary.toLowerCase().includes(q)
-                );
-              }).map((chapter) => {
+              {visibleChapters.map((chapter) => {
                 const pct = savedProgress[chapter.id]?.percent || 0;
                 const completed = pct >= 95;
                 return (
@@ -411,7 +459,7 @@ export function ChaptersPage() {
                 <div className="space-y-3">
                   <div className="flex items-center justify-between text-xs font-mono">
                     <span className="px-2.5 py-0.5 rounded bg-void-950 border border-gray-800 text-gray-400">
-                      Chapter 2 – {TOTAL_PLANNED_VOLUME_CHAPTERS}
+                      Chapter {chaptersList.length + 1} – {TOTAL_PLANNED_VOLUME_CHAPTERS}
                     </span>
                     <span className="text-amber-400 flex items-center gap-1 text-[10.5px]">
                       <Lock className="w-3 h-3" /> Planned
@@ -438,7 +486,8 @@ export function ChaptersPage() {
               </div>
             </div>
           </div>
-        )}
+          );
+        })()}
 
         {/* TAB 2: 1,000+ CHAPTER MASTER ROADMAP */}
         {activeTab === 'roadmap' && (
