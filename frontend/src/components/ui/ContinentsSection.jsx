@@ -39,13 +39,6 @@ export function ContinentsSection() {
   const { selectedContinent, setSelectedContinent } = useLoreContext();
   const { playHover, playClick } = useAudioContext();
 
-  // Clear focused kingdom automatically if continent switches to a different continent
-  React.useEffect(() => {
-    if (selectedMapKingdom && selectedMapKingdom.continentId !== selectedContinent?.id) {
-      setSelectedMapKingdom(null);
-    }
-  }, [selectedContinent, selectedMapKingdom]);
-
   // Explorer, Side-Panel Selection & Modal states
   const [selectedMapKingdom, setSelectedMapKingdom] = useState(null);
   const [activeKingdomModal, setActiveKingdomModal] = useState(null);
@@ -54,6 +47,13 @@ export function ContinentsSection() {
   const [searchQuery, setSearchQuery] = useState('');
   const [filterGov, setFilterGov] = useState('all');
   const [scopeFilter, setScopeFilter] = useState('current');
+
+  // Clear focused kingdom automatically if continent switches to a different continent
+  React.useEffect(() => {
+    if (selectedMapKingdom && selectedMapKingdom.continentId !== selectedContinent?.id) {
+      setSelectedMapKingdom(null);
+    }
+  }, [selectedContinent, selectedMapKingdom]);
 
   // Memoized filter of kingdoms for current continent or all 52
   const filteredKingdoms = useMemo(() => {
