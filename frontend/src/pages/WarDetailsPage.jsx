@@ -5,6 +5,7 @@ import { WARS_DATA, WARFARE_DOMAIN_META, projectWorldToRadar } from '../data/war
 import { CONTINENTS_WITH_AREAS } from '../data/worldMapData.js';
 import { getContinentName } from '../data/continents.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
+import { SaveToLibraryButton } from '../components/ui/SaveToLibraryButton.jsx';
 import {
   ArrowLeft,
   Crown,
@@ -137,9 +138,18 @@ export function WarDetailsPage() {
             <ArrowLeft className="w-4 h-4" /> Back to Wars Archive &amp; War Radar
           </Link>
 
-          <span className="text-[11px] font-mono px-3 py-1 rounded-full bg-void-900 border border-gray-800 text-gold-300 font-bold">
-            {timelineHorizonLabel}
-          </span>
+          <div className="flex flex-wrap items-center gap-2">
+            <SaveToLibraryButton
+              itemType="lore"
+              itemId={`war:${war.id}`}
+              title={war.name}
+              subtitle={`${era ? era.roman : war.eraId} • ${war.startDate} – ${war.endDate}`}
+              href={`/wars/${war.id}`}
+            />
+            <span className="text-[11px] font-mono px-3 py-1 rounded-full bg-void-900 border border-gray-800 text-gold-300 font-bold">
+              {timelineHorizonLabel}
+            </span>
+          </div>
         </div>
 
         {/* Hero Conflict Chronicle Card */}

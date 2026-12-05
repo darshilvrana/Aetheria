@@ -9,18 +9,26 @@ export function getApiUrl(path) {
 
 export function getStoredAuthToken() {
   try {
-    return window.localStorage.getItem(TOKEN_STORAGE_KEY) || '';
+    return (
+      window.localStorage.getItem(TOKEN_STORAGE_KEY) ||
+      window.sessionStorage.getItem(TOKEN_STORAGE_KEY) ||
+      ''
+    );
   } catch {
     return '';
   }
 }
 
-export function setStoredAuthToken(token) {
+export function setStoredAuthToken(token, rememberMe = true) {
   try {
+    window.localStorage.removeItem(TOKEN_STORAGE_KEY);
+    window.sessionStorage.removeItem(TOKEN_STORAGE_KEY);
     if (token) {
-      window.localStorage.setItem(TOKEN_STORAGE_KEY, token);
-    } else {
-      window.localStorage.removeItem(TOKEN_STORAGE_KEY);
+      if (rememberMe) {
+        window.localStorage.setItem(TOKEN_STORAGE_KEY, token);
+      } else {
+        window.sessionStorage.setItem(TOKEN_STORAGE_KEY, token);
+      }
     }
   } catch {
     // Ignore storage errors in restricted browsing modes
@@ -37,7 +45,7 @@ export class ApiError extends Error {
 }
 
 export async function apiRequest(path, options = {}) {
-  const { method = 'GET', body, headers = {}, signal } = options;
+  const { method = 'GET', body, headers = {}, signal, keepalive = false } = options;
   const token = getStoredAuthToken();
 
   const requestHeaders = {
@@ -58,6 +66,7 @@ export async function apiRequest(path, options = {}) {
     credentials: 'include',
     body: body !== undefined ? JSON.stringify(body) : undefined,
     signal,
+    keepalive,
   });
 
   const contentType = response.headers.get('content-type') || '';
@@ -107,7 +116,7 @@ export const apiClient = {
     return apiRequest(`/api/chapters/${encodeURIComponent(id)}`, { method: 'DELETE' });
   },
 
-  // Auth
+  // Auth & Security
   register(data) {
     return apiRequest('/api/auth/register', { method: 'POST', body: data });
   },
@@ -120,15 +129,102 @@ export const apiClient = {
   getMe(signal) {
     return apiRequest('/api/auth/me', { signal });
   },
+  requestVerification() {
+    return apiRequest('/api/auth/request-verification', { method: 'POST' });
+  },
+  verifyEmail(token) {
+    return apiRequest('/api/auth/verify-email', { method: 'POST', body: { token } });
+  },
+  forgotPassword(email) {
+    return apiRequest('/api/auth/forgot-password', { method: 'POST', body: { email } });
+  },
+  resetPassword(data) {
+    return apiRequest('/api/auth/reset-password', { method: 'POST', body: data });
+  },
 
-  // Reader progress & bookmarks
+  // Personal User Dashboard & Account
+  getDashboard(signal) {
+    return apiRequest('/api/account/dashboard', { signal });
+  },
+  updateProfile(data) {
+    return apiRequest('/api/account/profile', { method: 'PUT', body: data });
+  },
+  changePassword(data) {
+    return apiRequest('/api/account/password', { method: 'PUT', body: data });
+  },
+  regenerateRecoveryCode(currentPassword) {
+    return apiRequest('/api/account/recovery-code', {
+      method: 'POST',
+      body: { currentPassword },
+    });
+  },
+  changeEmail(data) {
+    return apiRequest('/api/account/email', { method: 'PUT', body: data });
+  },
+  updatePrivacyPreferences(data) {
+    return apiRequest('/api/account/preferences/privacy', { method: 'PUT', body: data });
+  },
+  updateNotificationPreferences(data) {
+    return apiRequest('/api/account/preferences/notifications', { method: 'PUT', body: data });
+  },
+  getSessions(signal) {
+    return apiRequest('/api/account/sessions', { signal });
+  },
+  revokeSession(sessionId) {
+    return apiRequest(`/api/account/sessions/${encodeURIComponent(sessionId)}`, {
+      method: 'DELETE',
+    });
+  },
+  revokeOtherSessions() {
+    return apiRequest('/api/account/sessions/revoke-others', { method: 'POST' });
+  },
+  getNotifications(signal) {
+    return apiRequest('/api/account/notifications', { signal });
+  },
+  markNotificationRead(id) {
+    return apiRequest(`/api/account/notifications/${encodeURIComponent(id)}/read`, {
+      method: 'PUT',
+    });
+  },
+  markAllNotificationsRead() {
+    return apiRequest('/api/account/notifications/read-all', { method: 'POST' });
+  },
+  getLibrary(signal) {
+    return apiRequest('/api/account/library', { signal });
+  },
+  addToLibrary(item) {
+    return apiRequest('/api/account/library', { method: 'POST', body: item });
+  },
+  removeFromLibrary(itemType, itemId) {
+    return apiRequest(
+      `/api/account/library/${encodeURIComponent(itemType)}/${encodeURIComponent(itemId)}`,
+      { method: 'DELETE' }
+    );
+  },
+  exportArchive() {
+    return apiRequest('/api/account/export');
+  },
+  deleteAccount(data) {
+    return apiRequest('/api/account', { method: 'DELETE', body: data });
+  },
+
+  // Reader progress, history, preferences & bookmarks
   getProgress(signal) {
     return apiRequest('/api/progress', { signal });
   },
-  saveProgress(chapterId, percent) {
+  saveProgress(chapterId, payloadOrPercent, options = {}) {
+    const body =
+      typeof payloadOrPercent === 'number' ? { percent: payloadOrPercent } : payloadOrPercent;
     return apiRequest(`/api/progress/${encodeURIComponent(chapterId)}`, {
       method: 'PUT',
-      body: { percent },
+      body,
+      keepalive: Boolean(options.keepalive),
+    });
+  },
+  setChapterComplete(chapterId, completed = true) {
+    return apiRequest(`/api/progress/${encodeURIComponent(chapterId)}/complete`, {
+      method: 'POST',
+      body: { completed },
     });
   },
   mergeProgress(entries) {
@@ -136,6 +232,18 @@ export const apiClient = {
       method: 'POST',
       body: { entries },
     });
+  },
+  getContinueReading(signal) {
+    return apiRequest('/api/reading/continue', { signal });
+  },
+  getReadingHistory(signal) {
+    return apiRequest('/api/reading/history', { signal });
+  },
+  getReadingPreferences(signal) {
+    return apiRequest('/api/reading/preferences', { signal });
+  },
+  saveReadingPreferences(prefs) {
+    return apiRequest('/api/reading/preferences', { method: 'PUT', body: prefs });
   },
   getBookmarks(signal) {
     return apiRequest('/api/bookmarks', { signal });

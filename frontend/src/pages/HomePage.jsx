@@ -15,6 +15,7 @@ import {
   Building2,
 } from 'lucide-react';
 import { useAudioContext } from '../context/AudioContext.jsx';
+import { useAuth } from '../context/AuthContext.jsx';
 
 const HeroCanvas = lazy(() =>
   import('../components/3d/HeroCanvas.jsx').then((m) => ({ default: m.HeroCanvas }))
@@ -144,6 +145,7 @@ export function HomePage() {
   });
   const [isInspectingMap, setIsInspectingMap] = useState(false);
   const { playHover, playClick } = useAudioContext();
+  const { user, continueReading } = useAuth();
 
   // Warm the 3D HeroCanvas chunk in background during boot screen
   useEffect(() => {
@@ -187,6 +189,45 @@ export function HomePage() {
                   Navigate directly into dedicated pages for world cartography, magical runes, supreme warlords, continental battlefields, and canonical webnovel chapters.
                 </p>
               </div>
+
+              {/* Synchronized Continue Reading Bar */}
+              {user ? (
+                <div className="mb-10 p-5 rounded-2xl bg-void-950/90 border border-gold-500/35 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xl">
+                  <div className="space-y-1">
+                    <span className="text-[10.5px] font-mono uppercase tracking-widest text-emerald-400 font-bold block">
+                      Synchronized Personal Archive • {user.displayName || user.username}
+                    </span>
+                    <h3 className="font-serif font-bold text-lg text-white">
+                      {continueReading
+                        ? `${continueReading.chapterLabel}: ${continueReading.title}`
+                        : 'Ready to Begin Volume One: Chapter 1'}
+                    </h3>
+                    {continueReading && (
+                      <p className="text-xs font-mono text-gray-400">
+                        Saved Progress: {continueReading.resumePercent ?? continueReading.percent}%
+                        {continueReading.sectionTitle ? ` • ${continueReading.sectionTitle}` : ''}
+                      </p>
+                    )}
+                  </div>
+                  <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                    <Link
+                      to={continueReading ? `/chapters/${continueReading.chapterId}?resume=1` : '/chapters/1'}
+                      onClick={playClick}
+                      className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 via-gold-500 to-amber-400 text-void-950 font-serif font-extrabold text-xs uppercase tracking-wider inline-flex items-center gap-2 shadow-[0_0_18px_rgba(245,158,11,0.35)]"
+                    >
+                      <BookOpen className="w-4 h-4" />
+                      {continueReading ? 'Continue Reading' : 'Start Reading'}
+                    </Link>
+                    <Link
+                      to="/dashboard"
+                      onClick={playClick}
+                      className="px-4 py-2.5 rounded-xl bg-void-900 border border-gray-800 hover:border-gold-400 text-gray-200 font-mono text-xs uppercase"
+                    >
+                      Open Archive
+                    </Link>
+                  </div>
+                </div>
+              ) : null}
 
               {/* Portal Grid */}
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

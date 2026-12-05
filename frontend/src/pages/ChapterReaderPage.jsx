@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams, Link, useSearchParams } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { CHAPTERS_DATA } from '../data/chapters.js';
 import { resolveChapterDossier } from '../data/worldGraph.js';
@@ -7,6 +7,14 @@ import { NOVEL_CONTINUITY_LEDGER } from '../data/novel/continuity.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
 import { useAuth } from '../context/AuthContext.jsx';
 import { apiClient } from '../services/api.js';
+import {
+  FONT_FAMILY_OPTIONS,
+  FONT_SIZE_STEPS,
+  LINE_SPACING_OPTIONS,
+  READING_WIDTH_OPTIONS,
+  READER_THEMES,
+  READER_BG_COLORS,
+} from '../data/readerOptions.js';
 import {
   ChevronLeft,
   ChevronRight,
@@ -32,87 +40,38 @@ import {
   Send,
   Trash2,
   RefreshCw,
+  CheckCircle2,
+  User,
 } from 'lucide-react';
 
 const READING_PROGRESS_KEY = 'aetheria_reading_progress_v1';
-const READER_PREFS_KEY = 'aetheria_reader_prefs_v1';
 const READER_BOOKMARKS_KEY = 'aetheria_reader_bookmarks_v1';
-
-const FONT_SIZE_STEPS = [
-  { id: 'sm', label: '15px', textClass: 'text-sm md:text-base' },
-  { id: 'normal', label: '17px', textClass: 'text-base md:text-lg' },
-  { id: 'large', label: '19px', textClass: 'text-lg md:text-xl' },
-  { id: 'huge', label: '21px', textClass: 'text-xl md:text-2xl' },
-  { id: 'max', label: '24px', textClass: 'text-2xl md:text-[26px]' }
-];
-
-const LINE_SPACING_OPTIONS = [
-  { id: 'compact', label: 'Compact', className: 'leading-7' },
-  { id: 'relaxed', label: 'Relaxed', className: 'leading-8 md:leading-9' },
-  { id: 'airy', label: 'Airy', className: 'leading-10' }
-];
-
-const READER_THEMES = [
-  {
-    id: 'void',
-    label: 'Void',
-    articleClass: 'bg-void-900/45 border-gray-800/80 text-gray-200',
-    swatchClass: 'bg-void-950 border-gray-700'
-  },
-  {
-    id: 'obsidian',
-    label: 'Obsidian',
-    articleClass: 'bg-[#101218]/90 border-gold-500/20 text-slate-200',
-    swatchClass: 'bg-[#101218] border-gold-500/40'
-  },
-  {
-    id: 'parchment',
-    label: 'Dusk',
-    articleClass: 'bg-[#1a1612]/90 border-amber-800/40 text-amber-100/90',
-    swatchClass: 'bg-[#1a1612] border-amber-600/50'
-  }
-];
 
 function escapeRegExp(string) {
   return string.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
-function loadReaderPrefs() {
-  try {
-    const raw = JSON.parse(localStorage.getItem(READER_PREFS_KEY) || '{}');
-    return {
-      fontSizeIndex:
-        typeof raw.fontSizeIndex === 'number' && raw.fontSizeIndex >= 0 && raw.fontSizeIndex < FONT_SIZE_STEPS.length
-          ? raw.fontSizeIndex
-          : 1,
-      lineSpacing: LINE_SPACING_OPTIONS.some((o) => o.id === raw.lineSpacing) ? raw.lineSpacing : 'relaxed',
-      readerTheme: READER_THEMES.some((t) => t.id === raw.readerTheme) ? raw.readerTheme : 'void',
-      showLoreLinks: typeof raw.showLoreLinks === 'boolean' ? raw.showLoreLinks : true,
-      sidebarSide: raw.sidebarSide === 'left' ? 'left' : 'right'
-    };
-  } catch {
-    return {
-      fontSizeIndex: 1,
-      lineSpacing: 'relaxed',
-      readerTheme: 'void',
-      showLoreLinks: true,
-      sidebarSide: 'right'
-    };
-  }
-}
-
 export function ChapterReaderPage() {
   const params = useParams();
+  const [searchParams] = useSearchParams();
+  const resumeMode = searchParams.get('resume');
   const rawId = params.chapterId || params.id || '1';
   const { playHover, playClick } = useAudioContext();
-  const { user, openAuthModal } = useAuth();
-
-  const [prefs, setPrefs] = useState(loadReaderPrefs);
+  const {
+    user,
+    openAuthModal,
+    readerPrefs: prefs,
+    updateReaderPrefs: setPrefs,
+    refreshReaderSummary,
+  } = useAuth();
   const [activeLoreRef, setActiveLoreRef] = useState(null);
   const [readPercent, setReadPercent] = useState(0);
+  const [isChapterCompleted, setIsChapterCompleted] = useState(false);
   const [activeSectionId, setActiveSectionId] = useState(null);
   const [mobileDrawerOpen, setMobileDrawerOpen] = useState(false);
   const [bookmark, setBookmark] = useState(null);
+  const [resumedBanner, setResumedBanner] = useState(null);
+  const [markingComplete, setMarkingComplete] = useState(false);
 
   const fallbackMeta = useMemo(
     () =>
@@ -130,6 +89,16 @@ export function ChapterReaderPage() {
   const [commentError, setCommentError] = useState('');
   const lastSyncedPctRef = useRef(-1);
   const progressSyncTimerRef = useRef(null);
+  const pendingSecondsRef = useRef(0);
+  const latestPositionRef = useRef({
+    percent: 0,
+    scrollY: 0,
+    paragraphIndex: 0,
+    sectionId: null,
+    sectionTitle: null,
+  });
+  const restoredForChapterRef = useRef(null);
+  const remoteBookmarkRef = useRef(null);
 
   const loadChapterFromApi = useCallback(
     async (signal) => {
@@ -177,17 +146,14 @@ export function ChapterReaderPage() {
     return () => controller.abort();
   }, [chapterId]);
 
-  // Persist reader preferences across all chapters
+  // Load chapter bookmark (cloud + local) and emit initial 'opened' signal on chapter change
   useEffect(() => {
-    try {
-      localStorage.setItem(READER_PREFS_KEY, JSON.stringify(prefs));
-    } catch {
-      // Ignore storage quota / privacy block
-    }
-  }, [prefs]);
+    restoredForChapterRef.current = null;
+    remoteBookmarkRef.current = null;
+    setResumedBanner(null);
+    setIsChapterCompleted(false);
+    pendingSecondsRef.current = 0;
 
-  // Load chapter bookmark (cloud + local) and reset scroll on chapter change
-  useEffect(() => {
     if (chapter) {
       document.title = `${chapter.title} | Aetheria Reader`;
       window.scrollTo({ top: 0, behavior: 'auto' });
@@ -198,71 +164,252 @@ export function ChapterReaderPage() {
       } catch {
         setBookmark(null);
       }
+      if (user) {
+        apiClient
+          .saveProgress(chapter.id, {
+            percent: 0,
+            scrollY: 0,
+            paragraphIndex: 0,
+            eventType: 'opened',
+          })
+          .catch(() => {});
+      }
     } else if (!chapterLoading) {
       document.title = 'Chapter Not Found | Aetheria';
     }
-  }, [chapter?.id, chapterLoading]);
+  }, [chapter?.id, chapterLoading, user]);
 
+  // Fetch bookmark + saved remote position and restore exact reading spot once prose renders
   useEffect(() => {
-    if (!user || !chapter?.id) return;
+    if (!chapter?.id || chapterLoading || !Array.isArray(chapter.content) || chapter.content.length === 0) {
+      return;
+    }
+    if (restoredForChapterRef.current === chapter.id) return;
+
+    let cancelled = false;
     const controller = new AbortController();
-    apiClient
-      .getBookmarks(controller.signal)
-      .then((res) => {
-        const remote = (res?.bookmarks || []).find((b) => b.chapterId === chapter.id);
-        if (remote) {
-          setBookmark(remote);
-        }
-      })
-      .catch(() => {});
-    return () => controller.abort();
-  }, [user, chapter?.id]);
 
-  // Live scroll-based reading progress + active section tracking
-  useEffect(() => {
-    if (!chapter || !Array.isArray(chapter.content) || chapter.content.length === 0) return;
-    const handleScroll = () => {
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      if (docHeight > 0) {
-        const pct = Math.min(100, Math.max(0, Math.round((window.scrollY / docHeight) * 100)));
-        setReadPercent(pct);
+    const restoreSavedPosition = async () => {
+      let targetPos = null;
+
+      if (user) {
         try {
-          const stored = JSON.parse(localStorage.getItem(READING_PROGRESS_KEY) || '{}');
-          stored[chapter.id] = { percent: Math.max(pct, stored[chapter.id]?.percent || 0), updatedAt: Date.now() };
-          localStorage.setItem(READING_PROGRESS_KEY, JSON.stringify(stored));
-        } catch {
-          // Ignore storage quota / privacy block
-        }
+          const [progRes, bmRes] = await Promise.allSettled([
+            apiClient.getProgress(controller.signal),
+            apiClient.getBookmarks(controller.signal),
+          ]);
+          const remoteBm =
+            bmRes.status === 'fulfilled' ? bmRes.value?.bookmarks?.[chapter.id] || null : null;
+          if (remoteBm && !cancelled) {
+            remoteBookmarkRef.current = remoteBm;
+            setBookmark(remoteBm);
+          }
 
-        if (user && (Math.abs(pct - lastSyncedPctRef.current) >= 5 || pct >= 95)) {
-          clearTimeout(progressSyncTimerRef.current);
-          progressSyncTimerRef.current = setTimeout(() => {
-            lastSyncedPctRef.current = pct;
-            apiClient.saveProgress(chapter.id, pct).catch(() => {});
-          }, pct >= 95 ? 200 : 1200);
+          const remoteProg =
+            progRes.status === 'fulfilled' ? progRes.value?.progress?.[chapter.id] || null : null;
+          if (remoteProg && !cancelled) {
+            setIsChapterCompleted(Boolean(remoteProg.isCompleted));
+          }
+
+          if (resumeMode === 'bookmark' && remoteBm) {
+            targetPos = {
+              scrollY: remoteBm.scrollY || 0,
+              percent: remoteBm.percent || 0,
+              sectionTitle: remoteBm.sectionTitle || chapter.title,
+            };
+          } else if (remoteProg && (resumeMode || ((remoteProg.resumePercent ?? remoteProg.percent) > 2 && !remoteProg.isCompleted))) {
+            targetPos = {
+              scrollY: remoteProg.scrollY || 0,
+              paragraphIndex: remoteProg.paragraphIndex || 0,
+              percent: remoteProg.resumePercent ?? remoteProg.percent ?? 0,
+              sectionTitle: remoteProg.sectionTitle || chapter.title,
+            };
+          }
+        } catch {
+          // Fallback cleanly to local storage
         }
       }
 
+      if (!targetPos) {
+        try {
+          if (resumeMode === 'bookmark') {
+            const allBm = JSON.parse(localStorage.getItem(READER_BOOKMARKS_KEY) || '{}');
+            const localBm = allBm[chapter.id];
+            if (localBm) targetPos = localBm;
+          } else {
+            const stored = JSON.parse(localStorage.getItem(READING_PROGRESS_KEY) || '{}');
+            const localEntry = stored[chapter.id];
+            if (
+              localEntry &&
+              typeof localEntry === 'object' &&
+              (resumeMode || (localEntry.percent > 2 && localEntry.percent < 95))
+            ) {
+              targetPos = localEntry;
+            }
+          }
+        } catch {
+          // Ignore storage error
+        }
+      }
+
+      if (cancelled) return;
+      restoredForChapterRef.current = chapter.id;
+
+      if (targetPos && ((targetPos.scrollY || 0) > 80 || (targetPos.paragraphIndex || 0) > 0 || (targetPos.percent || 0) > 2)) {
+        requestAnimationFrame(() => {
+          if (cancelled) return;
+          if ((targetPos.scrollY || 0) > 80) {
+            window.scrollTo({ top: targetPos.scrollY, behavior: 'auto' });
+          } else if ((targetPos.paragraphIndex || 0) > 0) {
+            const el = document.getElementById(`para-${targetPos.paragraphIndex}`);
+            if (el) el.scrollIntoView({ behavior: 'auto', block: 'start' });
+          } else if ((targetPos.percent || 0) > 2) {
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            if (docHeight > 0) {
+              window.scrollTo({ top: Math.round((docHeight * targetPos.percent) / 100), behavior: 'auto' });
+            }
+          }
+          setReadPercent(targetPos.percent || 0);
+          setResumedBanner({
+            percent: targetPos.percent || 0,
+            sectionTitle: targetPos.sectionTitle || '',
+          });
+        });
+      }
+    };
+
+    restoreSavedPosition();
+    return () => {
+      cancelled = true;
+      controller.abort();
+    };
+  }, [chapter?.id, chapterLoading, chapter?.content, chapter?.title, user, resumeMode]);
+
+  // Live scroll-based reading progress, active paragraph/section, periodic reading-time heartbeat & reliable exit flush
+  useEffect(() => {
+    if (!chapter || !Array.isArray(chapter.content) || chapter.content.length === 0) return;
+
+    const findNearestParagraphIndex = () => {
+      let bestIdx = 0;
+      const step = Math.max(1, Math.floor(chapter.content.length / 40));
+      for (let i = 0; i < chapter.content.length; i += step) {
+        const el = document.getElementById(`para-${i}`);
+        if (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= 200) bestIdx = i;
+        }
+      }
+      return bestIdx;
+    };
+
+    const flushSync = (keepalive = false, eventType = 'read') => {
+      if (!user) return;
+      const pos = latestPositionRef.current;
+      const duration = Math.min(600, pendingSecondsRef.current);
+      if (pos.percent === 0 && pos.scrollY <= 30 && duration === 0) return;
+      pendingSecondsRef.current = 0;
+      lastSyncedPctRef.current = pos.percent;
+      apiClient
+        .saveProgress(
+          chapter.id,
+          {
+            ...pos,
+            durationSeconds: duration,
+            clientUpdatedAt: Date.now(),
+            eventType,
+          },
+          { keepalive }
+        )
+        .then((res) => {
+          if (res?.isCompleted) setIsChapterCompleted(true);
+        })
+        .catch(() => {});
+    };
+
+    const handleScroll = () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      let pct = latestPositionRef.current.percent;
+      if (docHeight > 0) {
+        pct = Math.min(100, Math.max(0, Math.round((window.scrollY / docHeight) * 100)));
+        setReadPercent(pct);
+      }
+
+      let currentId = chapter.sections?.[0]?.id || null;
+      let currentTitle = chapter.sections?.[0]?.title || chapter.title;
       if (chapter.sections?.length) {
-        let currentId = chapter.sections[0].id;
         for (const sec of chapter.sections) {
           const el = document.getElementById(`para-${sec.paragraphIndex}`);
           if (el) {
             const rect = el.getBoundingClientRect();
             if (rect.top <= 160) {
               currentId = sec.id;
+              currentTitle = sec.title;
             }
           }
         }
         setActiveSectionId(currentId);
       }
+
+      const paraIdx = findNearestParagraphIndex();
+      latestPositionRef.current = {
+        percent: pct,
+        scrollY: Math.max(0, Math.round(window.scrollY)),
+        paragraphIndex: paraIdx,
+        sectionId: currentId,
+        sectionTitle: currentTitle,
+      };
+
+      try {
+        const stored = JSON.parse(localStorage.getItem(READING_PROGRESS_KEY) || '{}');
+        const prev = stored[chapter.id];
+        stored[chapter.id] = {
+          percent: Math.max(pct, typeof prev === 'object' ? prev?.percent || 0 : Number(prev) || 0),
+          scrollY: latestPositionRef.current.scrollY,
+          paragraphIndex: paraIdx,
+          sectionId: currentId,
+          sectionTitle: currentTitle,
+          updatedAt: Date.now(),
+        };
+        localStorage.setItem(READING_PROGRESS_KEY, JSON.stringify(stored));
+      } catch {
+        // Ignore storage quota
+      }
+
+      if (user && (Math.abs(pct - lastSyncedPctRef.current) >= 4 || pct >= 95)) {
+        clearTimeout(progressSyncTimerRef.current);
+        progressSyncTimerRef.current = setTimeout(
+          () => flushSync(false, pct >= 95 ? 'completed' : 'read'),
+          pct >= 95 ? 250 : 1200
+        );
+      }
     };
 
-    handleScroll();
+    const secondTicker = setInterval(() => {
+      if (document.visibilityState === 'visible') {
+        pendingSecondsRef.current += 1;
+        if (pendingSecondsRef.current >= 20) {
+          flushSync(false, 'heartbeat');
+        }
+      }
+    }, 1000);
+
+    const handleVisibilityOrHide = () => {
+      if (document.visibilityState === 'hidden') {
+        flushSync(true, 'leave');
+      }
+    };
+
     window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener('pagehide', handleVisibilityOrHide);
+    document.addEventListener('visibilitychange', handleVisibilityOrHide);
+
     return () => {
       window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('pagehide', handleVisibilityOrHide);
+      document.removeEventListener('visibilitychange', handleVisibilityOrHide);
+      clearInterval(secondTicker);
       clearTimeout(progressSyncTimerRef.current);
+      flushSync(true, 'leave');
     };
   }, [chapter, user]);
 
@@ -392,11 +539,35 @@ export function ChapterReaderPage() {
     );
   }
 
+  const handleToggleCompleted = useCallback(async () => {
+    if (!chapter) return;
+    if (!user) {
+      openAuthModal('login');
+      return;
+    }
+    playClick();
+    setMarkingComplete(true);
+    try {
+      const nextCompleted = !isChapterCompleted;
+      const res = await apiClient.setChapterComplete(chapter.id, nextCompleted);
+      setIsChapterCompleted(Boolean(res?.progress?.isCompleted));
+      if (nextCompleted) setReadPercent(100);
+      refreshReaderSummary();
+    } catch {
+      // Ignore error
+    } finally {
+      setMarkingComplete(false);
+    }
+  }, [chapter, user, isChapterCompleted, openAuthModal, playClick, refreshReaderSummary]);
+
   const prevChapter = apiNeighbors.prevChapter || CHAPTERS_DATA.find((c) => c.id === chapterId - 1);
   const nextChapter = apiNeighbors.nextChapter || CHAPTERS_DATA.find((c) => c.id === chapterId + 1);
   const activeFontStep = FONT_SIZE_STEPS[prefs.fontSizeIndex] || FONT_SIZE_STEPS[1];
+  const activeFontFamily = FONT_FAMILY_OPTIONS.find((f) => f.id === prefs.fontFamily) || FONT_FAMILY_OPTIONS[0];
   const activeSpacing = LINE_SPACING_OPTIONS.find((o) => o.id === prefs.lineSpacing) || LINE_SPACING_OPTIONS[1];
+  const activeWidth = READING_WIDTH_OPTIONS.find((w) => w.id === prefs.readingWidth) || READING_WIDTH_OPTIONS[1];
   const activeTheme = READER_THEMES.find((t) => t.id === prefs.readerTheme) || READER_THEMES[0];
+  const activeBgColor = READER_BG_COLORS.find((b) => b.id === prefs.backgroundColor) || READER_BG_COLORS[0];
   const totalMinutes = Math.max(1, Math.ceil((chapter.wordCount || 2500) / 220));
   const remainingMinutes = Math.max(0, Math.ceil((totalMinutes * (100 - readPercent)) / 100));
 
@@ -547,14 +718,19 @@ export function ChapterReaderPage() {
           <span className="text-[10px] font-mono text-gray-400 uppercase tracking-wider font-bold block">
             Paper Theme
           </span>
-          <div className="grid grid-cols-3 gap-1.5">
+          <div className="grid grid-cols-2 gap-1.5">
             {READER_THEMES.map((theme) => (
               <button
                 key={theme.id}
                 type="button"
                 onClick={() => {
                   playClick();
-                  setPrefs((prev) => ({ ...prev, readerTheme: theme.id }));
+                  setPrefs((prev) => ({
+                    ...prev,
+                    readerTheme: theme.id,
+                    readingMode: theme.mode,
+                    backgroundColor: 'default',
+                  }));
                 }}
                 className={`py-1.5 px-2 rounded-lg text-[10.5px] font-mono border flex items-center justify-center gap-1.5 cursor-pointer transition-colors ${
                   prefs.readerTheme === theme.id
@@ -568,6 +744,68 @@ export function ChapterReaderPage() {
             ))}
           </div>
         </div>
+
+        <div className="space-y-1.5">
+          <span className="text-[10px] font-mono text-gray-400 uppercase tracking-wider font-bold block">
+            Font &amp; Width
+          </span>
+          <div className="grid grid-cols-2 gap-1.5">
+            {FONT_FAMILY_OPTIONS.map((f) => (
+              <button
+                key={f.id}
+                type="button"
+                onClick={() => {
+                  playClick();
+                  setPrefs((prev) => ({ ...prev, fontFamily: f.id }));
+                }}
+                className={`py-1 px-2 rounded-lg text-[10px] font-mono border cursor-pointer ${
+                  prefs.fontFamily === f.id
+                    ? 'bg-gold-500/20 border-gold-500/50 text-gold-300 font-bold'
+                    : 'bg-void-900 border-gray-800 text-gray-400'
+                }`}
+              >
+                {f.label.split(' ')[0]}
+              </button>
+            ))}
+          </div>
+          <div className="grid grid-cols-3 gap-1.5 pt-1">
+            {READING_WIDTH_OPTIONS.map((w) => (
+              <button
+                key={w.id}
+                type="button"
+                onClick={() => {
+                  playClick();
+                  setPrefs((prev) => ({ ...prev, readingWidth: w.id }));
+                }}
+                className={`py-1 rounded-lg text-[10px] font-mono border cursor-pointer ${
+                  prefs.readingWidth === w.id
+                    ? 'bg-emerald-500/20 border-emerald-500/50 text-emerald-300 font-bold'
+                    : 'bg-void-900 border-gray-800 text-gray-400'
+                }`}
+              >
+                {w.label.split(' ')[0]}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Manual Complete Chapter Toggle */}
+        <button
+          type="button"
+          disabled={markingComplete}
+          onClick={handleToggleCompleted}
+          className={`w-full py-2 px-3 rounded-lg border flex items-center justify-between text-[11px] font-mono cursor-pointer transition-colors ${
+            isChapterCompleted
+              ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300 font-bold'
+              : 'bg-void-900 border-gray-800 hover:border-emerald-500/40 text-gray-300'
+          }`}
+        >
+          <span className="flex items-center gap-1.5">
+            <CheckCircle2 className="w-3.5 h-3.5" />
+            {isChapterCompleted ? 'Chapter Completed' : 'Mark as Completed'}
+          </span>
+          <span>{isChapterCompleted ? '✓' : 'SET'}</span>
+        </button>
 
         <button
           type="button"
@@ -714,16 +952,55 @@ export function ChapterReaderPage() {
           </Link>
 
           <div className="flex items-center gap-2 text-[11px] font-mono text-gray-500">
+            {!user && (
+              <button
+                type="button"
+                onClick={() => openAuthModal('login')}
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-gold-500/15 border border-gold-500/35 text-gold-300 hover:bg-gold-500/25 cursor-pointer mr-1"
+              >
+                <User className="w-3 h-3" /> Sign In to Sync Progress
+              </button>
+            )}
             <span>{chapter.chapterLabel}</span>
             <span>•</span>
             <span className="text-emerald-400">{readPercent}% Read</span>
           </div>
         </div>
 
+        {/* Exact Position Resumed Notification Pill */}
+        {resumedBanner && (
+          <div className="mb-6 px-4 py-2.5 rounded-xl bg-emerald-950/35 border border-emerald-500/40 flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-emerald-200">
+            <span>
+              Resumed at <strong>{resumedBanner.percent}%</strong>
+              {resumedBanner.sectionTitle ? ` — ${resumedBanner.sectionTitle}` : ''}
+            </span>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                  setResumedBanner(null);
+                }}
+                className="px-2.5 py-1 rounded bg-void-950 border border-gray-700 text-gray-200 hover:text-white cursor-pointer"
+              >
+                Start From Top
+              </button>
+              <button
+                type="button"
+                onClick={() => setResumedBanner(null)}
+                className="text-emerald-300 hover:text-white cursor-pointer"
+                aria-label="Dismiss resume notice"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+          </div>
+        )}
+
         {/* Two-Column Reader Layout: Main Prose + Fixed/Sticky Reader Sidebar */}
         <div className="flex flex-col lg:flex-row items-start gap-8">
           {/* Main Chapter Reading Column */}
-          <div className="flex-1 min-w-0 max-w-4xl mx-auto w-full">
+          <div className={`flex-1 min-w-0 ${activeWidth.maxWidthClass} mx-auto w-full`}>
             {/* Chapter Title Header */}
             <div className="text-center mb-10 space-y-3">
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-400 text-xs font-mono font-bold">
@@ -827,7 +1104,7 @@ export function ChapterReaderPage() {
 
             {/* Reading Article Body */}
             <article
-              className={`space-y-6 font-serif tracking-wide p-5 sm:p-6 md:p-12 rounded-2xl border shadow-2xl transition-colors duration-200 overflow-x-hidden break-words ${activeTheme.articleClass} ${activeFontStep.textClass} ${activeSpacing.className}`}
+              className={`space-y-6 tracking-wide p-5 sm:p-6 md:p-12 rounded-2xl border shadow-2xl transition-colors duration-200 overflow-x-hidden break-words ${activeTheme.articleClass} ${activeBgColor.className} ${activeFontFamily.className} ${activeFontStep.textClass} ${activeSpacing.className} ${prefs.textAlign === 'justify' ? 'text-justify' : 'text-left'}`}
             >
               {chapterLoading && (
                 <div className="py-16 text-center space-y-3">
@@ -1013,14 +1290,29 @@ export function ChapterReaderPage() {
                 <div className="hidden sm:block" />
               )}
 
-              <Link
-                to="/chapters"
-                onMouseEnter={playHover}
-                onClick={playClick}
-                className="px-4 py-2 rounded-lg text-xs font-mono text-gray-500 hover:text-gold-400 transition-colors"
-              >
-                All Chapters Library
-              </Link>
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  disabled={markingComplete}
+                  onClick={handleToggleCompleted}
+                  className={`px-4 py-2 rounded-xl border text-xs font-mono cursor-pointer inline-flex items-center gap-1.5 transition-colors ${
+                    isChapterCompleted
+                      ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300 font-bold'
+                      : 'bg-void-900 border-gray-800 hover:border-emerald-500/45 text-gray-300'
+                  }`}
+                >
+                  <CheckCircle2 className="w-3.5 h-3.5" />
+                  {isChapterCompleted ? 'Completed' : 'Mark Completed'}
+                </button>
+                <Link
+                  to="/chapters"
+                  onMouseEnter={playHover}
+                  onClick={playClick}
+                  className="px-4 py-2 rounded-lg text-xs font-mono text-gray-500 hover:text-gold-400 transition-colors"
+                >
+                  All Chapters Library
+                </Link>
+              </div>
 
               {nextChapter ? (
                 <Link

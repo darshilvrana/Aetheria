@@ -240,3 +240,170 @@ test('Grand Reliquary API returns 500+ seeded artifacts across all 8 tiers with 
   assert.equal(cmpRes.status, 200);
   assert.equal(cmpRes.data.items.length, 2);
 });
+
+test('Premium auth verification, password recovery, session revocation, reading sync & personal dashboard', async () => {
+  // Register user with Remember Me
+  const reg = await reqJson('POST', '/api/auth/register', {
+    username: 'archivist_zero',
+    displayName: 'Archivist Zero',
+    email: 'archivist@aetheria.test',
+    password: 'StrongPassword#2026',
+    rememberMe: true,
+  });
+  assert.equal(reg.status, 201);
+  assert.ok(reg.data.recoveryCode, 'One-time recovery code generated on register');
+  assert.ok(reg.data.verification?.verificationToken, 'Verification token generated');
+  const firstToken = reg.data.token;
+  const verifyToken = reg.data.verification.verificationToken;
+
+  // Verify email
+  const verifyRes = await reqJson('POST', '/api/auth/verify-email', { token: verifyToken });
+  assert.equal(verifyRes.status, 200);
+  assert.equal(verifyRes.data.user.emailVerified, true);
+
+  // Reading Chapter 5 deeper sets lastReadChapter and exact scrollY/paragraphIndex
+  const nowTs = Date.now();
+  const read5 = await reqJson(
+    'PUT',
+    '/api/progress/5',
+    {
+      percent: 42,
+      scrollY: 1850,
+      paragraphIndex: 14,
+      sectionId: 'sec-2',
+      sectionTitle: 'Section II — Ash Below the Spire',
+      durationSeconds: 95,
+      clientUpdatedAt: nowTs,
+      eventType: 'read',
+    },
+    firstToken
+  );
+  assert.equal(read5.status, 200);
+  assert.equal(read5.data.scrollY, 1850);
+  assert.equal(read5.data.paragraphIndex, 14);
+
+  // Peeking/opening Chapter 8 without reading should update lastOpenedChapter ONLY, NOT lastReadChapter
+  await reqJson(
+    'PUT',
+    '/api/progress/8',
+    { percent: 0, scrollY: 0, paragraphIndex: 0, eventType: 'opened' },
+    firstToken
+  );
+
+  // Stale client packet with older timestamp must NOT overwrite newer position
+  const staleRes = await reqJson(
+    'PUT',
+    '/api/progress/5',
+    {
+      percent: 12,
+      scrollY: 200,
+      paragraphIndex: 2,
+      clientUpdatedAt: nowTs - 15000,
+      eventType: 'read',
+    },
+    firstToken
+  );
+  assert.equal(staleRes.status, 200);
+  assert.equal(staleRes.data.staleIgnored, true);
+  assert.equal(staleRes.data.scrollY, 1850);
+
+  // Continue Reading endpoint preserves exact chapter + position and keeps lastOpened vs lastRead distinct
+  const contRes = await reqJson('GET', '/api/reading/continue', null, firstToken);
+  assert.equal(contRes.status, 200);
+  assert.equal(contRes.data.lastReadChapter.chapterId, 5);
+  assert.equal(contRes.data.lastReadChapter.scrollY, 1850);
+  assert.equal(contRes.data.lastOpenedChapter.chapterId, 8);
+  assert.equal(contRes.data.continueReading.chapterId, 5);
+  assert.equal(contRes.data.streak.currentStreak >= 1, true);
+
+  // Manual completion toggles chapter 1 and unlocks achievement + milestone notification
+  const completeCh1 = await reqJson('POST', '/api/progress/1/complete', { completed: true }, firstToken);
+  assert.equal(completeCh1.status, 200);
+  assert.equal(completeCh1.data.progress.isCompleted, true);
+  assert.ok(completeCh1.data.newlyUnlockedAchievements.some((a) => a.id === 'ach-first-fracture'));
+
+  // Reader preferences sync across devices
+  const prefSave = await reqJson(
+    'PUT',
+    '/api/reading/preferences',
+    { fontFamily: 'mono', fontSizeIndex: 3, readingWidth: 'wide', textAlign: 'justify' },
+    firstToken
+  );
+  assert.equal(prefSave.status, 200);
+  assert.equal(prefSave.data.preferences.fontFamily, 'mono');
+
+  // Personal library favorite save & remove
+  const libSave = await reqJson(
+    'POST',
+    '/api/account/library',
+    {
+      itemType: 'character',
+      itemId: 'aetherion-zero',
+      title: 'Aetherion-Zero',
+      subtitle: 'Former Level 999 Absolute',
+      href: '/supremes/aetherion-zero',
+    },
+    firstToken
+  );
+  assert.equal(libSave.status, 201);
+
+  // Dashboard aggregation & data export
+  const dash = await reqJson('GET', '/api/account/dashboard', null, firstToken);
+  assert.equal(dash.status, 200);
+  assert.equal(dash.data.user.displayName, 'Archivist Zero');
+  assert.equal(dash.data.preferences.fontFamily, 'mono');
+  assert.ok(dash.data.libraryItems.length >= 1);
+  assert.ok(dash.data.notifications.length >= 2);
+  assert.ok(dash.data.sessions.length >= 1);
+
+  const exportRes = await reqJson('GET', '/api/account/export', null, firstToken);
+  assert.equal(exportRes.status, 200);
+  assert.equal(exportRes.data.profile.passwordHash, undefined);
+
+  // Second user cannot read first user's dashboard or delete account
+  const otherReg = await reqJson('POST', '/api/auth/register', {
+    username: 'intruder_user',
+    email: 'intruder@aetheria.test',
+    password: 'IntruderPass#2026',
+  });
+  const otherToken = otherReg.data.token;
+  const otherDash = await reqJson('GET', '/api/account/dashboard', null, otherToken);
+  assert.equal(otherDash.data.user.email, 'intruder@aetheria.test');
+  assert.equal(otherDash.data.libraryItems.length, 0);
+
+  // Forgot & Reset Password revokes previous sessions
+  const forgot = await reqJson('POST', '/api/auth/forgot-password', { email: 'archivist@aetheria.test' });
+  assert.equal(forgot.status, 200);
+  assert.ok(forgot.data.resetPreviewToken);
+
+  const reset = await reqJson('POST', '/api/auth/reset-password', {
+    token: forgot.data.resetPreviewToken,
+    newPassword: 'RotatedPassword#2026',
+  });
+  assert.equal(reset.status, 200);
+
+  // Old token MUST be revoked now
+  const revokedCheck = await reqJson('GET', '/api/account/dashboard', null, firstToken);
+  assert.equal(revokedCheck.status, 401);
+
+  // Login with new password works cleanly
+  const relogin = await reqJson('POST', '/api/auth/login', {
+    email: 'archivist@aetheria.test',
+    password: 'RotatedPassword#2026',
+    rememberMe: true,
+  });
+  assert.equal(relogin.status, 200);
+  const newToken = relogin.data.token;
+
+  // Delete account cleanly with confirmation
+  const delRes = await reqJson(
+    'DELETE',
+    '/api/account',
+    { currentPassword: 'RotatedPassword#2026', confirmation: 'DELETE' },
+    newToken
+  );
+  assert.equal(delRes.status, 200);
+
+  const afterDel = await reqJson('GET', '/api/auth/me', null, newToken);
+  assert.equal(afterDel.status, 401);
+});

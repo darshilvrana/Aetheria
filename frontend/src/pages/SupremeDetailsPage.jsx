@@ -9,6 +9,7 @@ import { getPowerClassification, POWER_CLASSIFICATION_THRESHOLDS, POWER_TIER_GRO
 import { getGlobalLeaderRankMap, CANONICAL_EXCEPTIONS_BY_LEADER_ID, getKingdomLegendaryRoster } from '../data/legendaryRosters.js';
 import { resolveCharacterDossier } from '../data/worldGraph.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
+import { SaveToLibraryButton } from '../components/ui/SaveToLibraryButton.jsx';
 import { 
   Shield, 
   Swords, 
@@ -105,6 +106,13 @@ export function SupremeDetailsPage() {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            <SaveToLibraryButton
+              itemType="character"
+              itemId={leader.id}
+              title={leader.isHiddenExistence && !isDecrypted ? 'Sealed Transcendent' : leader.name}
+              subtitle={`${powerInfo.classification} • ${continent?.name || ''}`}
+              href={`/supremes/${leader.id}`}
+            />
             {rankMeta && (!leader.isHiddenExistence || isDecrypted) && (
               <span className="text-xs font-mono px-3 py-1 rounded-full bg-void-900 border border-gray-800 text-gold-400 font-bold">
                 {rankMeta.scope === 'monarch'

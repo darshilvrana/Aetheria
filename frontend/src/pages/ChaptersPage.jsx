@@ -42,12 +42,13 @@ function loadSavedProgress() {
 
 export function ChaptersPage() {
   const { playHover, playClick } = useAudioContext();
-  const { user } = useAuth();
+  const { user, continueReading, refreshReaderSummary, openAuthModal } = useAuth();
   const [chaptersList, setChaptersList] = useState(CHAPTERS_DATA);
   const [roadmapArcs, setRoadmapArcs] = useState(VOLUME_ONE_ROADMAP);
   const [totalPublishedWords, setTotalPublishedWords] = useState(TOTAL_WEBNOVEL_WORDS);
   const [apiSource, setApiSource] = useState('cache'); // 'api' | 'cache'
   const [savedProgress, setSavedProgress] = useState({});
+  const [savedBookmarks, setSavedBookmarks] = useState({});
   const [activeTab, setActiveTab] = useState('published'); // 'published' | 'roadmap' | 'bible'
   const [showContinuity, setShowContinuity] = useState(false);
   const [revealAntagonistInfo, setRevealAntagonistInfo] = useState(false);
@@ -82,23 +83,30 @@ export function ChaptersPage() {
   useEffect(() => {
     if (!user) {
       setSavedProgress(loadSavedProgress());
+      setSavedBookmarks({});
       return;
     }
     const controller = new AbortController();
-    apiClient
-      .getProgress(controller.signal)
-      .then((data) => {
+    Promise.allSettled([
+      apiClient.getProgress(controller.signal),
+      apiClient.getBookmarks(controller.signal),
+    ]).then(([progRes, bmRes]) => {
+      if (progRes.status === 'fulfilled') {
         const local = loadSavedProgress();
         const merged = { ...local };
-        for (const item of data?.progress || []) {
-          const prevPct = merged[item.chapterId]?.percent || 0;
-          if (item.percent >= prevPct) {
-            merged[item.chapterId] = { percent: item.percent, updatedAt: Date.now() };
-          }
+        for (const [chapId, item] of Object.entries(progRes.value?.progress || {})) {
+          const prevPct = merged[chapId]?.percent || 0;
+          merged[chapId] = {
+            ...item,
+            percent: Math.max(prevPct, item?.percent || 0),
+          };
         }
         setSavedProgress(merged);
-      })
-      .catch(() => {});
+      }
+      if (bmRes.status === 'fulfilled' && bmRes.value?.bookmarks) {
+        setSavedBookmarks(bmRes.value.bookmarks);
+      }
+    });
 
     return () => controller.abort();
   }, [user]);
@@ -252,6 +260,79 @@ export function ChaptersPage() {
           </div>
         </div>
 
+        {/* Synchronized Continue Reading & Cross-Device Bar */}
+        {(() => {
+          const localEntries = Object.entries(savedProgress)
+            .map(([id, val]) => ({ chapterId: Number(id), ...(typeof val === 'object' ? val : { percent: Number(val) }) }))
+            .filter((e) => e.percent > 0)
+            .sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+          const fallbackTarget = localEntries[0] || null;
+          const activeTarget = continueReading || (fallbackTarget
+            ? {
+                chapterId: fallbackTarget.chapterId,
+                percent: fallbackTarget.percent,
+                title: chaptersList.find((c) => c.id === fallbackTarget.chapterId)?.title || `Chapter ${fallbackTarget.chapterId}`,
+                chapterLabel: chaptersList.find((c) => c.id === fallbackTarget.chapterId)?.chapterLabel || `Ch. ${fallbackTarget.chapterId}`,
+                sectionTitle: fallbackTarget.sectionTitle,
+              }
+            : null);
+
+          return (
+            <div className="mb-8 p-5 rounded-2xl bg-void-900/90 border border-gold-500/35 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xl">
+              <div className="space-y-1">
+                <span className="text-[10.5px] font-mono uppercase tracking-widest text-emerald-400 font-bold block">
+                  {user ? `Cloud Sync Active • ${user.displayName || user.username}` : 'Guest Local Reader Cache'}
+                </span>
+                <h2 className="font-serif text-lg sm:text-xl font-bold text-white">
+                  {activeTarget
+                    ? `${activeTarget.chapterLabel}: ${activeTarget.title}`
+                    : 'Begin Your Chronicle at Chapter 1'}
+                </h2>
+                {activeTarget ? (
+                  <p className="text-xs font-mono text-gray-400">
+                    {activeTarget.resumePercent ?? activeTarget.percent}% Read
+                    {activeTarget.sectionTitle ? ` • ${activeTarget.sectionTitle}` : ''}
+                  </p>
+                ) : (
+                  <p className="text-xs text-gray-400">
+                    {user
+                      ? 'Automatic position saving activates as soon as you open and read a chapter.'
+                      : 'Read freely as a guest, or sign in to synchronize exact chapter progress across devices.'}
+                  </p>
+                )}
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                <Link
+                  to={activeTarget ? `/chapters/${activeTarget.chapterId}?resume=1` : '/chapters/1'}
+                  onClick={playClick}
+                  className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 via-gold-500 to-amber-400 text-void-950 font-serif font-extrabold text-xs uppercase tracking-wider inline-flex items-center gap-2 shadow-[0_0_18px_rgba(245,158,11,0.35)]"
+                >
+                  <BookOpen className="w-4 h-4" />
+                  {activeTarget ? 'Continue Reading' : 'Read Chapter 1'}
+                </Link>
+                {user ? (
+                  <Link
+                    to="/dashboard"
+                    onClick={playClick}
+                    className="px-4 py-2.5 rounded-xl bg-void-950 border border-gray-800 hover:border-gold-400 text-gray-200 font-mono text-xs uppercase"
+                  >
+                    Personal Archive
+                  </Link>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => openAuthModal('login')}
+                    className="px-4 py-2.5 rounded-xl bg-void-950 border border-gold-500/40 text-gold-300 hover:bg-gold-500/15 font-mono text-xs uppercase cursor-pointer"
+                  >
+                    Sign In to Sync
+                  </button>
+                )}
+              </div>
+            </div>
+          );
+        })()}
+
         {/* Navigation Tabs: Published / Master Roadmap / Series Bible */}
         <div className="flex flex-wrap items-center justify-center gap-2.5 mb-10">
           {[
@@ -379,8 +460,10 @@ export function ChaptersPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {visibleChapters.map((chapter) => {
-                const pct = savedProgress[chapter.id]?.percent || 0;
-                const completed = pct >= 95;
+                const prog = savedProgress[chapter.id];
+                const pct = prog?.percent || 0;
+                const completed = Boolean(prog?.isCompleted || pct >= 95);
+                const bookmarked = Boolean(savedBookmarks[chapter.id]);
                 return (
                   <motion.div
                     key={chapter.id}
@@ -395,9 +478,16 @@ export function ChaptersPage() {
                         <span className="flex items-center gap-1 text-gold-400 font-bold px-2.5 py-0.5 rounded bg-gold-500/10 border border-gold-500/25">
                           <BookMarked className="w-3.5 h-3.5" /> {chapter.chapterLabel}
                         </span>
-                        <span className="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-[10px] font-bold uppercase">
-                          Published
-                        </span>
+                        <div className="flex items-center gap-1.5">
+                          {bookmarked && (
+                            <span className="px-2 py-0.5 rounded bg-gold-500/15 border border-gold-500/35 text-gold-300 text-[10px] font-bold">
+                              Bookmarked
+                            </span>
+                          )}
+                          <span className="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-[10px] font-bold uppercase">
+                            Published
+                          </span>
+                        </div>
                       </div>
 
                       <div className="text-[11px] font-mono text-purple-300 mb-2">
@@ -439,16 +529,40 @@ export function ChaptersPage() {
                         </span>
                       </div>
 
-                      <Link
-                        to={`/chapters/${chapter.id}`}
-                        onMouseEnter={playHover}
-                        onClick={playClick}
-                        className="w-full py-3 rounded-xl bg-gradient-to-r from-gold-500 to-amber-600 text-void-950 font-serif font-bold text-xs uppercase tracking-widest flex items-center justify-center gap-2 shadow-[0_0_15px_rgba(245,158,11,0.3)] hover:shadow-[0_0_25px_rgba(245,158,11,0.6)] transition-all cursor-pointer"
-                      >
-                        <BookOpen className="w-4 h-4" />
-                        {pct > 5 && !completed ? `Resume ${chapter.chapterLabel}` : `Read ${chapter.chapterLabel}`}
-                        <ChevronRight className="w-4 h-4" />
-                      </Link>
+                      <div className="flex items-center gap-2">
+                        <Link
+                          to={`/chapters/${chapter.id}${pct > 5 && !completed ? '?resume=1' : ''}`}
+                          onMouseEnter={playHover}
+                          onClick={playClick}
+                          className="flex-1 py-3 rounded-xl bg-gradient-to-r from-gold-500 to-amber-600 text-void-950 font-serif font-bold text-xs uppercase tracking-widest flex items-center justify-center gap-2 shadow-[0_0_15px_rgba(245,158,11,0.3)] hover:shadow-[0_0_25px_rgba(245,158,11,0.6)] transition-all cursor-pointer"
+                        >
+                          <BookOpen className="w-4 h-4" />
+                          {pct > 5 && !completed ? `Resume ${chapter.chapterLabel}` : `Read ${chapter.chapterLabel}`}
+                          <ChevronRight className="w-4 h-4" />
+                        </Link>
+                        {user && (
+                          <button
+                            type="button"
+                            title={completed ? 'Marked Completed (click to unmark)' : 'Mark Chapter Completed'}
+                            onClick={async () => {
+                              playClick();
+                              const nextVal = !completed;
+                              const res = await apiClient.setChapterComplete(chapter.id, nextVal).catch(() => null);
+                              if (res?.progress) {
+                                setSavedProgress((prev) => ({ ...prev, [chapter.id]: res.progress }));
+                                refreshReaderSummary();
+                              }
+                            }}
+                            className={`p-3 rounded-xl border transition-colors cursor-pointer shrink-0 ${
+                              completed
+                                ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300'
+                                : 'bg-void-950 border-gray-800 hover:border-emerald-500/40 text-gray-400 hover:text-emerald-300'
+                            }`}
+                          >
+                            <CheckCircle2 className="w-4 h-4" />
+                          </button>
+                        )}
+                      </div>
                     </div>
                   </motion.div>
                 );

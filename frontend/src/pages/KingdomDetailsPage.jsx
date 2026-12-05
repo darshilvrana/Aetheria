@@ -10,6 +10,7 @@ import { getPowerClassification, getExistenceStatusMeta } from '../data/powerSys
 import { getKingdomLegendaryRoster, getGlobalLeaderRankMap } from '../data/legendaryRosters.js';
 import { resolveKingdomDossier } from '../data/worldGraph.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
+import { SaveToLibraryButton } from '../components/ui/SaveToLibraryButton.jsx';
 import { 
   Crown, 
   Shield, 
@@ -99,7 +100,14 @@ export function KingdomDetailsPage() {
             <span className="text-gold-400 font-bold">{kingdom.name}</span>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <SaveToLibraryButton
+              itemType="kingdom"
+              itemId={kingdom.id}
+              title={kingdom.name}
+              subtitle={`${continent ? continent.name : getContinentName(kingdom.continentId)} • ${kingdom.currentStatus}`}
+              href={`/kingdoms/${kingdom.id}`}
+            />
             <span className={`text-xs font-mono px-3 py-1 rounded-full border ${
               kingdom.currentStatus === 'Mobilizing for War' ? 'bg-red-500/10 border-red-500/40 text-red-400' :
               kingdom.currentStatus === 'Frontline Defense' ? 'bg-amber-500/10 border-amber-500/40 text-amber-400' :

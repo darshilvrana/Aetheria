@@ -4,6 +4,7 @@ import helmet from 'helmet';
 import cookieParser from 'cookie-parser';
 import rateLimit from 'express-rate-limit';
 import { createAuthRouter } from './routes/auth.js';
+import { createAccountRouter } from './routes/account.js';
 import { createChaptersRouter } from './routes/chapters.js';
 import { createReaderSyncRouter } from './routes/readerSync.js';
 import { createProgressionRouter } from './routes/progression.js';
@@ -37,6 +38,10 @@ export function createApp(db, options = {}) {
 
   app.use(express.json({ limit: '5mb' }));
   app.use(cookieParser());
+  app.use((req, _res, next) => {
+    req.db = db;
+    next();
+  });
 
   if (!options.disableRateLimit) {
     app.use(
@@ -69,6 +74,7 @@ export function createApp(db, options = {}) {
   );
 
   app.use('/api/auth', createAuthRouter(db));
+  app.use('/api/account', createAccountRouter(db));
   app.use('/api/chapters', createChaptersRouter(db));
   app.use('/api/artifacts', createArtifactsRouter(db));
   app.use('/api', createReaderSyncRouter(db));

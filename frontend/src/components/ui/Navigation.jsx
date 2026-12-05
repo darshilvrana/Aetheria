@@ -2,6 +2,19 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
+  LayoutDashboard,
+  Bookmark,
+  SlidersHorizontal,
+  Bell,
+  Settings,
+  User,
+  LogOut,
+  FileEdit,
+  Menu,
+  X,
+  ChevronDown,
+  Sun,
+  Moon,
   Volume2,
   VolumeX,
   Shield,
@@ -13,18 +26,11 @@ import {
   Award,
   Crown,
   Building2,
-  Sun,
-  Moon,
-  Menu,
-  X,
-  ChevronDown,
-  User,
-  LogOut,
-  FileEdit,
 } from 'lucide-react';
 import { useAudioContext } from '../../context/AudioContext.jsx';
 import { useTheme } from '../../context/ThemeContext.jsx';
 import { useAuth } from '../../context/AuthContext.jsx';
+import { UserAvatar } from './UserAvatar.jsx';
 
 const NAV_GROUPS = [
   {
@@ -71,7 +77,7 @@ const COMPACT_NAV_ITEMS = [
 export function Navigation() {
   const { isMuted, toggleMute, playHover, playClick } = useAudioContext();
   const { theme, toggleTheme } = useTheme();
-  const { user, openAuthModal, logout } = useAuth();
+  const { user, logout, continueReading, unreadNotifications } = useAuth();
   const { pathname } = useLocation();
 
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -384,7 +390,7 @@ export function Navigation() {
 
           {/* Account / Sign In Controls */}
           {user ? (
-            <div className="hidden sm:flex items-center gap-1.5">
+            <div className="hidden sm:flex items-center gap-1.5 relative">
               {user.role === 'admin' && (
                 <Link
                   to="/admin"
@@ -397,36 +403,128 @@ export function Navigation() {
                   <span>CMS</span>
                 </Link>
               )}
-              <div className="nav-control-group inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-void-900/80 border border-gold-500/25 text-[11px] font-mono text-slate-200">
-                <User className="w-3.5 h-3.5 text-emerald-400" />
-                <span className="max-w-[90px] truncate">{user.username}</span>
+
+              <div className="relative">
                 <button
                   type="button"
+                  onMouseEnter={playHover}
                   onClick={() => {
                     playClick();
-                    logout();
+                    setOpenDropdown(openDropdown === 'account' ? null : 'account');
                   }}
-                  title="Sign out"
-                  aria-label="Sign out"
-                  className="ml-1 text-slate-400 hover:text-rose-400 cursor-pointer transition-colors"
+                  aria-expanded={openDropdown === 'account'}
+                  className="nav-control-group inline-flex items-center gap-2 pl-1.5 pr-2.5 py-1 rounded-lg bg-void-900/85 border border-gold-500/30 hover:border-gold-400/70 text-[11px] font-mono text-slate-100 cursor-pointer transition-all"
                 >
-                  <LogOut className="w-3.5 h-3.5" />
+                  <UserAvatar user={user} size="sm" />
+                  <span className="max-w-[96px] truncate font-bold">
+                    {user.displayName || user.username}
+                  </span>
+                  {unreadNotifications > 0 && (
+                    <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(16,185,129,0.85)]" />
+                  )}
+                  <ChevronDown
+                    className={`w-3.5 h-3.5 text-gold-400 transition-transform ${
+                      openDropdown === 'account' ? 'rotate-180' : ''
+                    }`}
+                  />
                 </button>
+
+                <AnimatePresence>
+                  {openDropdown === 'account' && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 6, scale: 0.98 }}
+                      animate={{ opacity: 1, y: 0, scale: 1 }}
+                      exit={{ opacity: 0, y: 4, scale: 0.98 }}
+                      transition={{ duration: 0.15 }}
+                      className="absolute right-0 top-full mt-2 w-60 rounded-xl bg-void-950/98 border border-gold-500/30 backdrop-blur-2xl shadow-[0_20px_50px_rgba(0,0,0,0.9)] p-1.5 z-50 space-y-0.5"
+                    >
+                      <div className="px-3 py-2 border-b border-gray-800/80 mb-1">
+                        <div className="text-xs font-serif font-bold text-white truncate">
+                          {user.displayName || user.username}
+                        </div>
+                        <div className="text-[10px] font-mono text-gray-400 truncate">
+                          @{user.username}
+                        </div>
+                      </div>
+
+                      {continueReading && (
+                        <Link
+                          to={`/chapters/${continueReading.chapterId}?resume=1`}
+                          onClick={() => setOpenDropdown(null)}
+                          className="flex items-center justify-between px-3 py-2 rounded-lg bg-gold-500/15 text-gold-300 hover:bg-gold-500/25 text-xs font-mono font-bold"
+                        >
+                          <span className="flex items-center gap-2 truncate">
+                            <BookOpen className="w-3.5 h-3.5 shrink-0" /> Continue Ch. {continueReading.chapterId}
+                          </span>
+                          <span className="text-[10px]">{continueReading.percent}%</span>
+                        </Link>
+                      )}
+
+                      {[
+                        { to: '/dashboard', icon: LayoutDashboard, label: 'Personal Archive' },
+                        { to: '/dashboard?tab=library', icon: Bookmark, label: 'Personal Library' },
+                        { to: '/dashboard?tab=preferences', icon: SlidersHorizontal, label: 'Reader Preferences' },
+                        {
+                          to: '/dashboard?tab=notifications',
+                          icon: Bell,
+                          label: 'Notifications',
+                          badge: unreadNotifications,
+                        },
+                        { to: '/dashboard?tab=settings', icon: Settings, label: 'Account Settings' },
+                      ].map((item) => {
+                        const Icon = item.icon;
+                        return (
+                          <Link
+                            key={item.to}
+                            to={item.to}
+                            onClick={() => {
+                              playClick();
+                              setOpenDropdown(null);
+                            }}
+                            className="flex items-center justify-between px-3 py-2 rounded-lg text-xs font-mono text-slate-200 hover:text-gold-300 hover:bg-gold-500/10 transition-colors"
+                          >
+                            <span className="flex items-center gap-2">
+                              <Icon className="w-3.5 h-3.5 text-gold-400" />
+                              {item.label}
+                            </span>
+                            {item.badge > 0 && (
+                              <span className="px-1.5 py-0.5 rounded-full bg-emerald-500 text-void-950 text-[10px] font-bold">
+                                {item.badge}
+                              </span>
+                            )}
+                          </Link>
+                        );
+                      })}
+
+                      <div className="pt-1 mt-1 border-t border-gray-800/80">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            playClick();
+                            setOpenDropdown(null);
+                            logout();
+                          }}
+                          className="w-full flex items-center gap-2 px-3 py-2 rounded-lg text-xs font-mono text-rose-300 hover:bg-rose-500/10 cursor-pointer"
+                        >
+                          <LogOut className="w-3.5 h-3.5" />
+                          <span>Sign Out</span>
+                        </button>
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
               </div>
             </div>
           ) : (
-            <button
-              type="button"
+            <Link
+              to="/login"
               onMouseEnter={playHover}
-              onClick={() => {
-                playClick();
-                openAuthModal('login');
-              }}
-              className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-void-900/85 border border-gold-500/30 text-slate-200 hover:text-gold-400 hover:border-gold-400/60 font-mono text-[11px] uppercase tracking-wider transition-all cursor-pointer"
+              onClick={playClick}
+              className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-void-900/85 border border-gold-500/30 text-slate-200 hover:text-gold-400 hover:border-gold-400/60 font-mono text-[11px] uppercase tracking-wider transition-all"
             >
               <User className="w-3.5 h-3.5 text-gold-400" />
               <span>Sign In</span>
-            </button>
+            </Link>
           )}
 
           {/* Primary CTA: Read Chapter 1 */}
@@ -541,12 +639,22 @@ export function Navigation() {
               {/* Drawer CTA for Mobile */}
               <div className="mt-5 pt-4 border-t border-gold-500/20 sm:hidden space-y-2.5">
                 {user ? (
-                  <div className="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-void-900 border border-gold-500/25 text-xs font-mono text-slate-200">
-                    <span className="flex items-center gap-2 truncate">
-                      <User className="w-4 h-4 text-emerald-400 shrink-0" />
-                      {user.username}
-                    </span>
-                    <div className="flex items-center gap-2 shrink-0">
+                  <div className="space-y-2">
+                    <Link
+                      to="/dashboard"
+                      onClick={() => {
+                        playClick();
+                        setIsMobileMenuOpen(false);
+                      }}
+                      className="flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl bg-void-900 border border-gold-500/35 text-xs font-mono text-slate-100"
+                    >
+                      <span className="flex items-center gap-2 truncate">
+                        <UserAvatar user={user} size="sm" />
+                        <span>{user.displayName || user.username} — Personal Archive</span>
+                      </span>
+                      <LayoutDashboard className="w-4 h-4 text-gold-400 shrink-0" />
+                    </Link>
+                    <div className="flex items-center justify-between gap-2 px-1 text-xs font-mono">
                       {user.role === 'admin' && (
                         <Link
                           to="/admin"
@@ -554,7 +662,7 @@ export function Navigation() {
                             playClick();
                             setIsMobileMenuOpen(false);
                           }}
-                          className="px-2 py-1 rounded bg-gold-500/20 text-gold-300"
+                          className="px-3 py-1.5 rounded-lg bg-gold-500/20 text-gold-300"
                         >
                           CMS
                         </Link>
@@ -566,25 +674,24 @@ export function Navigation() {
                           logout();
                           setIsMobileMenuOpen(false);
                         }}
-                        className="text-rose-400"
+                        className="ml-auto px-3 py-1.5 rounded-lg text-rose-400"
                       >
                         Sign Out
                       </button>
                     </div>
                   </div>
                 ) : (
-                  <button
-                    type="button"
+                  <Link
+                    to="/login"
                     onClick={() => {
                       playClick();
                       setIsMobileMenuOpen(false);
-                      openAuthModal('login');
                     }}
                     className="flex items-center justify-center gap-2 w-full py-2.5 rounded-xl bg-void-900 border border-gold-500/35 text-gold-300 font-mono text-xs uppercase tracking-wider"
                   >
                     <User className="w-4 h-4" />
                     <span>Sign In / Register</span>
-                  </button>
+                  </Link>
                 )}
                 <Link
                   to="/chapters/1"

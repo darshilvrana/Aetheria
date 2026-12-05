@@ -78,6 +78,19 @@ export function createChaptersRouter(db) {
     asyncHandler(async (req, res) => {
       const payload = chapterPayloadSchema.parse(req.body);
       const created = await chapterService.createOrUpdateChapter(payload, null);
+      if (created?.status === 'published') {
+        db.query(
+          `INSERT INTO user_notifications (user_id, category, title, message, href)
+           SELECT id, 'new_chapter', $1, $2, $3
+           FROM users
+           WHERE COALESCE((notification_preferences->>'newChapters')::boolean, TRUE) = TRUE`,
+          [
+            `New Chapter Published: ${created.title}`,
+            `${created.arcTitle || 'Volume One'} • ${created.wordCount?.toLocaleString() || '3,000+'} words ready to read.`,
+            `/chapters/${created.id}`,
+          ]
+        ).catch(() => {});
+      }
       res.status(201).json({ chapter: created });
     })
   );
@@ -89,6 +102,22 @@ export function createChaptersRouter(db) {
     asyncHandler(async (req, res) => {
       const payload = chapterPayloadSchema.parse(req.body);
       const updated = await chapterService.createOrUpdateChapter(payload, Number(req.params.id));
+      if (updated?.status === 'published') {
+        db.query(
+          `INSERT INTO user_notifications (user_id, category, title, message, href)
+           SELECT b.user_id, 'bookmark_update', $1, $2, $3
+           FROM bookmarks b
+           JOIN users u ON u.id = b.user_id
+           WHERE b.chapter_id = $4
+             AND COALESCE((u.notification_preferences->>'bookmarkUpdates')::boolean, TRUE) = TRUE`,
+          [
+            `Bookmarked Chapter Updated: ${updated.title}`,
+            'The manuscript for a chapter you bookmarked has been revised in the Aetheria Archive.',
+            `/chapters/${updated.id}`,
+            updated.id,
+          ]
+        ).catch(() => {});
+      }
       res.json({ chapter: updated });
     })
   );

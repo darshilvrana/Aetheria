@@ -6,6 +6,7 @@ import { LoreProvider } from './context/LoreContext.jsx';
 import { PerformanceProvider } from './context/PerformanceContext.jsx';
 import { AuthProvider } from './context/AuthContext.jsx';
 import { RootLayout } from './layouts/RootLayout.jsx';
+import { ProtectedRoute } from './components/ui/ProtectedRoute.jsx';
 
 const lazyPage = (loader, exportName) =>
   lazy(() => loader().then((m) => ({ default: m[exportName] })));
@@ -28,6 +29,8 @@ const ChaptersPage = lazyPage(() => import('./pages/ChaptersPage.jsx'), 'Chapter
 const ChapterReaderPage = lazyPage(() => import('./pages/ChapterReaderPage.jsx'), 'ChapterReaderPage');
 const AdminChaptersPage = lazyPage(() => import('./pages/AdminChaptersPage.jsx'), 'AdminChaptersPage');
 const ProgressionPage = lazyPage(() => import('./pages/ProgressionPage.jsx'), 'ProgressionPage');
+const AuthPage = lazyPage(() => import('./pages/AuthPage.jsx'), 'AuthPage');
+const DashboardPage = lazyPage(() => import('./pages/DashboardPage.jsx'), 'DashboardPage');
 const NotFoundPage = lazyPage(() => import('./pages/NotFoundPage.jsx'), 'NotFoundPage');
 
 function RouteFallback() {
@@ -70,6 +73,28 @@ export default function App() {
                       <Route path="chapters/:id" element={<ChapterReaderPage />} />
                       <Route path="admin" element={<AdminChaptersPage />} />
                       <Route path="progression" element={<ProgressionPage />} />
+                      <Route path="auth" element={<AuthPage />} />
+                      <Route path="login" element={<AuthPage defaultMode="login" />} />
+                      <Route path="register" element={<AuthPage defaultMode="register" />} />
+                      <Route path="forgot-password" element={<AuthPage defaultMode="forgot" />} />
+                      <Route path="reset-password" element={<AuthPage defaultMode="reset" />} />
+                      <Route path="verify-email" element={<AuthPage defaultMode="verify" />} />
+                      <Route
+                        path="dashboard"
+                        element={
+                          <ProtectedRoute>
+                            <DashboardPage />
+                          </ProtectedRoute>
+                        }
+                      />
+                      <Route
+                        path="profile"
+                        element={
+                          <ProtectedRoute>
+                            <DashboardPage />
+                          </ProtectedRoute>
+                        }
+                      />
                       <Route path="*" element={<NotFoundPage />} />
                     </Route>
                   </Routes>

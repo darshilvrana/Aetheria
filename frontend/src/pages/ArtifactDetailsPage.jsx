@@ -19,6 +19,7 @@ import { resolveArtifactDossier } from '../data/worldGraph.js';
 import { getContinentName } from '../data/continents.js';
 import { apiClient } from '../services/api.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
+import { SaveToLibraryButton } from '../components/ui/SaveToLibraryButton.jsx';
 
 export function ArtifactDetailsPage() {
   const { id } = useParams();
@@ -104,7 +105,14 @@ export function ArtifactDetailsPage() {
               </span>
             </div>
 
-            <div className="flex flex-wrap gap-1.5">
+            <div className="flex flex-wrap items-center gap-1.5">
+              <SaveToLibraryButton
+                itemType="artifact"
+                itemId={artifact.id}
+                title={artifact.name}
+                subtitle={`Tier ${artifact.tierNumber} • Lv ${artifact.powerLevel}`}
+                href={`/reliquary/${artifact.slug}`}
+              />
               {(artifact.categories || []).map((cat) => (
                 <span key={cat} className="px-2.5 py-0.5 rounded bg-void-950 border border-gray-800 text-[10.5px] font-mono text-gray-300">
                   {cat}
