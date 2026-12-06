@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T13:38:44.879Z",
+  "generatedAt": "2026-12-06T13:46:47.806Z",
   "generationProvider": "Antigravity image-generator subagent (Google Flow MCP unavailable in local environment)",
   "totalCharactersDiscovered": 137,
-  "iconsGenerated": 1,
-  "fullBodyImagesGenerated": 2,
-  "charactersWithBothImages": 1,
-  "pendingImageCount": 271,
+  "iconsGenerated": 2,
+  "fullBodyImagesGenerated": 3,
+  "charactersWithBothImages": 2,
+  "pendingImageCount": 269,
   "failedGenerations": 0,
   "approvedCharacters": 0,
   "websiteIntegrationStatus": "connected",
@@ -18,9 +18,9 @@
     },
     "monarchs": {
       "total": 21,
-      "icons": 0,
-      "fullBody": 1,
-      "complete": 0
+      "icons": 1,
+      "fullBody": 2,
+      "complete": 1
     },
     "commanders": {
       "total": 14,
@@ -60,18 +60,10 @@
     }
   },
   "completedCharacterIds": [
+    "ldr-sol-1",
     "tr-aeth-1"
   ],
   "pendingCharacters": [
-    {
-      "characterId": "ldr-sol-1",
-      "name": "Emperor Valerius Caesar",
-      "category": "monarchs",
-      "missing": [
-        "icon",
-        "fullBody"
-      ]
-    },
     {
       "characterId": "ldr-sol-2",
       "name": "Margrave Kaelen Valerius",

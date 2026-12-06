@@ -37,8 +37,8 @@
 
 ### 2. Emperor Valerius Caesar — *The Sun Sovereign of Zarathune*
 - **ID:** `ldr-sol-1` | **Lv 97** (Legendary Mortal) | **Realm:** Grand Sun Kingdom of Aethelgard | **Weapon:** Gilded Sun-Halberd & Solar Quartz Aegis
-- **Icon Status:** `PENDING` → Save to: `images/characters/icons/monarchs/valerius-caesar-icon.jpg` *(Aspect Ratio: `1:1`)*
-- **Full-Body Status:** `PENDING` → Save to: `images/characters/full-body/monarchs/valerius-caesar-full-body.jpg` *(Aspect Ratio: `2:3`)*
+- **Icon Status:** `ALREADY GENERATED` → Save to: `images/characters/icons/monarchs/valerius-caesar-icon.jpg` *(Aspect Ratio: `1:1`)*
+- **Full-Body Status:** `ALREADY GENERATED` → Save to: `images/characters/full-body/monarchs/valerius-caesar-full-body.jpg` *(Aspect Ratio: `2:3`)*
 
 **Prompt 1 — Full-Body Character (`2:3`)**
 ```text
