@@ -213,9 +213,14 @@ function buildPrompts(char, category, index) {
       ? `ancient legendary entity (${char.species || 'Transcendent'})`
       : `influential political strategist, guildmaster, or scholar of ${kingdomLabel}`;
 
+  const iconBioHint = String(char.personality || char.biography || 'measured authority')
+    .slice(0, 140)
+    .replace(/\s+\S*$/, '')
+    .replace(/[.,;:\s]+$/, '');
+
   const iconPrompt = [
     `1:1 square tightly framed head-and-shoulders dark-fantasy military-runepunk character icon of "${char.name}" (${char.title}), ${vis.genderPresentation}.`,
-    `Identity & Appearance: ${roleDescriptor}, Lv ${char.powerLevel} (${char.powerInfo?.classification || category}), ${vis.hair}, ${vis.eyes}, distinct facial bone structure reflecting ${char.personality || char.biography?.slice(0, 120) || 'measured authority'}, status: ${char.existenceStatus}.`,
+    `Identity & Appearance: ${roleDescriptor}, Lv ${char.powerLevel} (${char.powerInfo?.classification || category}), ${vis.hair}, ${vis.eyes}, distinct facial bone structure reflecting ${iconBioHint}, status: ${char.existenceStatus}.`,
     `Attire & Rim Lighting: authentic collar/pauldrons from ${kingdomLabel} accented by ${element} rim highlights.`,
     `Backdrop: ${setting}. High-detail 1024x1024 fantasy concept art realism, zero text, zero watermarks, zero generic cloned faces.`,
   ].join(' ');
