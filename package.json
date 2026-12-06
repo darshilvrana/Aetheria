@@ -15,7 +15,11 @@
     "validate": "node frontend/src/utils/validateWorldData.js",
     "build:manifest": "node scripts/buildCharacterManifest.mjs",
     "build:reliquary-manifest": "node scripts/buildReliquaryManifest.mjs",
+    "generate:artwork": "node scripts/generateAllArtwork.mjs",
     "test:backend": "npm --prefix backend test",
     "test": "node frontend/src/utils/validateWorldData.js && npm --prefix backend test"
+  },
+  "devDependencies": {
+    "@google/genai": "^3.7.0"
   }
 }
