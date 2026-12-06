@@ -27,6 +27,7 @@ import {
   CharacterPortrait,
   getDossierClassificationStamp,
 } from '../components/ui/CharacterVisual.jsx';
+import { ArtifactThumbnail } from '../components/ui/ArtifactVisual.jsx';
 import { AetheriaSelect } from '../components/ui/AetheriaSelect.jsx';
 import {
   Shield,
@@ -761,12 +762,15 @@ export function SupremeDetailsPage() {
                         key={art.id}
                         to={`/reliquary/${art.slug}`}
                         onClick={playClick}
-                        className="p-3 rounded-xl bg-void-950 border border-amber-500/30 hover:border-gold-400 transition-colors flex items-center justify-between gap-2"
+                        className="p-3 rounded-xl bg-void-950 border border-amber-500/30 hover:border-gold-400 transition-colors flex items-center justify-between gap-2.5"
                       >
-                        <div className="min-w-0">
-                          <div className="font-serif font-bold text-white truncate">{art.name}</div>
-                          <div className="text-[10.5px] font-mono text-emerald-400 truncate">
-                            {art.classification} • {art.conditionStatus}
+                        <div className="flex items-center gap-2.5 min-w-0">
+                          <ArtifactThumbnail artifact={art} size="sm" />
+                          <div className="min-w-0">
+                            <div className="font-serif font-bold text-white truncate">{art.name}</div>
+                            <div className="text-[10.5px] font-mono text-emerald-400 truncate">
+                              {art.classification} • {art.conditionStatus}
+                            </div>
                           </div>
                         </div>
                         <span className="font-mono text-[10px] font-bold text-gold-300 shrink-0">

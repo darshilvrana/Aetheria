@@ -12,6 +12,7 @@ import { resolveKingdomDossier } from '../data/worldGraph.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
 import { SaveToLibraryButton } from '../components/ui/SaveToLibraryButton.jsx';
 import { CharacterIcon } from '../components/ui/CharacterVisual.jsx';
+import { ArtifactThumbnail } from '../components/ui/ArtifactVisual.jsx';
 import { 
   Crown, 
   Shield, 
@@ -512,7 +513,10 @@ export function KingdomDetailsPage() {
                             onClick={playClick}
                             className="px-3 py-2 rounded-lg bg-void-900/90 border border-gray-800 hover:border-gold-500/50 transition-colors flex items-center justify-between gap-2 min-w-0"
                           >
-                            <span className="text-[11.5px] text-gray-200 truncate">{art.name}</span>
+                            <div className="flex items-center gap-2 min-w-0">
+                              <ArtifactThumbnail artifact={art} size="xs" />
+                              <span className="text-[11.5px] text-gray-200 truncate">{art.name}</span>
+                            </div>
                             <span className="font-mono text-[10px] text-gold-400 shrink-0">Lv {art.powerLevel}</span>
                           </Link>
                         ))}

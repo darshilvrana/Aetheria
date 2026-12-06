@@ -14,6 +14,7 @@
     "db:seed": "npm --prefix database run seed",
     "validate": "node frontend/src/utils/validateWorldData.js",
     "build:manifest": "node scripts/buildCharacterManifest.mjs",
+    "build:reliquary-manifest": "node scripts/buildReliquaryManifest.mjs",
     "test:backend": "npm --prefix backend test",
     "test": "node frontend/src/utils/validateWorldData.js && npm --prefix backend test"
   }

@@ -29,6 +29,7 @@ import { RUNES_DATA, RUNE_BY_ID } from '../data/runes.js';
 import { WARS_DATA, ACTIVE_FRONTLINES_DATA, HISTORICAL_BATTLES_DATA, FUTURE_BATTLES_DATA } from '../data/wars.js';
 import { CHAPTERS_DATA } from '../data/chapters.js';
 import { CHARACTER_MEDIA_BY_ID } from '../data/characterMedia.js';
+import { RELIQUARY_MEDIA_BY_ID } from '../data/reliquaryMedia.js';
 import { ALL_52_KINGDOMS, CONTINENTS_MAP_DATA } from '../data/worldMapData.js';
 import { resolveCharacterRunes } from '../data/worldGraph.js';
 import { ARTIFACTS_DATA, ARTIFACT_TIERS, ARTIFACT_CATEGORIES } from '../data/artifacts.js';
@@ -677,6 +678,70 @@ export function runWorldDataValidation() {
     };
   }
 
+  // Validate Reliquary manifest, folder categorization, unique filenames & disk files
+  const relManifestPath = path.join(repoRoot, 'images', 'reliquary', 'reliquary_manifest.json');
+  const relStatusPath = path.join(repoRoot, 'images', 'reliquary', 'generation_status.json');
+  let relMediaSummary = { manifestTotal: 0, primaryGenerated: 0, thumbGenerated: 0, pendingCount: 0 };
+
+  if (!fs.existsSync(relManifestPath) || !fs.existsSync(relStatusPath)) {
+    errors.push('Missing images/reliquary/reliquary_manifest.json or generation_status.json');
+  } else {
+    const relManifest = JSON.parse(fs.readFileSync(relManifestPath, 'utf8'));
+    const relStatus = JSON.parse(fs.readFileSync(relStatusPath, 'utf8'));
+    const relMap = new Map();
+    const usedRelPaths = new Set();
+    const artifactIdSet = new Set(ARTIFACTS_DATA.map((a) => a.id));
+
+    for (const item of relManifest.artifacts || []) {
+      if (relMap.has(item.id)) {
+        errors.push(`Duplicate Reliquary manifest ID: ${item.id}`);
+      }
+      relMap.set(item.id, item);
+
+      if (usedRelPaths.has(item.images?.primary)) {
+        errors.push(`Duplicate Reliquary primary image path: ${item.images?.primary}`);
+      }
+      usedRelPaths.add(item.images?.primary);
+
+      if (!item.images?.primary?.startsWith(`images/reliquary/${item.folder}/`)) {
+        errors.push(`Invalid Reliquary folder path for ${item.id}: ${item.images?.primary}`);
+      }
+      if (item.status?.primaryGenerated && !fs.existsSync(path.join(repoRoot, item.images.primary))) {
+        errors.push(`Reliquary manifest marks primaryGenerated=true but file missing: ${item.images.primary}`);
+      }
+      if (item.status?.thumbGenerated && !fs.existsSync(path.join(repoRoot, item.images.thumbnail))) {
+        errors.push(`Reliquary manifest marks thumbGenerated=true but file missing: ${item.images.thumbnail}`);
+      }
+    }
+
+    for (const art of ARTIFACTS_DATA) {
+      if (!relMap.has(art.id)) {
+        errors.push(`Canonical artifact ${art.id} (${art.name}) missing from reliquary_manifest.json`);
+      }
+    }
+
+    for (const [aid, relEntry] of Object.entries(RELIQUARY_MEDIA_BY_ID)) {
+      if (!artifactIdSet.has(aid)) {
+        errors.push(`reliquaryMedia.js references unknown artifact ID ${aid}`);
+      }
+      if (relEntry.primaryUrl) {
+        const diskPath = path.join(repoRoot, relEntry.primaryUrl.replace(/^\/+/, ''));
+        if (!fs.existsSync(diskPath)) errors.push(`reliquaryMedia primaryUrl missing on disk: ${relEntry.primaryUrl}`);
+      }
+      if (relEntry.thumbUrl) {
+        const diskPath = path.join(repoRoot, relEntry.thumbUrl.replace(/^\/+/, ''));
+        if (!fs.existsSync(diskPath)) errors.push(`reliquaryMedia thumbUrl missing on disk: ${relEntry.thumbUrl}`);
+      }
+    }
+
+    relMediaSummary = {
+      manifestTotal: (relManifest.artifacts || []).length,
+      primaryGenerated: relStatus.primaryImagesGenerated || 0,
+      thumbGenerated: relStatus.thumbnailsGenerated || 0,
+      pendingCount: relStatus.pendingPrimaryCount || 0,
+    };
+  }
+
   return {
     valid: errors.length === 0,
     errors,
@@ -707,6 +772,7 @@ export function runWorldDataValidation() {
       chaptersCount: CHAPTERS_DATA.length,
       mapKingdomsSynced: ALL_52_KINGDOMS.length,
       characterImageManifest: charMediaSummary,
+      reliquaryImageManifest: relMediaSummary,
     }
   };
 }

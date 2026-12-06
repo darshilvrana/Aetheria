@@ -6,6 +6,7 @@ import { resolveChapterDossier } from '../data/worldGraph.js';
 import { NOVEL_CONTINUITY_LEDGER } from '../data/novel/continuity.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
 import { useAuth } from '../context/AuthContext.jsx';
+import { ArtifactThumbnail } from '../components/ui/ArtifactVisual.jsx';
 import { apiClient } from '../services/api.js';
 import {
   FONT_FAMILY_OPTIONS,
@@ -1083,9 +1084,10 @@ export function ChapterReaderPage() {
                     <Link
                       key={art.id}
                       to={`/reliquary/${art.slug}`}
-                      className="px-2.5 py-1 rounded-lg bg-amber-500/10 border border-amber-500/35 text-amber-300 hover:bg-amber-500/20"
+                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-amber-500/10 border border-amber-500/35 text-amber-300 hover:bg-amber-500/20"
                     >
-                      ⚔ {art.name}
+                      <ArtifactThumbnail artifact={art} size="xs" className="!w-5 !h-5 !rounded" />
+                      <span>{art.name}</span>
                     </Link>
                   ))}
                 </div>

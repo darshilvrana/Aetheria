@@ -34,15 +34,26 @@ function aetheriaRootImagesPlugin() {
     closeBundle() {
       const charSrc = path.join(ROOT_IMAGES_DIR, 'characters');
       const distCharDest = path.resolve(__dirname, './dist/images/characters');
-      if (!fs.existsSync(charSrc)) return;
-
-      for (const sub of ['icons', 'full-body']) {
-        const fromDir = path.join(charSrc, sub);
-        const toDir = path.join(distCharDest, sub);
-        if (fs.existsSync(fromDir)) {
-          fs.mkdirSync(toDir, { recursive: true });
-          fs.cpSync(fromDir, toDir, { recursive: true, force: true });
+      if (fs.existsSync(charSrc)) {
+        for (const sub of ['icons', 'full-body']) {
+          const fromDir = path.join(charSrc, sub);
+          const toDir = path.join(distCharDest, sub);
+          if (fs.existsSync(fromDir)) {
+            fs.mkdirSync(toDir, { recursive: true });
+            fs.cpSync(fromDir, toDir, { recursive: true, force: true });
+          }
         }
+      }
+
+      const relSrc = path.join(ROOT_IMAGES_DIR, 'reliquary');
+      const distRelDest = path.resolve(__dirname, './dist/images/reliquary');
+      if (fs.existsSync(relSrc)) {
+        fs.mkdirSync(distRelDest, { recursive: true });
+        fs.cpSync(relSrc, distRelDest, {
+          recursive: true,
+          force: true,
+          filter: (srcPath) => !srcPath.toLowerCase().endsWith('.json'),
+        });
       }
     },
   };

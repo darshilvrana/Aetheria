@@ -18,8 +18,12 @@ import {
   Clock,
   ArrowUpDown,
   Building2,
+  UserCheck,
+  Hammer,
+  ShieldAlert,
 } from 'lucide-react';
 import { AetheriaSelect } from '../components/ui/AetheriaSelect.jsx';
+import { ArtifactThumbnail } from '../components/ui/ArtifactVisual.jsx';
 import {
   ARTIFACTS_DATA,
   ARTIFACT_TIERS,
@@ -46,6 +50,9 @@ export function ReliquaryPage() {
   const [selectedKingdom, setSelectedKingdom] = useState('all');
   const [selectedRune, setSelectedRune] = useState('all');
   const [selectedEra, setSelectedEra] = useState('all');
+  const [selectedStatus, setSelectedStatus] = useState('all');
+  const [selectedCreator, setSelectedCreator] = useState('all');
+  const [selectedOwner, setSelectedOwner] = useState('all');
   const [selectedArmory, setSelectedArmory] = useState(() => {
     const param = searchParams.get('armory');
     return param && ARMORIES_BY_ID[param] ? param : 'all';
@@ -78,6 +85,9 @@ export function ReliquaryPage() {
           kingdom: selectedKingdom === 'all' ? '' : selectedKingdom,
           rune: selectedRune === 'all' ? '' : selectedRune,
           era: selectedEra === 'all' ? '' : selectedEra,
+          status: selectedStatus === 'all' ? '' : selectedStatus,
+          creator: selectedCreator === 'all' ? '' : selectedCreator,
+          owner: selectedOwner === 'all' ? '' : selectedOwner,
           armory: selectedArmory === 'all' ? '' : selectedArmory,
           search: searchQuery.trim(),
           sort: sortBy,
@@ -106,11 +116,29 @@ export function ReliquaryPage() {
     selectedKingdom,
     selectedRune,
     selectedEra,
+    selectedStatus,
+    selectedCreator,
+    selectedOwner,
     selectedArmory,
     searchQuery,
     sortBy,
     page,
   ]);
+
+  const uniqueCreators = useMemo(
+    () => Array.from(new Set(ARTIFACTS_DATA.map((a) => a.creator).filter(Boolean))).sort((a, b) => a.localeCompare(b)),
+    []
+  );
+
+  const uniqueOwners = useMemo(
+    () => Array.from(new Set(ARTIFACTS_DATA.map((a) => a.currentOwnerName).filter(Boolean))).sort((a, b) => a.localeCompare(b)),
+    []
+  );
+
+  const uniqueStatuses = useMemo(
+    () => Array.from(new Set(ARTIFACTS_DATA.map((a) => a.conditionStatus).filter(Boolean))).sort((a, b) => a.localeCompare(b)),
+    []
+  );
 
   const localTierCounts = useMemo(() => {
     const counts = {};
@@ -130,6 +158,9 @@ export function ReliquaryPage() {
       if (selectedKingdom !== 'all' && !(art.associatedKingdomIds || []).includes(selectedKingdom)) return false;
       if (selectedRune !== 'all' && !(art.runeIds || []).includes(selectedRune)) return false;
       if (selectedEra !== 'all' && art.creationEraId !== selectedEra) return false;
+      if (selectedStatus !== 'all' && art.conditionStatus !== selectedStatus) return false;
+      if (selectedCreator !== 'all' && art.creator !== selectedCreator) return false;
+      if (selectedOwner !== 'all' && art.currentOwnerName !== selectedOwner) return false;
       if (selectedArmory !== 'all' && art.armoryId !== selectedArmory) return false;
       if (!q) return true;
       return (
@@ -154,6 +185,9 @@ export function ReliquaryPage() {
     selectedKingdom,
     selectedRune,
     selectedEra,
+    selectedStatus,
+    selectedCreator,
+    selectedOwner,
     selectedArmory,
     searchQuery,
     sortBy,
@@ -186,6 +220,9 @@ export function ReliquaryPage() {
     setSelectedKingdom('all');
     setSelectedRune('all');
     setSelectedEra('all');
+    setSelectedStatus('all');
+    setSelectedCreator('all');
+    setSelectedOwner('all');
     setSelectedArmory('all');
     setSearchParams({}, { replace: true });
     setSearchQuery('');
@@ -505,6 +542,66 @@ export function ReliquaryPage() {
             />
           </div>
 
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs font-mono">
+            <AetheriaSelect
+              ariaLabel="Filter by relic condition status"
+              icon={ShieldAlert}
+              variant="compact"
+              value={selectedStatus}
+              onChange={(val) => {
+                setSelectedStatus(val);
+                setPage(1);
+              }}
+              options={[
+                { value: 'all', label: 'All Relic Statuses', badge: `${uniqueStatuses.length}` },
+                ...uniqueStatuses.map((st) => ({
+                  value: st,
+                  label: st,
+                })),
+              ]}
+            />
+
+            <AetheriaSelect
+              ariaLabel="Filter by relic creator or forge"
+              icon={Hammer}
+              variant="compact"
+              searchable
+              searchPlaceholder="Search creator or artificer..."
+              value={selectedCreator}
+              onChange={(val) => {
+                setSelectedCreator(val);
+                setPage(1);
+              }}
+              options={[
+                { value: 'all', label: 'All Creators & Artificers', badge: `${uniqueCreators.length}` },
+                ...uniqueCreators.map((cr) => ({
+                  value: cr,
+                  label: cr,
+                })),
+              ]}
+            />
+
+            <AetheriaSelect
+              ariaLabel="Filter by current owner or custodian"
+              icon={UserCheck}
+              variant="compact"
+              searchable
+              searchPlaceholder="Search current holder or custodian..."
+              value={selectedOwner}
+              onChange={(val) => {
+                setSelectedOwner(val);
+                setPage(1);
+              }}
+              options={[
+                { value: 'all', label: 'All Current Holders', badge: `${uniqueOwners.length}` },
+                ...uniqueOwners.map((ow) => ({
+                  value: ow,
+                  label: ow,
+                })),
+              ]}
+            />
+          </div>
+
           <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-gray-400 border-t border-gray-800/80 pt-3">
             <span className="flex items-center gap-1.5">
               <Filter className="w-3.5 h-3.5 text-gold-400" /> Showing <strong className="text-white">{displayedItems.length}</strong> of{' '}
@@ -557,11 +654,14 @@ export function ReliquaryPage() {
               {compareArtifacts.map((art) => (
                 <div key={art.id} className="p-4 rounded-xl bg-void-950 border border-gray-800 space-y-2.5">
                   <div className="flex items-start justify-between gap-2">
-                    <div>
-                      <span className="text-[10px] font-mono text-gold-400 uppercase font-bold">{art.classification}</span>
-                      <h3 className="font-serif font-bold text-base text-white">{art.name}</h3>
+                    <div className="flex items-center gap-2.5 min-w-0">
+                      <ArtifactThumbnail artifact={art} size="sm" />
+                      <div className="min-w-0">
+                        <span className="text-[10px] font-mono text-gold-400 uppercase font-bold block truncate">{art.classification}</span>
+                        <h3 className="font-serif font-bold text-base text-white truncate">{art.name}</h3>
+                      </div>
                     </div>
-                    <span className="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/35 text-emerald-300 font-mono text-[10px] font-bold">
+                    <span className="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/35 text-emerald-300 font-mono text-[10px] font-bold shrink-0">
                       Lv {art.powerLevel}
                     </span>
                   </div>
@@ -614,6 +714,8 @@ export function ReliquaryPage() {
                       </span>
                     </div>
 
+                    <ArtifactThumbnail artifact={art} variant="card" />
+
                     <div>
                       <h2 className="font-serif font-extrabold text-lg text-white leading-snug">
                         {art.name}
@@ -626,6 +728,9 @@ export function ReliquaryPage() {
                     </p>
 
                     <div className="p-3 rounded-xl bg-void-950 border border-gray-800/80 space-y-1 text-[11px] font-mono">
+                      <div className="text-gray-400 truncate">
+                        <span className="text-gray-500">Creator:</span> {art.creator}
+                      </div>
                       <div className="text-gray-400 truncate">
                         <span className="text-gray-500">Origin:</span> {art.origin}
                       </div>

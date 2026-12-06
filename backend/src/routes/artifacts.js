@@ -13,6 +13,7 @@ export function createArtifactsRouter(pool) {
         continent = '',
         kingdom = '',
         rune = '',
+        creator = '',
         owner = '',
         era = '',
         armory = '',
@@ -45,9 +46,15 @@ export function createArtifactsRouter(pool) {
         params.push(String(status));
         conditions.push(`condition_status = $${params.length}`);
       }
+      if (creator) {
+        params.push(String(creator));
+        conditions.push(`payload->>'creator' = $${params.length}`);
+      }
       if (owner) {
         params.push(String(owner));
-        conditions.push(`(current_owner_id = $${params.length} OR original_owner_id = $${params.length})`);
+        conditions.push(
+          `(current_owner_id = $${params.length} OR original_owner_id = $${params.length} OR payload->>'currentOwnerName' = $${params.length})`
+        );
       }
       if (category) {
         params.push(JSON.stringify([String(category)]));

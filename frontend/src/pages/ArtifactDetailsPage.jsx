@@ -21,6 +21,7 @@ import { apiClient } from '../services/api.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
 import { SaveToLibraryButton } from '../components/ui/SaveToLibraryButton.jsx';
 import { CharacterIcon } from '../components/ui/CharacterVisual.jsx';
+import { ArtifactArtwork, ArtifactThumbnail } from '../components/ui/ArtifactVisual.jsx';
 
 export function ArtifactDetailsPage() {
   const { id } = useParams();
@@ -92,70 +93,81 @@ export function ArtifactDetailsPage() {
         </Link>
 
         {/* Hero Artifact Header Card */}
-        <div className="p-6 md:p-8 rounded-2xl bg-void-900 border border-gold-500/35 shadow-2xl space-y-5">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className={`px-3 py-1 rounded-full text-xs font-mono font-bold border ${tier?.badgeClass || 'bg-gold-500/15 text-gold-300 border-gold-500/40'}`}>
-                Tier {artifact.tierNumber} • {artifact.classification}
-              </span>
-              <span className="px-3 py-1 rounded-full text-xs font-mono font-bold bg-void-950 border border-gray-800 text-emerald-300">
-                Lv {artifact.powerLevel} ({artifact.powerRange})
-              </span>
-              <span className="px-3 py-1 rounded-full text-xs font-mono bg-void-950 border border-gray-800 text-gold-300">
-                Status: {artifact.conditionStatus}
-              </span>
+        <div className="p-6 md:p-8 rounded-2xl bg-void-900 border border-gold-500/35 shadow-2xl">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <div className="lg:col-span-4">
+              <ArtifactArtwork artifact={artifact} />
             </div>
 
-            <div className="flex flex-wrap items-center gap-1.5">
-              <SaveToLibraryButton
-                itemType="artifact"
-                itemId={artifact.id}
-                title={artifact.name}
-                subtitle={`Tier ${artifact.tierNumber} • Lv ${artifact.powerLevel}`}
-                href={`/reliquary/${artifact.slug}`}
-              />
-              {(artifact.categories || []).map((cat) => (
-                <span key={cat} className="px-2.5 py-0.5 rounded bg-void-950 border border-gray-800 text-[10.5px] font-mono text-gray-300">
-                  {cat}
-                </span>
-              ))}
-            </div>
-          </div>
+            <div className="lg:col-span-8 space-y-5">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className={`px-3 py-1 rounded-full text-xs font-mono font-bold border ${tier?.badgeClass || 'bg-gold-500/15 text-gold-300 border-gold-500/40'}`}>
+                    Tier {artifact.tierNumber} • {artifact.classification}
+                  </span>
+                  <span className="px-3 py-1 rounded-full text-xs font-mono font-bold bg-void-950 border border-gray-800 text-emerald-300">
+                    Lv {artifact.powerLevel} ({artifact.powerRange})
+                  </span>
+                  <span className="px-3 py-1 rounded-full text-xs font-mono bg-void-950 border border-gray-800 text-gold-300">
+                    Status: {artifact.conditionStatus}
+                  </span>
+                </div>
 
-          <div>
-            <span className="text-xs font-mono text-gold-400 uppercase tracking-widest block mb-1">
-              {artifact.alternateName}
-            </span>
-            <h1 className="font-serif text-3xl sm:text-4xl font-black text-white">
-              {artifact.name}
-            </h1>
-          </div>
-
-          <p className="text-sm sm:text-base text-gray-200 font-sans leading-relaxed">
-            {artifact.appearance}
-          </p>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-4 border-t border-gray-800 text-xs">
-            <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
-              <span className="text-[10px] font-mono uppercase text-gray-500 block">Material Composition</span>
-              <div className="text-gray-200 font-sans">{artifact.materialComposition}</div>
-            </div>
-            <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
-              <span className="text-[10px] font-mono uppercase text-gray-500 block">Creator &amp; Origin</span>
-              <div className="text-gray-200 font-sans">{artifact.creator} • {artifact.origin}</div>
-            </div>
-            <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
-              <span className="text-[10px] font-mono uppercase text-gray-500 block">Creation Date</span>
-              <div className="text-emerald-300 font-mono font-bold">
-                {artifact.creationDate || 'Era Record'}
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <SaveToLibraryButton
+                    itemType="artifact"
+                    itemId={artifact.id}
+                    title={artifact.name}
+                    subtitle={`Tier ${artifact.tierNumber} • Lv ${artifact.powerLevel}`}
+                    href={`/reliquary/${artifact.slug}`}
+                  />
+                  {(artifact.categories || []).map((cat) => (
+                    <span key={cat} className="px-2.5 py-0.5 rounded bg-void-950 border border-gray-800 text-[10.5px] font-mono text-gray-300">
+                      {cat}
+                    </span>
+                  ))}
+                </div>
               </div>
-              {artifact.creationDateType && (
-                <div className="text-[10px] font-mono text-gray-400">{artifact.creationDateType}</div>
-              )}
-            </div>
-            <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
-              <span className="text-[10px] font-mono uppercase text-gray-500 block">Historical Era</span>
-              <div className="text-gold-300 font-mono">{artifact.historicalPeriod}</div>
+
+              <div>
+                <span className="text-xs font-mono text-gold-400 uppercase tracking-widest block mb-1">
+                  {artifact.alternateName}
+                </span>
+                <h1 className="font-serif text-3xl sm:text-4xl font-black text-white">
+                  {artifact.name}
+                </h1>
+                <span className="text-xs font-mono text-emerald-400 block mt-1">
+                  {artifact.typeCategory}
+                </span>
+              </div>
+
+              <p className="text-sm sm:text-base text-gray-200 font-sans leading-relaxed">
+                {artifact.appearance}
+              </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-gray-800 text-xs">
+                <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
+                  <span className="text-[10px] font-mono uppercase text-gray-500 block">Material Composition</span>
+                  <div className="text-gray-200 font-sans">{artifact.materialComposition}</div>
+                </div>
+                <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
+                  <span className="text-[10px] font-mono uppercase text-gray-500 block">Creator &amp; Origin</span>
+                  <div className="text-gray-200 font-sans">{artifact.creator} • {artifact.origin}</div>
+                </div>
+                <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
+                  <span className="text-[10px] font-mono uppercase text-gray-500 block">Creation Date</span>
+                  <div className="text-emerald-300 font-mono font-bold">
+                    {artifact.creationDate || 'Era Record'}
+                  </div>
+                  {artifact.creationDateType && (
+                    <div className="text-[10px] font-mono text-gray-400">{artifact.creationDateType}</div>
+                  )}
+                </div>
+                <div className="p-3.5 rounded-xl bg-void-950 border border-gray-800 space-y-1">
+                  <span className="text-[10px] font-mono uppercase text-gray-500 block">Historical Era</span>
+                  <div className="text-gold-300 font-mono">{artifact.historicalPeriod}</div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -394,7 +406,7 @@ export function ArtifactDetailsPage() {
                 <div className="space-y-1.5">
                   <span className="text-[10px] font-mono uppercase text-gray-500 block">Recorded Conflicts</span>
                   {wars.map((w) => (
-                    <Link key={w.id} to="/wars" className="block text-rose-300 hover:underline">
+                    <Link key={w.id} to={`/wars/${w.id}`} className="block text-rose-300 hover:underline">
                       • {w.name}
                     </Link>
                   ))}
@@ -423,9 +435,12 @@ export function ArtifactDetailsPage() {
                       key={other.id}
                       to={`/reliquary/${other.slug}`}
                       onClick={playClick}
-                      className="flex items-center justify-between p-2.5 rounded-xl bg-void-950 border border-gray-800 hover:border-gold-500/50 transition-colors"
+                      className="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-void-950 border border-gray-800 hover:border-gold-500/50 transition-colors"
                     >
-                      <span className="text-gray-200 truncate mr-2">{other.name}</span>
+                      <div className="flex items-center gap-2 min-w-0">
+                        <ArtifactThumbnail artifact={other} size="xs" />
+                        <span className="text-gray-200 truncate">{other.name}</span>
+                      </div>
                       <span className="font-mono text-[10px] text-gold-400 shrink-0">Lv {other.powerLevel}</span>
                     </Link>
                   ))}

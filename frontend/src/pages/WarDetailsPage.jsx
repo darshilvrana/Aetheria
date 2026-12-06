@@ -7,6 +7,7 @@ import { getContinentName } from '../data/continents.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
 import { SaveToLibraryButton } from '../components/ui/SaveToLibraryButton.jsx';
 import { CharacterIcon } from '../components/ui/CharacterVisual.jsx';
+import { ArtifactThumbnail } from '../components/ui/ArtifactVisual.jsx';
 import {
   ArrowLeft,
   Crown,
@@ -443,8 +444,9 @@ export function WarDetailsPage() {
                   </span>
                   <div className="flex flex-wrap gap-1.5">
                     {artifacts.map((art) => (
-                      <Link key={art.id} to={`/reliquary/${art.slug}`} onClick={playClick} className="px-2.5 py-1 rounded-lg bg-void-950 border border-amber-500/30 hover:border-gold-400 text-amber-200 font-mono text-[10.5px]">
-                        {art.name} (Lv {art.powerLevel})
+                      <Link key={art.id} to={`/reliquary/${art.slug}`} onClick={playClick} className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-void-950 border border-amber-500/30 hover:border-gold-400 text-amber-200 font-mono text-[10.5px]">
+                        <ArtifactThumbnail artifact={art} size="xs" className="!w-5 !h-5 !rounded" />
+                        <span>{art.name} (Lv {art.powerLevel})</span>
                       </Link>
                     ))}
                     {runes.map((r) => (
