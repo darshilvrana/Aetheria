@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aetheria.wargame",
+      "sha256_cert_fingerprints": [
+        "A5:4C:4F:05:8B:64:4F:23:DC:C6:52:D2:23:F5:A1:83:E8:28:8E:8B:F7:E4:5D:DA:4D:95:65:25:01:5A:9E:60"
+      ]
+    }
+  }
+]
