@@ -20,6 +20,7 @@ import { getContinentName } from '../data/continents.js';
 import { apiClient } from '../services/api.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
 import { SaveToLibraryButton } from '../components/ui/SaveToLibraryButton.jsx';
+import { CharacterIcon } from '../components/ui/CharacterVisual.jsx';
 
 export function ArtifactDetailsPage() {
   const { id } = useParams();
@@ -299,8 +300,9 @@ export function ArtifactDetailsPage() {
                 <div>
                   <span className="text-[10px] font-mono uppercase text-gray-500 block">Original Owner</span>
                   {originalOwner ? (
-                    <Link to={`/supremes/${originalOwner.id}`} className="text-gold-300 font-semibold hover:underline">
-                      {originalOwner.name} (Lv {originalOwner.powerLevel})
+                    <Link to={`/supremes/${originalOwner.id}`} className="inline-flex items-center gap-2 text-gold-300 font-semibold hover:underline mt-1">
+                      <CharacterIcon character={originalOwner} size="xs" className="!w-6 !h-6" />
+                      <span>{originalOwner.name} (Lv {originalOwner.powerLevel})</span>
                     </Link>
                   ) : (
                     <span className="text-gray-200">{artifact.originalOwnerName}</span>
@@ -309,8 +311,9 @@ export function ArtifactDetailsPage() {
                 <div>
                   <span className="text-[10px] font-mono uppercase text-gray-500 block">Current Holder</span>
                   {currentOwner ? (
-                    <Link to={`/supremes/${currentOwner.id}`} className="text-emerald-300 font-semibold hover:underline">
-                      {currentOwner.name} (Lv {currentOwner.powerLevel})
+                    <Link to={`/supremes/${currentOwner.id}`} className="inline-flex items-center gap-2 text-emerald-300 font-semibold hover:underline mt-1">
+                      <CharacterIcon character={currentOwner} size="xs" className="!w-6 !h-6" />
+                      <span>{currentOwner.name} (Lv {currentOwner.powerLevel})</span>
                     </Link>
                   ) : (
                     <span className="text-gray-200">{artifact.currentOwnerName}</span>
@@ -402,8 +405,9 @@ export function ArtifactDetailsPage() {
                 <div className="space-y-1.5">
                   <span className="text-[10px] font-mono uppercase text-gray-500 block">Related Figures</span>
                   {relatedCharacters.map((c) => (
-                    <Link key={c.id} to={`/supremes/${c.id}`} className="block text-gold-300 hover:underline">
-                      • {c.name} (Lv {c.powerLevel})
+                    <Link key={c.id} to={`/supremes/${c.id}`} className="flex items-center gap-2 text-gold-300 hover:underline py-0.5">
+                      <CharacterIcon character={c} size="xs" className="!w-6 !h-6" />
+                      <span className="truncate">{c.name} (Lv {c.powerLevel})</span>
                     </Link>
                   ))}
                 </div>

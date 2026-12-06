@@ -893,11 +893,14 @@ export function SupremesSection() {
                             {ent.existenceStatus}
                           </span>
                         </div>
-                        <div>
-                          <h4 className="font-serif font-bold text-sm text-white truncate">{ent.name}</h4>
-                          <p className="text-[10.5px] font-mono text-emerald-400 truncate">
-                            {ent.kingdom?.name || ent.governmentAffiliation}
-                          </p>
+                        <div className="flex items-center gap-2.5">
+                          <CharacterIcon character={ent} size="sm" isMasked={Boolean(ent.isHiddenExistence && !compareIncludeHidden)} />
+                          <div className="min-w-0">
+                            <h4 className="font-serif font-bold text-sm text-white truncate">{ent.name}</h4>
+                            <p className="text-[10.5px] font-mono text-emerald-400 truncate">
+                              {ent.kingdom?.name || ent.governmentAffiliation}
+                            </p>
+                          </div>
                         </div>
                         <div className="flex items-center justify-between text-xs font-mono pt-1 border-t border-gray-800/80">
                           <span className="font-black text-gold-400">Lv {ent.powerLevel} / 999</span>
@@ -1370,6 +1373,7 @@ export function SupremesSection() {
                             {slot.isEstablished ? (
                               <div>
                                 <div className="flex flex-wrap items-center gap-2">
+                                  <CharacterIcon character={slot.entity} size="xs" />
                                   <button
                                     type="button"
                                     onClick={() => {

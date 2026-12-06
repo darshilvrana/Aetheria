@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { resolveCharacterDossier } from '../../data/worldGraph.js';
 import { useAudioContext } from '../../context/AudioContext.jsx';
-import { CharacterIcon } from './CharacterVisual.jsx';
+import { CharacterIcon, CharacterPortrait } from './CharacterVisual.jsx';
 import { User, ExternalLink } from 'lucide-react';
 
 const FEATURED_PROTAGONIST_CONFIG = [
@@ -164,8 +164,16 @@ export function CharactersSection() {
             </div>
           </div>
 
-          <div className="flex flex-col justify-center items-center text-center p-8 rounded-xl bg-gradient-to-br from-void-900 to-void-950 border border-gray-800">
-            <User className="w-20 h-20 text-gold-400/80 mb-4" />
+          <div className="flex flex-col justify-center items-center text-center p-6 rounded-xl bg-gradient-to-br from-void-900 to-void-950 border border-gray-800">
+            <CharacterPortrait
+              character={{
+                id: selectedChar.id,
+                name: selectedChar.name,
+                powerLevel: selectedChar.powerLevel,
+                avatarGradient: selectedChar.gradient,
+              }}
+              className="!max-w-[210px] mb-4"
+            />
             <h4 className="font-serif font-bold text-lg text-white">{selectedChar.name}</h4>
             <span className="text-xs font-mono text-gray-400 uppercase mt-1">{selectedChar.role}</span>
             <span className="mt-2 px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/35 text-xs font-mono text-gold-300 font-bold">
