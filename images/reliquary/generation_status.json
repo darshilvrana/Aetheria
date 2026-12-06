@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T14:04:08.124Z",
+  "generatedAt": "2026-12-06T18:25:18.891Z",
   "generationProvider": "Antigravity image-generator subagent",
   "generationQuotaNote": null,
   "totalArtifactsDiscovered": 535,
-  "primaryImagesGenerated": 2,
-  "thumbnailsGenerated": 2,
-  "pendingPrimaryCount": 533,
-  "pendingThumbnailCount": 533,
+  "primaryImagesGenerated": 10,
+  "thumbnailsGenerated": 10,
+  "pendingPrimaryCount": 525,
+  "pendingThumbnailCount": 525,
   "approvedArtifacts": 0,
   "websiteIntegrationStatus": "connected",
   "folderBreakdown": {
@@ -32,8 +32,8 @@
     },
     "weapons/bows": {
       "total": 79,
-      "primaryGenerated": 0,
-      "thumbGenerated": 0
+      "primaryGenerated": 2,
+      "thumbGenerated": 2
     },
     "weapons/axes": {
       "total": 17,
@@ -47,8 +47,8 @@
     },
     "weapons/other": {
       "total": 125,
-      "primaryGenerated": 0,
-      "thumbGenerated": 0
+      "primaryGenerated": 3,
+      "thumbGenerated": 3
     },
     "royal-regalia": {
       "total": 33,
@@ -62,8 +62,8 @@
     },
     "runepunk-instruments": {
       "total": 22,
-      "primaryGenerated": 0,
-      "thumbGenerated": 0
+      "primaryGenerated": 2,
+      "thumbGenerated": 2
     },
     "cursed-relics": {
       "total": 1,
@@ -77,8 +77,8 @@
     },
     "primordial-relics": {
       "total": 23,
-      "primaryGenerated": 2,
-      "thumbGenerated": 2
+      "primaryGenerated": 3,
+      "thumbGenerated": 3
     }
   },
   "tierBreakdown": {
@@ -89,13 +89,13 @@
     },
     "enhanced-mortal": {
       "total": 95,
-      "primaryGenerated": 0,
-      "thumbGenerated": 0
+      "primaryGenerated": 4,
+      "thumbGenerated": 4
     },
     "sovereign": {
       "total": 86,
-      "primaryGenerated": 0,
-      "thumbGenerated": 0
+      "primaryGenerated": 2,
+      "thumbGenerated": 2
     },
     "emperor": {
       "total": 76,
@@ -104,8 +104,8 @@
     },
     "saint": {
       "total": 64,
-      "primaryGenerated": 0,
-      "thumbGenerated": 0
+      "primaryGenerated": 1,
+      "thumbGenerated": 1
     },
     "demigod": {
       "total": 48,
@@ -119,11 +119,19 @@
     },
     "primordial-absolute": {
       "total": 23,
-      "primaryGenerated": 2,
-      "thumbGenerated": 2
+      "primaryGenerated": 3,
+      "thumbGenerated": 3
     }
   },
   "completedIds": [
+    "art-enh-lux-filament-lamp",
+    "art-enh-zero-compass",
+    "art-enh-nullified-carbine",
+    "art-enh-halo-cryo-collar",
+    "art-ldr-ldr-nad-7",
+    "art-sov-aurelia-lux-staff",
+    "art-saint-pier9-prism-key",
+    "art-ldr-hid-3",
     "art-prim-ch1-zero-tablet",
     "art-prim-zero-horizon-seal"
   ],
@@ -234,10 +242,6 @@
     "art-mort-k-vir-8-b",
     "art-mort-k-aeth-4-b",
     "art-mort-k-ash-1-b",
-    "art-enh-lux-filament-lamp",
-    "art-enh-zero-compass",
-    "art-enh-nullified-carbine",
-    "art-enh-halo-cryo-collar",
     "art-enh-3",
     "art-enh-63",
     "art-enh-43",
@@ -348,7 +352,6 @@
     "art-ldr-ldr-sol-4",
     "art-ldr-ldr-ash-8",
     "art-ldr-ldr-kael-7",
-    "art-ldr-ldr-nad-7",
     "art-3-16",
     "art-ldr-ldr-vir-7",
     "art-ldr-ldr-sol-7",
@@ -375,7 +378,6 @@
     "art-ldr-ldr-vir-5",
     "art-3-4",
     "art-ldr-ldr-kael-6",
-    "art-sov-aurelia-lux-staff",
     "art-ldr-ldr-ash-5",
     "art-ldr-ldr-nad-5",
     "art-ldr-ldr-sol-3",
@@ -501,7 +503,6 @@
     "art-5-14",
     "art-ldr-tr-vir-8",
     "art-5-26",
-    "art-saint-pier9-prism-key",
     "art-5-3",
     "art-ldr-tr-sol-10",
     "art-5-15",
@@ -659,7 +660,6 @@
     "art-8-11",
     "art-8-17",
     "art-8-6",
-    "art-8-12",
-    "art-ldr-hid-3"
+    "art-8-12"
   ]
 }

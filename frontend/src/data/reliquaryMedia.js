@@ -1174,10 +1174,10 @@ export const RELIQUARY_MEDIA_BY_ID = {
     "slug": "art-enh-lux-filament-lamp-recalibrated-copper-lux-filament-lamp",
     "name": "Recalibrated Copper Lux-Filament Lamp",
     "folder": "runepunk-instruments",
-    "primaryUrl": null,
-    "thumbUrl": null,
-    "hasPrimary": false,
-    "hasThumb": false,
+    "primaryUrl": "/images/reliquary/runepunk-instruments/art-enh-lux-filament-lamp-recalibrated-copper-lux-filament-lamp.jpg",
+    "thumbUrl": "/images/reliquary/thumbnails/runepunk-instruments/art-enh-lux-filament-lamp-recalibrated-copper-lux-filament-lamp.jpg",
+    "hasPrimary": true,
+    "hasThumb": true,
     "alt": "Recalibrated Copper Lux-Filament Lamp — Enhanced Mortal Artifacts (Enhanced Mortal)"
   },
   "art-enh-zero-compass": {
@@ -1185,10 +1185,10 @@ export const RELIQUARY_MEDIA_BY_ID = {
     "slug": "art-enh-zero-compass-halo-survey-mana-caliper-brass-compass",
     "name": "Halo Survey Mana-Caliper & Brass Compass",
     "folder": "runepunk-instruments",
-    "primaryUrl": null,
-    "thumbUrl": null,
-    "hasPrimary": false,
-    "hasThumb": false,
+    "primaryUrl": "/images/reliquary/runepunk-instruments/art-enh-zero-compass-halo-survey-mana-caliper-brass-compass.jpg",
+    "thumbUrl": "/images/reliquary/thumbnails/runepunk-instruments/art-enh-zero-compass-halo-survey-mana-caliper-brass-compass.jpg",
+    "hasPrimary": true,
+    "hasThumb": true,
     "alt": "Halo Survey Mana-Caliper & Brass Compass — Enhanced Mortal Artifacts (Enhanced Mortal)"
   },
   "art-enh-nullified-carbine": {
@@ -1196,10 +1196,10 @@ export const RELIQUARY_MEDIA_BY_ID = {
     "slug": "art-enh-nullified-carbine-nullified-ignis-primer-carbine",
     "name": "Nullified Ignis-Primer Carbine",
     "folder": "weapons/bows",
-    "primaryUrl": null,
-    "thumbUrl": null,
-    "hasPrimary": false,
-    "hasThumb": false,
+    "primaryUrl": "/images/reliquary/weapons/bows/art-enh-nullified-carbine-nullified-ignis-primer-carbine.jpg",
+    "thumbUrl": "/images/reliquary/thumbnails/weapons/bows/art-enh-nullified-carbine-nullified-ignis-primer-carbine.jpg",
+    "hasPrimary": true,
+    "hasThumb": true,
     "alt": "Nullified Ignis-Primer Carbine — Enhanced Mortal Artifacts (Enhanced Mortal)"
   },
   "art-enh-halo-cryo-collar": {
@@ -1207,10 +1207,10 @@ export const RELIQUARY_MEDIA_BY_ID = {
     "slug": "art-enh-halo-cryo-collar-severed-340-psi-cryo-return-collar",
     "name": "Severed 340 PSI Cryo-Return Collar",
     "folder": "weapons/other",
-    "primaryUrl": null,
-    "thumbUrl": null,
-    "hasPrimary": false,
-    "hasThumb": false,
+    "primaryUrl": "/images/reliquary/weapons/other/art-enh-halo-cryo-collar-severed-340-psi-cryo-return-collar.jpg",
+    "thumbUrl": "/images/reliquary/thumbnails/weapons/other/art-enh-halo-cryo-collar-severed-340-psi-cryo-return-collar.jpg",
+    "hasPrimary": true,
+    "hasThumb": true,
     "alt": "Severed 340 PSI Cryo-Return Collar — Enhanced Mortal Artifacts (Enhanced Mortal)"
   },
   "art-enh-3": {
@@ -2428,10 +2428,10 @@ export const RELIQUARY_MEDIA_BY_ID = {
     "slug": "art-ldr-ldr-nad-7-long-range-aerial-rail-rifle",
     "name": "Long-Range Aerial Rail-Rifle",
     "folder": "weapons/bows",
-    "primaryUrl": null,
-    "thumbUrl": null,
-    "hasPrimary": false,
-    "hasThumb": false,
+    "primaryUrl": "/images/reliquary/weapons/bows/art-ldr-ldr-nad-7-long-range-aerial-rail-rifle.jpg",
+    "thumbUrl": "/images/reliquary/thumbnails/weapons/bows/art-ldr-ldr-nad-7-long-range-aerial-rail-rifle.jpg",
+    "hasPrimary": true,
+    "hasThumb": true,
     "alt": "Long-Range Aerial Rail-Rifle — Sovereign Artifacts (Sovereign)"
   },
   "art-3-16": {
@@ -2725,10 +2725,10 @@ export const RELIQUARY_MEDIA_BY_ID = {
     "slug": "art-sov-aurelia-lux-staff-sovereign-lux-staff-of-halo-monoliths",
     "name": "Sovereign Lux-Staff of Halo Monoliths",
     "folder": "weapons/other",
-    "primaryUrl": null,
-    "thumbUrl": null,
-    "hasPrimary": false,
-    "hasThumb": false,
+    "primaryUrl": "/images/reliquary/weapons/other/art-sov-aurelia-lux-staff-sovereign-lux-staff-of-halo-monoliths.jpg",
+    "thumbUrl": "/images/reliquary/thumbnails/weapons/other/art-sov-aurelia-lux-staff-sovereign-lux-staff-of-halo-monoliths.jpg",
+    "hasPrimary": true,
+    "hasThumb": true,
     "alt": "Sovereign Lux-Staff of Halo Monoliths — Sovereign Artifacts (Sovereign)"
   },
   "art-ldr-ldr-ash-5": {
@@ -4111,10 +4111,10 @@ export const RELIQUARY_MEDIA_BY_ID = {
     "slug": "art-saint-pier9-prism-key-silver-winged-prism-key-of-pier-nine",
     "name": "Silver Winged-Prism Key of Pier Nine",
     "folder": "weapons/other",
-    "primaryUrl": null,
-    "thumbUrl": null,
-    "hasPrimary": false,
-    "hasThumb": false,
+    "primaryUrl": "/images/reliquary/weapons/other/art-saint-pier9-prism-key-silver-winged-prism-key-of-pier-nine.jpg",
+    "thumbUrl": "/images/reliquary/thumbnails/weapons/other/art-saint-pier9-prism-key-silver-winged-prism-key-of-pier-nine.jpg",
+    "hasPrimary": true,
+    "hasThumb": true,
     "alt": "Silver Winged-Prism Key of Pier Nine — Saint-Tier Artifacts (Saint-Tier)"
   },
   "art-5-3": {
@@ -5860,10 +5860,10 @@ export const RELIQUARY_MEDIA_BY_ID = {
     "slug": "art-ldr-hid-3-the-great-ring-of-genesis",
     "name": "The Great Ring of Genesis",
     "folder": "primordial-relics",
-    "primaryUrl": null,
-    "thumbUrl": null,
-    "hasPrimary": false,
-    "hasThumb": false,
+    "primaryUrl": "/images/reliquary/primordial-relics/art-ldr-hid-3-the-great-ring-of-genesis.jpg",
+    "thumbUrl": "/images/reliquary/thumbnails/primordial-relics/art-ldr-hid-3-the-great-ring-of-genesis.jpg",
+    "hasPrimary": true,
+    "hasThumb": true,
     "alt": "The Great Ring of Genesis — Primordial / Absolute Artifacts (Primordial / Absolute)"
   },
   "art-prim-ch1-zero-tablet": {
