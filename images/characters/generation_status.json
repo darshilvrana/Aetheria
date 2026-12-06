@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T13:46:47.806Z",
+  "generatedAt": "2026-12-06T13:56:51.579Z",
   "generationProvider": "Antigravity image-generator subagent (Google Flow MCP unavailable in local environment)",
   "totalCharactersDiscovered": 137,
-  "iconsGenerated": 2,
-  "fullBodyImagesGenerated": 3,
-  "charactersWithBothImages": 2,
-  "pendingImageCount": 269,
+  "iconsGenerated": 3,
+  "fullBodyImagesGenerated": 4,
+  "charactersWithBothImages": 3,
+  "pendingImageCount": 267,
   "failedGenerations": 0,
   "approvedCharacters": 0,
   "websiteIntegrationStatus": "connected",
@@ -18,9 +18,9 @@
     },
     "monarchs": {
       "total": 21,
-      "icons": 1,
-      "fullBody": 2,
-      "complete": 1
+      "icons": 2,
+      "fullBody": 3,
+      "complete": 2
     },
     "commanders": {
       "total": 14,
@@ -61,6 +61,7 @@
   },
   "completedCharacterIds": [
     "ldr-sol-1",
+    "ldr-sol-3",
     "tr-aeth-1"
   ],
   "pendingCharacters": [
@@ -68,15 +69,6 @@
       "characterId": "ldr-sol-2",
       "name": "Margrave Kaelen Valerius",
       "category": "commanders",
-      "missing": [
-        "icon",
-        "fullBody"
-      ]
-    },
-    {
-      "characterId": "ldr-sol-3",
-      "name": "Grand Duchess Seraphina Lightbringer",
-      "category": "monarchs",
       "missing": [
         "icon",
         "fullBody"

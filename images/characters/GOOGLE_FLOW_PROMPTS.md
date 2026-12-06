@@ -54,8 +54,8 @@
 
 ### 3. Grand Duchess Seraphina Lightbringer — *Lady of the Radiant Veil*
 - **ID:** `ldr-sol-3` | **Lv 82** (Sovereign-Class Mortal) | **Realm:** Grand Duchy of Luminis | **Weapon:** Prismatic Scepter of Dawn
-- **Icon Status:** `PENDING` → Save to: `images/characters/icons/monarchs/seraphina-lightbringer-icon.jpg` *(Aspect Ratio: `1:1`)*
-- **Full-Body Status:** `PENDING` → Save to: `images/characters/full-body/monarchs/seraphina-lightbringer-full-body.jpg` *(Aspect Ratio: `2:3`)*
+- **Icon Status:** `ALREADY GENERATED` → Save to: `images/characters/icons/monarchs/seraphina-lightbringer-icon.jpg` *(Aspect Ratio: `1:1`)*
+- **Full-Body Status:** `ALREADY GENERATED` → Save to: `images/characters/full-body/monarchs/seraphina-lightbringer-full-body.jpg` *(Aspect Ratio: `2:3`)*
 
 **Prompt 1 — Full-Body Character (`2:3`)**
 ```text
