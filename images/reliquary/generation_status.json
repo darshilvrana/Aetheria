@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T13:49:17.285Z",
+  "generatedAt": "2026-12-06T14:04:08.124Z",
   "generationProvider": "Antigravity image-generator subagent",
-  "generationQuotaNote": "Blocked by HTTP 429 RESOURCE_EXHAUSTED (~2h57m quota cooldown verified at 2026-12-06T10:08Z); slots, prompts, and website integration ready for batch rendering upon quota reset.",
+  "generationQuotaNote": null,
   "totalArtifactsDiscovered": 535,
-  "primaryImagesGenerated": 0,
-  "thumbnailsGenerated": 0,
-  "pendingPrimaryCount": 535,
-  "pendingThumbnailCount": 535,
+  "primaryImagesGenerated": 2,
+  "thumbnailsGenerated": 2,
+  "pendingPrimaryCount": 533,
+  "pendingThumbnailCount": 533,
   "approvedArtifacts": 0,
   "websiteIntegrationStatus": "connected",
   "folderBreakdown": {
@@ -77,8 +77,8 @@
     },
     "primordial-relics": {
       "total": 23,
-      "primaryGenerated": 0,
-      "thumbGenerated": 0
+      "primaryGenerated": 2,
+      "thumbGenerated": 2
     }
   },
   "tierBreakdown": {
@@ -119,11 +119,14 @@
     },
     "primordial-absolute": {
       "total": 23,
-      "primaryGenerated": 0,
-      "thumbGenerated": 0
+      "primaryGenerated": 2,
+      "thumbGenerated": 2
     }
   },
-  "completedIds": [],
+  "completedIds": [
+    "art-prim-ch1-zero-tablet",
+    "art-prim-zero-horizon-seal"
+  ],
   "pendingIds": [
     "art-mort-k-sol-1-a",
     "art-mort-k-nad-5-a",
@@ -657,8 +660,6 @@
     "art-8-17",
     "art-8-6",
     "art-8-12",
-    "art-ldr-hid-3",
-    "art-prim-ch1-zero-tablet",
-    "art-prim-zero-horizon-seal"
+    "art-ldr-hid-3"
   ]
 }

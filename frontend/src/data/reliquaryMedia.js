@@ -5871,10 +5871,10 @@ export const RELIQUARY_MEDIA_BY_ID = {
     "slug": "art-prim-ch1-zero-tablet-the-subterranean-zero-tablet-of-halo",
     "name": "The Subterranean Zero-Tablet of Halo",
     "folder": "primordial-relics",
-    "primaryUrl": null,
-    "thumbUrl": null,
-    "hasPrimary": false,
-    "hasThumb": false,
+    "primaryUrl": "/images/reliquary/primordial-relics/art-prim-ch1-zero-tablet-the-subterranean-zero-tablet-of-halo.jpg",
+    "thumbUrl": "/images/reliquary/thumbnails/primordial-relics/art-prim-ch1-zero-tablet-the-subterranean-zero-tablet-of-halo.jpg",
+    "hasPrimary": true,
+    "hasThumb": true,
     "alt": "The Subterranean Zero-Tablet of Halo — Primordial / Absolute Artifacts (Primordial / Absolute)"
   },
   "art-prim-zero-horizon-seal": {
@@ -5882,10 +5882,10 @@ export const RELIQUARY_MEDIA_BY_ID = {
     "slug": "art-prim-zero-horizon-seal-unwritten-horizon-axiom-seal",
     "name": "Unwritten Horizon Axiom Seal",
     "folder": "primordial-relics",
-    "primaryUrl": null,
-    "thumbUrl": null,
-    "hasPrimary": false,
-    "hasThumb": false,
+    "primaryUrl": "/images/reliquary/primordial-relics/art-prim-zero-horizon-seal-unwritten-horizon-axiom-seal.jpg",
+    "thumbUrl": "/images/reliquary/thumbnails/primordial-relics/art-prim-zero-horizon-seal-unwritten-horizon-axiom-seal.jpg",
+    "hasPrimary": true,
+    "hasThumb": true,
     "alt": "Unwritten Horizon Axiom Seal — Primordial / Absolute Artifacts (Primordial / Absolute)"
   }
 };
