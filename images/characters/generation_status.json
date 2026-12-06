@@ -1,0 +1,1290 @@
+{
+  "generatedAt": "2026-12-06T09:52:59.763Z",
+  "generationProvider": "Antigravity image-generator subagent (Google Flow MCP unavailable in local environment)",
+  "totalCharactersDiscovered": 137,
+  "iconsGenerated": 1,
+  "fullBodyImagesGenerated": 2,
+  "charactersWithBothImages": 1,
+  "pendingImageCount": 271,
+  "failedGenerations": 0,
+  "approvedCharacters": 0,
+  "websiteIntegrationStatus": "connected",
+  "categoryBreakdown": {
+    "protagonist": {
+      "total": 1,
+      "icons": 1,
+      "fullBody": 1,
+      "complete": 1
+    },
+    "monarchs": {
+      "total": 21,
+      "icons": 0,
+      "fullBody": 1,
+      "complete": 0
+    },
+    "commanders": {
+      "total": 14,
+      "icons": 0,
+      "fullBody": 0,
+      "complete": 0
+    },
+    "legendary_beings": {
+      "total": 21,
+      "icons": 0,
+      "fullBody": 0,
+      "complete": 0
+    },
+    "saints": {
+      "total": 27,
+      "icons": 0,
+      "fullBody": 0,
+      "complete": 0
+    },
+    "demigods": {
+      "total": 22,
+      "icons": 0,
+      "fullBody": 0,
+      "complete": 0
+    },
+    "gods": {
+      "total": 14,
+      "icons": 0,
+      "fullBody": 0,
+      "complete": 0
+    },
+    "other_characters": {
+      "total": 17,
+      "icons": 0,
+      "fullBody": 0,
+      "complete": 0
+    }
+  },
+  "completedCharacterIds": [
+    "tr-aeth-1"
+  ],
+  "pendingCharacters": [
+    {
+      "characterId": "ldr-sol-1",
+      "name": "Emperor Valerius Caesar",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-sol-2",
+      "name": "Margrave Kaelen Valerius",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-sol-3",
+      "name": "Grand Duchess Seraphina Lightbringer",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-sol-4",
+      "name": "Premier Cassian Blade",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-sol-5",
+      "name": "High Patriarch Soren Lightbender",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-sol-6",
+      "name": "Prince Alistair Crown",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-sol-7",
+      "name": "Arch-Duchess Gweneth Sol",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-sol-8",
+      "name": "High Commander Gideon Ironheart",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-kael-1",
+      "name": "High-King Thorgar Ironbeard",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-kael-2",
+      "name": "Queen Lyra Frostborne",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-kael-3",
+      "name": "Warlord Ragnar Bloodaxe",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-kael-4",
+      "name": "Chieftain Magnus Steelward",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-kael-5",
+      "name": "High Chancellor Isolda Glacius",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-kael-6",
+      "name": "High Jarl Ulric Frostfury",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-kael-7",
+      "name": "Lady Astrid Stormshield",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-kael-8",
+      "name": "Governor Barek Ironfist",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-vir-1",
+      "name": "Arch-Druidess Elora Leafwhisper",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-vir-2",
+      "name": "Matriarch Aria Botanica",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-vir-3",
+      "name": "Prime Architect Rowan Wildhart",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-vir-4",
+      "name": "Prince Theron Earthshaker",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-vir-5",
+      "name": "Ranger General Sylvia Windrunner",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-vir-6",
+      "name": "Duchess Freya Iceheart",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-vir-7",
+      "name": "High Elder Gaea Whisperer",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-vir-8",
+      "name": "Guildmaster Kael Stormblade",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-ash-1",
+      "name": "Arch-Marshal Vorak the Undying",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-ash-2",
+      "name": "High Forgeking Vitus Forgeking",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-ash-3",
+      "name": "Warlord Drakon Emberfall",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-ash-4",
+      "name": "Director Ignis Blackwood",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-ash-5",
+      "name": "Supreme Engineer Balthazar Drake",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-ash-6",
+      "name": "Lady Hilda Dragonshield",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-ash-7",
+      "name": "General Marcus Blastward",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-ash-8",
+      "name": "High Overseer Kira Shadowflame",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-nad-1",
+      "name": "Grand Admiral Tariq Al-Nadir",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-nad-2",
+      "name": "Sky Princess Zephyrina Aeros",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-nad-3",
+      "name": "Commodore Evander Skyguard",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-nad-4",
+      "name": "High Trader Nadir Windwhisper",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-nad-5",
+      "name": "Arch-Mechanist Orion Starfire",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-nad-6",
+      "name": "Captain Vivienne Du Pont",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-nad-7",
+      "name": "Commander Caelus Stratos",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-umb-1",
+      "name": "Shadow Sovereign Vespera Nightshade",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-umb-2",
+      "name": "Dreadlord Malakor Shadowweaver",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-umb-3",
+      "name": "Master Zarek Nightstalker",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-umb-4",
+      "name": "Baron Varian Darkblade",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-umb-5",
+      "name": "High Infiltrator Corvus Ravenshade",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-umb-6",
+      "name": "Mistress Maeve Duskweaver",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-umb-7",
+      "name": "Shadow Envoy Nyx Voidborn",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-aeth-1",
+      "name": "Zenith Sovereign",
+      "category": "monarchs",
+      "missing": [
+        "icon"
+      ]
+    },
+    {
+      "characterId": "ldr-aeth-2",
+      "name": "Arch-Oracle Morrgath Voidlord",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-aeth-3",
+      "name": "Grand Lady Celestia Starling",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-aeth-4",
+      "name": "High Scholar Aurelia Sunforge",
+      "category": "other_characters",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-aeth-5",
+      "name": "King Lucius Voidwalker",
+      "category": "monarchs",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "ldr-aeth-6",
+      "name": "Lord Warden Helena Sunstrider",
+      "category": "commanders",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "hid-1",
+      "name": "The Primordial Void Leviathan",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "hid-2",
+      "name": "The First Sun Arch-Ascendant",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "hid-nad",
+      "name": "Zephyros the Cloud-Sovereign Wyrm",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "hid-kael",
+      "name": "Ymir-Vane the Frost-Titan",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "hid-vir",
+      "name": "Silveth-Aer, Mother of World-Trees",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "hid-ash",
+      "name": "Ignis-Khor, The World-Core Forge Titan",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "hid-3",
+      "name": "Ouroboros the World-Eater",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-sol-1",
+      "name": "Aurelius Sol-Invictus",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-sol-2",
+      "name": "Lady Theodora of the White Prism",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-sol-3",
+      "name": "General Cassius Dawnbreaker",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-sol-4",
+      "name": "Seraphim-04, The Gilded Cherub",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-sol-5",
+      "name": "Valeria Ash-Crown",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-sol-6",
+      "name": "Saintess Helena Mercy-Tear",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-sol-7",
+      "name": "Sir Roland of the Unbent Knee",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-sol-8",
+      "name": "Magister Orin the Coin-Wraith",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-sol-9",
+      "name": "Saint Calista of the Ember Mirror",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-sol-10",
+      "name": "Kaelor Vane, The Glass Paladin",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-sol-11",
+      "name": "Vesper-Sol the Twin-Crowned Chimera",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-kael-1",
+      "name": "Skadi-Norr, The Pale Ocean Mother",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-kael-2",
+      "name": "Jarl Haldor World-Splitter",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-kael-3",
+      "name": "Valkyrie Sigrun of the Eternal Storm",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-kael-4",
+      "name": "Boreas the White-Beard Wyrm",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-kael-5",
+      "name": "Saint-Seeress Astrid of the Boreal Auroras",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-kael-6",
+      "name": "Kael-Thas of the Iron Anvil",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-kael-7",
+      "name": "Warden Ulfhednar Fenris-Bane",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-kael-8",
+      "name": "Master Engineer Torvald Steam-Heart",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-kael-9",
+      "name": "Admiral Leif the Horizon-Breaker",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-kael-10",
+      "name": "Kaelen-Vorr, The Shattered Ice-Golem",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-kael-11",
+      "name": "Morvenna the Frost-Bitten Hag",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-vir-1",
+      "name": "Mycelior the Deep-Mind",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-vir-2",
+      "name": "Oberon the Verdant Stag-King",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-vir-3",
+      "name": "Dryad-Matron Alura Mossvein",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-vir-4",
+      "name": "Arch-Ranger Lycanthrope Vorn",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-vir-5",
+      "name": "Saint Galen the Seed-Keeper",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-vir-6",
+      "name": "Chimera-Prime Synthesis IX",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-vir-7",
+      "name": "Corsair-Druidess Morgana Tide-Root",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-vir-8",
+      "name": "Elder Thornback, The Moss Colossus",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-vir-9",
+      "name": "Vesper-Vine, The Silent Strangler",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-vir-10",
+      "name": "Goliath of the Root-Gate",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-vir-11",
+      "name": "Aurelia Amber-Wing",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-ash-1",
+      "name": "Malakor-Rex, The Obsidian Wyrm-Father",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-ash-2",
+      "name": "Vulcanus Prime, The Cinder Emperor",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-ash-3",
+      "name": "Ignis-Valkyrie Pyrrha the Unquenched",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-ash-4",
+      "name": "Hephaestus-VII, The Living Anvil",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-ash-5",
+      "name": "Marshal Kane of the Black Powder",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-ash-6",
+      "name": "Lady Carmilla of Dark Smoke",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-ash-7",
+      "name": "Automaton Colossus \"Brimstone-Zero\"",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-ash-8",
+      "name": "Pyro-Saint Marcus Salt-Burner",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-ash-9",
+      "name": "Brynhild the Basalt Valkyrie",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-ash-10",
+      "name": "Magma-Wraith Vaelor",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-ash-11",
+      "name": "Khor-Drak, The Sunken Slag-Fiend",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-nad-1",
+      "name": "Aiolos-Thal, The High Firmament Breath",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-nad-2",
+      "name": "Sovereign-Wing Seraphael of Altair",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-nad-3",
+      "name": "Arch-Skywright Iskandar Al-Nadir",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-nad-4",
+      "name": "The Cloud-Ship Sovereign \"Celestial Leviathan\"",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-nad-5",
+      "name": "Vayu-Raja, The Stratospheric Hermit",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-nad-6",
+      "name": "Doctor Archimedes Hover",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-nad-7",
+      "name": "Tempest-Baron Redbeard Corvus",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-nad-8",
+      "name": "Matron Sylphina Trade-Wind",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-nad-9",
+      "name": "Gale-Seraph Kaelis of Cloud 9",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-nad-10",
+      "name": "Tempest-Behemoth \"Oculus Rex\"",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-nad-11",
+      "name": "Wind-Walker Lyra the Cloud-Bound",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-umb-1",
+      "name": "Nyx-Eternum, The Sleepless Abyss",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-umb-2",
+      "name": "Erebus Nightshade-Origin",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-umb-3",
+      "name": "Malphasia, Mother of Black Alchemy",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-umb-4",
+      "name": "First Mask \"Zero\", The Unseen Emperor",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-umb-5",
+      "name": "Moros the Hollow Warden",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-umb-6",
+      "name": "Valkor of the Velvet Mirage",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-umb-7",
+      "name": "The Whispering Raven-Oracle",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-umb-8",
+      "name": "Lord Nocturne the Bone-Inquisitor",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-umb-9",
+      "name": "Sable of the Inverted Spire",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-umb-10",
+      "name": "Kaelgor the Deep-Sea Drill Serpent",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-umb-11",
+      "name": "Shadow-Cantor Lirien",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-aeth-2",
+      "name": "Celestia Prime, The Starlight Weaver",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-aeth-3",
+      "name": "Aureon the Chronos-Prism",
+      "category": "gods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-aeth-4",
+      "name": "First Arbiter Solon the Fair",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-aeth-5",
+      "name": "Vanguard Seraphia Sky-Spear",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-aeth-6",
+      "name": "Arch-Scribe Thoth of Halo Monoliths",
+      "category": "demigods",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-aeth-7",
+      "name": "King Valen the Mirror-Crowned",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-aeth-8",
+      "name": "Saintess Lumina of the Unseen Pillar",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-aeth-9",
+      "name": "Choir-Master Ezekiel Prism-Voice",
+      "category": "saints",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-aeth-10",
+      "name": "Construct-Judge \"Sanctum Alpha\"",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-aeth-11",
+      "name": "Pilgrim Icarus of Fallen Stars",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    },
+    {
+      "characterId": "tr-aeth-12",
+      "name": "Herald Vesper-Lux",
+      "category": "legendary_beings",
+      "missing": [
+        "icon",
+        "fullBody"
+      ]
+    }
+  ]
+}

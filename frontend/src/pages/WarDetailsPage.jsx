@@ -6,6 +6,7 @@ import { CONTINENTS_WITH_AREAS } from '../data/worldMapData.js';
 import { getContinentName } from '../data/continents.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
 import { SaveToLibraryButton } from '../components/ui/SaveToLibraryButton.jsx';
+import { CharacterIcon } from '../components/ui/CharacterVisual.jsx';
 import {
   ArrowLeft,
   Crown,
@@ -404,8 +405,9 @@ export function WarDetailsPage() {
                 </span>
                 <div className="flex flex-wrap gap-1.5">
                   {commanders.map((c) => (
-                    <Link key={c.id} to={`/supremes/${c.id}`} onClick={playClick} className="px-2.5 py-1 rounded-lg bg-void-950 border border-gray-800 hover:border-gold-400 text-gray-200 hover:text-gold-300 font-mono text-[11px]">
-                      {c.name} (Lv {c.powerLevel})
+                    <Link key={c.id} to={`/supremes/${c.id}`} onClick={playClick} className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-void-950 border border-gray-800 hover:border-gold-400 text-gray-200 hover:text-gold-300 font-mono text-[11px]">
+                      <CharacterIcon character={c} size="xs" className="!w-5 !h-5 !rounded-md !text-[9px]" />
+                      <span>{c.name} (Lv {c.powerLevel})</span>
                     </Link>
                   ))}
                 </div>

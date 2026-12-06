@@ -1,14 +1,55 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-import path from 'path';
-import { fileURLToPath } from 'url';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+const ROOT_IMAGES_DIR = path.resolve(__dirname, '../images');
 
-// https://vitejs.dev/config/
+function aetheriaRootImagesPlugin() {
+  const mimeByExt = {
+    '.jpg': 'image/jpeg',
+    '.jpeg': 'image/jpeg',
+    '.png': 'image/png',
+    '.webp': 'image/webp',
+    '.svg': 'image/svg+xml',
+  };
+
+  return {
+    name: 'aetheria-root-images',
+    configureServer(server) {
+      server.middlewares.use('/images', (req, res, next) => {
+        const cleanUrl = (req.url || '/').split('?')[0].replace(/^\/+/, '');
+        const target = path.resolve(ROOT_IMAGES_DIR, cleanUrl);
+        if (!target.startsWith(ROOT_IMAGES_DIR) || !fs.existsSync(target) || fs.statSync(target).isDirectory()) {
+          return next();
+        }
+        const ext = path.extname(target).toLowerCase();
+        res.setHeader('Content-Type', mimeByExt[ext] || 'application/octet-stream');
+        fs.createReadStream(target).pipe(res);
+      });
+    },
+    closeBundle() {
+      const charSrc = path.join(ROOT_IMAGES_DIR, 'characters');
+      const distCharDest = path.resolve(__dirname, './dist/images/characters');
+      if (!fs.existsSync(charSrc)) return;
+
+      for (const sub of ['icons', 'full-body']) {
+        const fromDir = path.join(charSrc, sub);
+        const toDir = path.join(distCharDest, sub);
+        if (fs.existsSync(fromDir)) {
+          fs.mkdirSync(toDir, { recursive: true });
+          fs.cpSync(fromDir, toDir, { recursive: true, force: true });
+        }
+      }
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), aetheriaRootImagesPlugin()],
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),

@@ -52,6 +52,7 @@ import {
   ArrowUpDown
 } from 'lucide-react';
 import { AetheriaSelect } from './AetheriaSelect.jsx';
+import { CharacterIcon } from './CharacterVisual.jsx';
 
 // Continental Theme Palettes & Icons for the 7 Apex Leaders
 const CONTINENT_LEADER_THEMES = {
@@ -689,13 +690,14 @@ export function SupremesSection() {
                     </span>
                   </div>
 
-                  {/* Illustrated Sigil / Emblem Circle */}
+                  {/* Illustrated Sigil / Character Icon */}
                   <div className="relative z-10 flex items-center justify-center my-2">
-                    <div
-                      className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${theme.bgGradient} border border-white/20 flex items-center justify-center shadow-inner group-hover:scale-110 group-hover:shadow-[0_0_20px_rgba(245,158,11,0.3)] transition-all duration-300`}
-                    >
-                      <IconComponent className="w-7 h-7 text-white drop-shadow-md" />
-                    </div>
+                    <CharacterIcon
+                      character={leader}
+                      size="md"
+                      fallbackIcon={IconComponent}
+                      className={`group-hover:scale-110 group-hover:shadow-[0_0_20px_rgba(245,158,11,0.3)] transition-all duration-300`}
+                    />
                   </div>
 
                   {/* Leader Name & Epithet Title (No Truncation) */}
@@ -1200,14 +1202,21 @@ export function SupremesSection() {
                   </div>
 
                   <div className="relative z-10 my-auto py-1">
-                    <div className="mb-1.5">
-                      <span className={`text-[9px] font-mono font-bold px-1.5 py-0.5 rounded border ${statusMeta.badgeClass}`}>
-                        {statusMeta.label}
-                      </span>
+                    <div className="flex items-center gap-2.5 mb-2">
+                      <CharacterIcon
+                        character={leader}
+                        size="sm"
+                        isMasked={leader.isHiddenExistence && !unlockedHiddenIds[leader.id]}
+                      />
+                      <div className="min-w-0 flex-1">
+                        <span className={`inline-block text-[9px] font-mono font-bold px-1.5 py-0.5 rounded border mb-1 ${statusMeta.badgeClass}`}>
+                          {statusMeta.label}
+                        </span>
+                        <h4 className="font-serif font-black text-sm text-gray-100 group-hover:text-gold-300 transition-colors line-clamp-1">
+                          {leader.name}
+                        </h4>
+                      </div>
                     </div>
-                    <h4 className="font-serif font-black text-sm text-gray-100 group-hover:text-gold-300 transition-colors line-clamp-1">
-                      {leader.name}
-                    </h4>
                     <p className="text-[10.5px] font-mono text-emerald-400 line-clamp-1 mt-0.5 font-medium">
                       {kingdom ? kingdom.name : leader.governmentAffiliation}
                     </p>
@@ -1512,12 +1521,21 @@ export function SupremesSection() {
                       )}
                     </div>
 
-                    <h4 className="font-serif font-black text-lg text-white mb-1">
-                      {isDecrypted ? hidden.name : '████████████ (Undisclosed Being)'}
-                    </h4>
-                    <p className="text-xs font-mono mb-3" style={{ color: isDecrypted ? hiddenPower.badgeColor : '#C084FC' }}>
-                      {isDecrypted ? hidden.title : 'Non-Mortal Classified Entity (Lv 101–999)'}
-                    </p>
+                    <div className="flex items-center gap-3 mb-2">
+                      <CharacterIcon
+                        character={hidden}
+                        size="md"
+                        isMasked={!isDecrypted}
+                      />
+                      <div className="min-w-0">
+                        <h4 className="font-serif font-black text-lg text-white leading-tight">
+                          {isDecrypted ? hidden.name : '████████████ (Undisclosed Being)'}
+                        </h4>
+                        <p className="text-xs font-mono mt-0.5" style={{ color: isDecrypted ? hiddenPower.badgeColor : '#C084FC' }}>
+                          {isDecrypted ? hidden.title : 'Non-Mortal Classified Entity (Lv 101–999)'}
+                        </p>
+                      </div>
+                    </div>
 
                     <p className="text-xs text-gray-300 font-sans mb-4 leading-relaxed">
                       {isDecrypted ? hidden.biography : 'Entity existence detected by seismic and atmospheric rune sensors. Combat ability exceeds mortal index threshold.'}
@@ -1574,9 +1592,11 @@ export function SupremesSection() {
             </button>
 
             <div className="flex items-center gap-4 mb-6">
-              <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${activeModalLeader.avatarGradient} flex items-center justify-center font-serif text-2xl font-black text-white shadow-lg shrink-0 border border-white/20`}>
-                <Crown className="w-8 h-8 text-gold-300" />
-              </div>
+              <CharacterIcon
+                character={activeModalLeader}
+                size="lg"
+                fallbackIcon={Crown}
+              />
               <div>
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-xs font-mono text-emerald-400 uppercase font-bold">

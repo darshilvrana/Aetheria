@@ -28,6 +28,7 @@ import { CONTINENTS_DATA } from '../data/continents.js';
 import { RUNES_DATA, RUNE_BY_ID } from '../data/runes.js';
 import { WARS_DATA, ACTIVE_FRONTLINES_DATA, HISTORICAL_BATTLES_DATA, FUTURE_BATTLES_DATA } from '../data/wars.js';
 import { CHAPTERS_DATA } from '../data/chapters.js';
+import { CHARACTER_MEDIA_BY_ID } from '../data/characterMedia.js';
 import { ALL_52_KINGDOMS, CONTINENTS_MAP_DATA } from '../data/worldMapData.js';
 import { resolveCharacterRunes } from '../data/worldGraph.js';
 import { ARTIFACTS_DATA, ARTIFACT_TIERS, ARTIFACT_CATEGORIES } from '../data/artifacts.js';
@@ -610,6 +611,72 @@ export function runWorldDataValidation() {
     }
   }
 
+  // Validate character image manifest, categories, unique filenames & disk files
+  const repoRoot = path.resolve(__dirname, '../../..');
+  const charManifestPath = path.join(repoRoot, 'images', 'characters', 'character_manifest.json');
+  const charStatusPath = path.join(repoRoot, 'images', 'characters', 'generation_status.json');
+  let charMediaSummary = { manifestTotal: 0, iconsGenerated: 0, fullBodyGenerated: 0, completePairs: 0 };
+
+  if (!fs.existsSync(charManifestPath) || !fs.existsSync(charStatusPath)) {
+    errors.push('Missing images/characters/character_manifest.json or generation_status.json');
+  } else {
+    const manifest = JSON.parse(fs.readFileSync(charManifestPath, 'utf8'));
+    const statusJson = JSON.parse(fs.readFileSync(charStatusPath, 'utf8'));
+    const manifestMap = new Map();
+    const usedIconPaths = new Set();
+    const usedBodyPaths = new Set();
+
+    for (const item of manifest.characters || []) {
+      if (manifestMap.has(item.characterId)) {
+        errors.push(`Duplicate character manifest ID: ${item.characterId}`);
+      }
+      manifestMap.set(item.characterId, item);
+
+      if (usedIconPaths.has(item.images?.icon)) errors.push(`Duplicate icon path: ${item.images?.icon}`);
+      if (usedBodyPaths.has(item.images?.fullBody)) errors.push(`Duplicate full-body path: ${item.images?.fullBody}`);
+      usedIconPaths.add(item.images?.icon);
+      usedBodyPaths.add(item.images?.fullBody);
+
+      if (!item.images?.icon?.includes(`/icons/${item.category}/`)) {
+        errors.push(`Invalid icon folder for ${item.characterId}: ${item.images?.icon}`);
+      }
+      if (!item.images?.fullBody?.includes(`/full-body/${item.category}/`)) {
+        errors.push(`Invalid full-body folder for ${item.characterId}: ${item.images?.fullBody}`);
+      }
+      if (item.status?.iconGenerated && !fs.existsSync(path.join(repoRoot, item.images.icon))) {
+        errors.push(`Manifest marks iconGenerated=true but file missing: ${item.images.icon}`);
+      }
+      if (item.status?.fullBodyGenerated && !fs.existsSync(path.join(repoRoot, item.images.fullBody))) {
+        errors.push(`Manifest marks fullBodyGenerated=true but file missing: ${item.images.fullBody}`);
+      }
+    }
+
+    for (const l of LEADERS_DATA) {
+      if (!manifestMap.has(l.id)) {
+        errors.push(`Canonical character ${l.id} (${l.name}) missing from character_manifest.json`);
+      }
+    }
+
+    for (const [cid, mediaEntry] of Object.entries(CHARACTER_MEDIA_BY_ID)) {
+      if (!leaderIds.has(cid)) errors.push(`characterMedia.js references unknown leader ID ${cid}`);
+      if (mediaEntry.icon) {
+        const diskPath = path.join(repoRoot, mediaEntry.icon.replace(/^\/+/, ''));
+        if (!fs.existsSync(diskPath)) errors.push(`characterMedia icon missing on disk: ${mediaEntry.icon}`);
+      }
+      if (mediaEntry.portrait) {
+        const diskPath = path.join(repoRoot, mediaEntry.portrait.replace(/^\/+/, ''));
+        if (!fs.existsSync(diskPath)) errors.push(`characterMedia portrait missing on disk: ${mediaEntry.portrait}`);
+      }
+    }
+
+    charMediaSummary = {
+      manifestTotal: (manifest.characters || []).length,
+      iconsGenerated: statusJson.iconsGenerated || 0,
+      fullBodyGenerated: statusJson.fullBodyImagesGenerated || 0,
+      completePairs: statusJson.charactersWithBothImages || 0,
+    };
+  }
+
   return {
     valid: errors.length === 0,
     errors,
@@ -639,6 +706,7 @@ export function runWorldDataValidation() {
       artifactChapterLinksCount,
       chaptersCount: CHAPTERS_DATA.length,
       mapKingdomsSynced: ALL_52_KINGDOMS.length,
+      characterImageManifest: charMediaSummary,
     }
   };
 }

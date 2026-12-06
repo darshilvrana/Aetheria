@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { resolveCharacterDossier } from '../../data/worldGraph.js';
 import { useAudioContext } from '../../context/AudioContext.jsx';
+import { CharacterIcon } from './CharacterVisual.jsx';
 import { User, ExternalLink } from 'lucide-react';
 
 const FEATURED_PROTAGONIST_CONFIG = [
@@ -86,8 +87,13 @@ export function CharactersSection() {
                       Lv {char.powerLevel}
                     </span>
                   </div>
-                  <h3 className="font-serif font-extrabold text-xl text-white mt-3">{char.name}</h3>
-                  <p className="text-xs font-mono text-emerald-400 line-clamp-1">{char.title}</p>
+                  <div className="flex items-center gap-3 mt-3">
+                    <CharacterIcon character={{ id: char.id, name: char.name, avatarGradient: char.gradient }} size="sm" />
+                    <div className="min-w-0">
+                      <h3 className="font-serif font-extrabold text-xl text-white truncate">{char.name}</h3>
+                      <p className="text-xs font-mono text-emerald-400 line-clamp-1">{char.title}</p>
+                    </div>
+                  </div>
                 </div>
               </button>
             );

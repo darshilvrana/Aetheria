@@ -14,6 +14,7 @@ import { useAudioContext } from '../context/AudioContext.jsx';
 import { useAuth } from '../context/AuthContext.jsx';
 import { apiClient } from '../services/api.js';
 import { AetheriaSelect } from '../components/ui/AetheriaSelect.jsx';
+import { CharacterIcon } from '../components/ui/CharacterVisual.jsx';
 import {
   BookOpen,
   Clock,
@@ -175,7 +176,13 @@ export function ChaptersPage() {
                 Latest Published Level: Lv {NOVEL_CONTINUITY_LEDGER.currentProtagonistLevel} (Trained Mortal)
               </span>
             </div>
-            <h2 className="font-serif text-2xl font-extrabold text-white">{bible.protagonist.name}</h2>
+            <div className="flex items-center gap-4">
+              <CharacterIcon
+                character={{ id: bible.protagonist.entityId, name: bible.protagonist.name }}
+                size="md"
+              />
+              <h2 className="font-serif text-2xl font-extrabold text-white">{bible.protagonist.name}</h2>
+            </div>
             <p className="text-xs text-gray-300 font-sans leading-relaxed">
               {bible.protagonist.priorStatus}. Possesses <strong>full original cosmic knowledge</strong> and an{' '}
               <strong>immortal spiritual Source</strong>, trapped inside a vulnerable Level 1 human body with sealed authorities.

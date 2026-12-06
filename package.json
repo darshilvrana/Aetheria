@@ -13,6 +13,7 @@
     "db:migrate": "npm --prefix database run migrate",
     "db:seed": "npm --prefix database run seed",
     "validate": "node frontend/src/utils/validateWorldData.js",
+    "build:manifest": "node scripts/buildCharacterManifest.mjs",
     "test:backend": "npm --prefix backend test",
     "test": "node frontend/src/utils/validateWorldData.js && npm --prefix backend test"
   }

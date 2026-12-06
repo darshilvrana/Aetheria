@@ -11,6 +11,7 @@ import { getKingdomLegendaryRoster, getGlobalLeaderRankMap } from '../data/legen
 import { resolveKingdomDossier } from '../data/worldGraph.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
 import { SaveToLibraryButton } from '../components/ui/SaveToLibraryButton.jsx';
+import { CharacterIcon } from '../components/ui/CharacterVisual.jsx';
 import { 
   Crown, 
   Shield, 
@@ -300,6 +301,7 @@ export function KingdomDetailsPage() {
                           {slot.isEstablished ? (
                             <div className="space-y-1">
                               <div className="flex flex-wrap items-center gap-2">
+                                <CharacterIcon character={slot.entity} size="xs" />
                                 <Link
                                   to={`/supremes/${slot.entityId}`}
                                   onMouseEnter={playHover}
@@ -599,9 +601,7 @@ export function KingdomDetailsPage() {
                 </div>
 
                 <div className="flex items-center gap-4">
-                  <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${ruler.avatarGradient} flex items-center justify-center font-serif font-black text-xl text-white shadow-lg shrink-0`}>
-                    {ruler.name.charAt(0)}
-                  </div>
+                  <CharacterIcon character={ruler} size="md" />
                   <div>
                     <h3 className="font-serif font-extrabold text-lg text-white">
                       {ruler.name}

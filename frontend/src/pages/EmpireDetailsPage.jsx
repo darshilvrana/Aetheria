@@ -10,6 +10,7 @@ import { getPowerClassification, getExistenceStatusMeta } from '../data/powerSys
 import { getGlobalLeaderRankMap } from '../data/legendaryRosters.js';
 import { resolveEmpireDossier } from '../data/worldGraph.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
+import { CharacterIcon } from '../components/ui/CharacterVisual.jsx';
 import { 
   Building2, 
   Crown, 
@@ -269,9 +270,7 @@ export function EmpireDetailsPage() {
                 </div>
 
                 <div className="flex items-center gap-4">
-                  <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${emperor.avatarGradient} flex items-center justify-center font-serif font-black text-2xl text-white shadow-xl shrink-0`}>
-                    {emperor.name.charAt(0)}
-                  </div>
+                  <CharacterIcon character={emperor} size="lg" />
                   <div>
                     <h3 className="font-serif font-extrabold text-xl text-white">
                       {emperor.name}

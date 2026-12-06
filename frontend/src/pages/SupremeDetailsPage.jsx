@@ -10,6 +10,7 @@ import { getGlobalLeaderRankMap, CANONICAL_EXCEPTIONS_BY_LEADER_ID, getKingdomLe
 import { resolveCharacterDossier } from '../data/worldGraph.js';
 import { useAudioContext } from '../context/AudioContext.jsx';
 import { SaveToLibraryButton } from '../components/ui/SaveToLibraryButton.jsx';
+import { CharacterPortrait } from '../components/ui/CharacterVisual.jsx';
 import { 
   Shield, 
   Swords, 
@@ -181,10 +182,11 @@ export function SupremeDetailsPage() {
         <div className="p-8 md:p-12 rounded-3xl bg-void-900 border border-gray-800 relative overflow-hidden mb-12 shadow-2xl">
           <div className="absolute top-0 right-0 w-96 h-96 bg-gold-500/5 rounded-full blur-3xl pointer-events-none" />
 
-          <div className="relative z-10 flex flex-col md:flex-row md:items-center gap-8">
-            <div className={`w-28 h-28 md:w-36 md:h-36 rounded-3xl bg-gradient-to-br ${leader.avatarGradient} flex items-center justify-center font-serif font-black text-4xl md:text-5xl text-white shadow-2xl shrink-0 border border-white/20`}>
-              {leader.isHiddenExistence && !isDecrypted ? '?' : leader.name.charAt(0)}
-            </div>
+          <div className="relative z-10 flex flex-col md:flex-row md:items-start gap-8">
+            <CharacterPortrait
+              character={leader}
+              isMasked={leader.isHiddenExistence && !isDecrypted}
+            />
 
             <div className="space-y-3 flex-1">
               <div className="flex flex-wrap items-center gap-2 text-xs font-mono">
