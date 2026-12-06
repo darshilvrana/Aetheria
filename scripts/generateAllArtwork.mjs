@@ -181,7 +181,9 @@ async function generateOne(ai, model, job) {
       return { ok: true, outRel, bytes: buf.length };
     } catch (err) {
       const msg = String(err?.message || err);
-      const isRetryable = /429|RESOURCE_EXHAUSTED|500|502|503|504|ETIMEDOUT|ECONNRESET/i.test(msg);
+      const isHardZeroLimit = /limit:\s*0\b/i.test(msg);
+      const isRetryable =
+        !isHardZeroLimit && /429|RESOURCE_EXHAUSTED|500|502|503|504|ETIMEDOUT|ECONNRESET/i.test(msg);
       if (!isRetryable || attempt >= 5) {
         return { ok: false, error: msg };
       }
