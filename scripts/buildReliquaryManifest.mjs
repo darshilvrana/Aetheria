@@ -75,7 +75,7 @@ export function resolveReliquaryFolder(artifact) {
   if (
     artifact.typeCategory === 'Sacred Relics' ||
     artifact.typeCategory === 'Soul and Spiritual Artifacts' ||
-    /\b(cathedral|sanctum|saint-key|reliquary key|chalice|censer|halo|monstrance)\b/i.test(nameAndClass)
+    /\b(cathedral|sanctum|saint-key|reliquary key|chalice|censer|monstrance)\b/i.test(nameAndClass)
   ) {
     return 'cathedral-relics';
   }

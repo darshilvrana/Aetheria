@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:09:51.313Z",
+  "generatedAt": "2026-12-06T13:49:17.285Z",
   "generationProvider": "Antigravity image-generator subagent",
   "generationQuotaNote": "Blocked by HTTP 429 RESOURCE_EXHAUSTED (~2h57m quota cooldown verified at 2026-12-06T10:08Z); slots, prompts, and website integration ready for batch rendering upon quota reset.",
   "totalArtifactsDiscovered": 535,
@@ -11,12 +11,12 @@
   "websiteIntegrationStatus": "connected",
   "folderBreakdown": {
     "weapons/swords": {
-      "total": 43,
+      "total": 44,
       "primaryGenerated": 0,
       "thumbGenerated": 0
     },
     "weapons/daggers": {
-      "total": 27,
+      "total": 28,
       "primaryGenerated": 0,
       "thumbGenerated": 0
     },
@@ -41,27 +41,27 @@
       "thumbGenerated": 0
     },
     "weapons/shields": {
-      "total": 42,
+      "total": 43,
       "primaryGenerated": 0,
       "thumbGenerated": 0
     },
     "weapons/other": {
-      "total": 123,
+      "total": 125,
       "primaryGenerated": 0,
       "thumbGenerated": 0
     },
     "royal-regalia": {
-      "total": 32,
+      "total": 33,
       "primaryGenerated": 0,
       "thumbGenerated": 0
     },
     "cathedral-relics": {
-      "total": 35,
+      "total": 28,
       "primaryGenerated": 0,
       "thumbGenerated": 0
     },
     "runepunk-instruments": {
-      "total": 21,
+      "total": 22,
       "primaryGenerated": 0,
       "thumbGenerated": 0
     },
