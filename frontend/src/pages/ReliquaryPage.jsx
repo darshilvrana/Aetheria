@@ -70,7 +70,7 @@ export function ReliquaryPage() {
   const [apiTierCounts, setApiTierCounts] = useState(null);
 
   useEffect(() => {
-    document.title = 'The Grand Reliquary — Weapons & Artifacts | Aetheria';
+    document.title = 'Weapons & Artifacts — The Grand Reliquary | Aetheria';
   }, []);
 
   // Optional live PostgreSQL query with instant local fallback
@@ -236,10 +236,10 @@ export function ReliquaryPage() {
         {/* Header */}
         <div className="text-center max-w-4xl mx-auto space-y-4">
           <span className="text-xs font-mono text-gold-400 uppercase tracking-[0.28em] block">
-            CANONICAL ARMORY • TIERS I–VIII • 0–999 SCALING &amp; LEVEL 1000 HORIZON
+            THE GRAND RELIQUARY ARCHIVE • TIERS I–VIII • 0–999 SCALING
           </span>
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-tight">
-            THE GRAND RELIQUARY
+            WEAPONS &amp; ARTIFACTS
           </h1>
           <p className="text-sm md:text-base text-gray-300 font-sans leading-relaxed">
             Authoritative archive of Aetheria’s weapons, royal regalia, cathedral keys, runepunk instruments,

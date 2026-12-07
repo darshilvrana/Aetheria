@@ -45,9 +45,9 @@ export function ArtifactDetailsPage() {
 
   useEffect(() => {
     if (artifact) {
-      document.title = `${artifact.name} | Grand Reliquary — Aetheria`;
+      document.title = `${artifact.name} | Weapons & Artifacts — Aetheria`;
     } else {
-      document.title = 'Artifact Not Found | Grand Reliquary';
+      document.title = 'Artifact Not Found | Weapons & Artifacts';
     }
   }, [artifact]);
 
@@ -56,13 +56,13 @@ export function ArtifactDetailsPage() {
       <main className="min-h-screen bg-void-950 text-white pt-32 pb-20 px-4 text-center">
         <div className="max-w-md mx-auto p-8 rounded-2xl bg-void-900 border border-gray-800 space-y-4">
           <Sword className="w-12 h-12 text-gold-400 mx-auto" />
-          <h1 className="font-serif text-2xl font-bold">Artifact Record Not Found</h1>
-          <p className="text-xs text-gray-400">No item matching "{id}" exists in the Grand Reliquary.</p>
+          <h1 className="font-serif text-2xl font-bold">Weapon / Artifact Record Not Found</h1>
+          <p className="text-xs text-gray-400">No item matching "{id}" exists in the Weapons &amp; Artifacts archive.</p>
           <Link
             to="/reliquary"
             className="inline-block px-6 py-2.5 rounded-full bg-gold-500 text-void-950 font-serif font-bold text-xs uppercase"
           >
-            Return to Grand Reliquary
+            Return to Weapons &amp; Artifacts
           </Link>
         </div>
       </main>
@@ -89,7 +89,7 @@ export function ArtifactDetailsPage() {
           onClick={playClick}
           className="inline-flex items-center gap-2 text-xs font-mono text-gray-400 hover:text-gold-400 transition-colors"
         >
-          <ArrowLeft className="w-4 h-4" /> Back to The Grand Reliquary
+          <ArrowLeft className="w-4 h-4" /> Back to Weapons &amp; Artifacts
         </Link>
 
         {/* Hero Artifact Header Card */}
@@ -428,7 +428,7 @@ export function ArtifactDetailsPage() {
 
             {relatedArtifacts.length > 0 && (
               <div className="p-5 rounded-2xl bg-void-900 border border-gray-800 space-y-3 text-xs">
-                <h3 className="font-serif font-bold text-base text-white">Related Reliquary Entries</h3>
+                <h3 className="font-serif font-bold text-base text-white">Related Weapons &amp; Artifacts</h3>
                 <div className="space-y-2">
                   {relatedArtifacts.map((other) => (
                     <Link

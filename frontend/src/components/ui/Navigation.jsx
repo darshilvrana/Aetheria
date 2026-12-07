@@ -34,44 +34,50 @@ import { UserAvatar } from './UserAvatar.jsx';
 
 const NAV_GROUPS = [
   {
-    id: 'realms',
-    label: 'Realms',
-    drawerTitle: 'Realms & Atlas',
+    id: 'world',
+    label: 'World',
+    drawerTitle: 'World & Conflicts',
     items: [
-      { name: 'World', href: '/world', icon: Globe, desc: '7 Continents & 3D Map' },
-      { name: 'Kingdoms', href: '/kingdoms', icon: Crown, desc: '52 Sovereign Realms' },
+      { name: 'World Map', href: '/world', icon: Globe, desc: '7 Continents & 3D Globe' },
+      { name: 'Kingdoms', href: '/kingdoms', icon: Crown, desc: '52 Sovereign Kingdoms' },
       { name: 'Empires', href: '/empires', icon: Building2, desc: '7 Imperial Hegemonies' },
+      { name: 'Wars', href: '/wars', icon: Swords, desc: 'Active & Historical Wars' },
     ],
   },
   {
     id: 'lore',
     label: 'Lore',
-    drawerTitle: 'Lore & Supremacy',
+    drawerTitle: 'History, Magic & Novel',
     items: [
-      { name: 'Timeline', href: '/timeline', icon: Flame, desc: '4 Eras of History' },
-      { name: 'Runes', href: '/runes', icon: Shield, desc: 'Elemental Magic Matrix' },
-      { name: 'Reliquary', href: '/reliquary', icon: Crown, desc: '535+ Weapons & Relics' },
-      { name: 'Supremes', href: '/supremes', icon: Users, desc: 'Apex Leaders & Tiers' },
-    ],
-  },
-  {
-    id: 'chronicles',
-    label: 'Chronicles',
-    drawerTitle: 'War & Chronicle',
-    items: [
-      { name: 'Wars', href: '/wars', icon: Swords, desc: 'Continental Frontlines' },
-      { name: 'Progression', href: '/progression', icon: Award, desc: '16-Rank Ascension' },
-      { name: 'Chapters', href: '/chapters', icon: BookOpen, desc: 'Webnovel Library' },
+      { name: 'Timeline', href: '/timeline', icon: Flame, desc: '4 Historical Eras' },
+      { name: 'Runes', href: '/runes', icon: Shield, desc: '6 Elemental Magic Runes' },
+      { name: 'Power Ranks', href: '/progression', icon: Award, desc: '0–999 Ascension Ladder' },
     ],
   },
 ];
 
-// Compact laptop/tablet-landscape (lg through xl) structure using grouped dropdowns to prevent crowding
-const COMPACT_NAV_ITEMS = [
-  { type: 'group', group: NAV_GROUPS[0] }, // Realms
-  { type: 'group', group: NAV_GROUPS[1] }, // Lore (includes Timeline, Runes, Reliquary, Supremes)
-  { type: 'link', item: NAV_GROUPS[1].items[2] }, // Direct Reliquary quick access
-  { type: 'group', group: NAV_GROUPS[2] }, // Chronicles (Wars, Progression, Chapters)
+const DIRECT_LINKS = {
+  characters: { name: 'Characters', href: '/supremes', icon: Users, desc: '137 Leaders, Saints & Gods' },
+  weapons: { name: 'Weapons & Artifacts', href: '/reliquary', icon: Swords, desc: '535+ Weapons & Relics' },
+  chapters: { name: 'Chapters', href: '/chapters', icon: BookOpen, desc: '110 Novel Chapters' },
+};
+
+const DESKTOP_NAV_ITEMS = [
+  { type: 'group', group: NAV_GROUPS[0] }, // World
+  { type: 'link', item: DIRECT_LINKS.characters }, // Characters
+  { type: 'link', item: DIRECT_LINKS.weapons }, // Weapons & Artifacts
+  { type: 'group', group: NAV_GROUPS[1] }, // Lore
+  { type: 'link', item: DIRECT_LINKS.chapters }, // Chapters
+];
+
+const MOBILE_NAV_SECTIONS = [
+  NAV_GROUPS[0],
+  {
+    id: 'roster-arsenal',
+    drawerTitle: 'Characters, Weapons & Novel',
+    items: [DIRECT_LINKS.characters, DIRECT_LINKS.weapons, DIRECT_LINKS.chapters],
+  },
+  NAV_GROUPS[1],
 ];
 
 export function Navigation() {
@@ -162,88 +168,41 @@ export function Navigation() {
           </div>
         </Link>
 
-        {/* Center (Wide Desktop 2xl+): All 10 links in 3 clean editorial clusters */}
+        {/* Center: Clean 5-item Navigation across all desktop widths */}
         <nav
           aria-label="Primary Navigation"
-          className="hidden 2xl:flex items-center justify-center flex-1 min-w-0 px-2"
+          className="hidden lg:flex items-center justify-center gap-1 xl:gap-2 flex-1 min-w-0 px-3"
         >
-          <div className="flex items-center">
-            {NAV_GROUPS.map((group, groupIdx) => (
-              <React.Fragment key={group.id}>
-                {groupIdx > 0 && (
-                  <span
-                    aria-hidden="true"
-                    className="h-3.5 w-px bg-gradient-to-b from-transparent via-gold-500/30 to-transparent mx-2 flex-shrink-0"
-                  />
-                )}
-                <div className="flex items-center gap-0.5">
-                  {group.items.map((link) => {
-                    const active = isLinkActive(link.href);
-                    return (
-                      <Link
-                        key={link.name}
-                        to={link.href}
-                        onMouseEnter={playHover}
-                        onClick={playClick}
-                        aria-current={active ? 'page' : undefined}
-                        className={`group relative px-2.5 py-2 rounded-md font-serif font-semibold text-[11px] uppercase tracking-[0.09em] whitespace-nowrap transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400/70 ${
-                          active
-                            ? 'nav-link-active text-gold-400 bg-gold-500/[0.08]'
-                            : 'nav-link-inactive text-slate-300/90 hover:text-gold-400 hover:bg-gold-500/[0.05]'
-                        }`}
-                      >
-                        <span className="relative z-10">{link.name}</span>
-
-                        {/* Hover subtle underline for inactive items */}
-                        {!active && (
-                          <span
-                            aria-hidden="true"
-                            className="absolute bottom-1 left-2.5 right-2.5 h-[1px] bg-gradient-to-r from-transparent via-gold-400/60 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-center"
-                          />
-                        )}
-
-                        {/* Active refined gold highlight bar */}
-                        {active && (
-                          <motion.span
-                            layoutId="desktop-nav-active-bar"
-                            transition={{ type: 'spring', stiffness: 380, damping: 32 }}
-                            className="nav-active-bar absolute bottom-0.5 left-2 right-2 h-[2px] rounded-full bg-gradient-to-r from-transparent via-gold-400 to-transparent shadow-[0_0_10px_rgba(245,158,11,0.85)]"
-                          />
-                        )}
-                      </Link>
-                    );
-                  })}
-                </div>
-              </React.Fragment>
-            ))}
-          </div>
-        </nav>
-
-        {/* Center (Laptop & Tablet Landscape lg through xl): Grouped dropdowns */}
-        <nav
-          aria-label="Primary Navigation"
-          className="hidden lg:flex 2xl:hidden items-center justify-center gap-1.5 flex-1 min-w-0 px-2"
-        >
-          {COMPACT_NAV_ITEMS.map((entry) => {
+          {DESKTOP_NAV_ITEMS.map((entry) => {
             if (entry.type === 'link') {
               const link = entry.item;
               const active = isLinkActive(link.href);
               return (
                 <Link
-                  key={link.name}
+                  key={link.href}
                   to={link.href}
                   onMouseEnter={playHover}
                   onClick={playClick}
                   aria-current={active ? 'page' : undefined}
-                  className={`relative px-3 py-2 rounded-md font-serif font-semibold text-[11.5px] uppercase tracking-[0.11em] whitespace-nowrap transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400/70 ${
+                  className={`group relative px-3.5 py-2 rounded-lg font-serif font-semibold text-[11.5px] uppercase tracking-[0.11em] whitespace-nowrap transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400/70 ${
                     active
-                      ? 'nav-link-active text-gold-400 bg-gold-500/[0.08]'
+                      ? 'nav-link-active text-gold-400 bg-gold-500/[0.09]'
                       : 'nav-link-inactive text-slate-300/90 hover:text-gold-400 hover:bg-gold-500/[0.05]'
                   }`}
                 >
-                  {link.name}
+                  <span className="relative z-10">{link.name}</span>
+                  {!active && (
+                    <span
+                      aria-hidden="true"
+                      className="absolute bottom-1 left-3 right-3 h-[1px] bg-gradient-to-r from-transparent via-gold-400/60 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-center"
+                    />
+                  )}
                   {active && (
-                    <span className="nav-active-bar absolute bottom-0.5 left-2.5 right-2.5 h-[2px] rounded-full bg-gradient-to-r from-transparent via-gold-400 to-transparent shadow-[0_0_10px_rgba(245,158,11,0.85)]" />
+                    <motion.span
+                      layoutId="desktop-nav-active-bar"
+                      transition={{ type: 'spring', stiffness: 380, damping: 32 }}
+                      className="nav-active-bar absolute bottom-0.5 left-2.5 right-2.5 h-[2px] rounded-full bg-gradient-to-r from-transparent via-gold-400 to-transparent shadow-[0_0_10px_rgba(245,158,11,0.85)]"
+                    />
                   )}
                 </Link>
               );
@@ -269,9 +228,9 @@ export function Navigation() {
                   }}
                   aria-expanded={isOpen}
                   aria-haspopup="menu"
-                  className={`relative flex items-center gap-1.5 px-3 py-2 rounded-md font-serif font-semibold text-[11.5px] uppercase tracking-[0.11em] whitespace-nowrap transition-colors duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400/70 ${
+                  className={`relative flex items-center gap-1.5 px-3.5 py-2 rounded-lg font-serif font-semibold text-[11.5px] uppercase tracking-[0.11em] whitespace-nowrap transition-colors duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400/70 ${
                     active || isOpen
-                      ? 'nav-link-active text-gold-400 bg-gold-500/[0.08]'
+                      ? 'nav-link-active text-gold-400 bg-gold-500/[0.09]'
                       : 'nav-link-inactive text-slate-300/90 hover:text-gold-400 hover:bg-gold-500/[0.05]'
                   }`}
                 >
@@ -282,7 +241,11 @@ export function Navigation() {
                     }`}
                   />
                   {active && (
-                    <span className="nav-active-bar absolute bottom-0.5 left-2.5 right-2.5 h-[2px] rounded-full bg-gradient-to-r from-transparent via-gold-400 to-transparent shadow-[0_0_10px_rgba(245,158,11,0.85)]" />
+                    <motion.span
+                      layoutId="desktop-nav-active-bar"
+                      transition={{ type: 'spring', stiffness: 380, damping: 32 }}
+                      className="nav-active-bar absolute bottom-0.5 left-2.5 right-2.5 h-[2px] rounded-full bg-gradient-to-r from-transparent via-gold-400 to-transparent shadow-[0_0_10px_rgba(245,158,11,0.85)]"
+                    />
                   )}
                 </button>
 
@@ -535,7 +498,7 @@ export function Navigation() {
             className="hidden sm:inline-flex items-center gap-2 px-3.5 lg:px-4 py-2 rounded-lg bg-gradient-to-r from-amber-500 via-gold-500 to-amber-400 text-void-950 font-serif font-bold text-[11px] uppercase tracking-[0.12em] border border-gold-400/80 shadow-[inset_0_1px_0_rgba(255,255,255,0.35),0_0_16px_rgba(245,158,11,0.25)] hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.5),0_0_24px_rgba(245,158,11,0.5)] hover:-translate-y-[1px] active:translate-y-0 transition-all duration-200 whitespace-nowrap flex-shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400"
           >
             <BookOpen className="w-3.5 h-3.5 flex-shrink-0" />
-            <span>Read Prologue</span>
+            <span>Start Reading</span>
           </Link>
 
           {/* Mobile & Portrait Tablet Menu Toggle */}
@@ -576,7 +539,7 @@ export function Navigation() {
           >
             <div className="max-h-[calc(100vh-4.25rem)] overflow-y-auto px-4 sm:px-6 py-5 max-w-4xl mx-auto">
               <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-                {NAV_GROUPS.map((group) => (
+                {MOBILE_NAV_SECTIONS.map((group) => (
                   <div key={group.id} className="space-y-2">
                     <div className="flex items-center gap-2 px-1">
                       <span className="w-1.5 h-1.5 rounded-full bg-emerald-400/80 shadow-[0_0_6px_rgba(0,255,157,0.6)]" />
@@ -702,7 +665,7 @@ export function Navigation() {
                   className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-gradient-to-r from-amber-500 via-gold-500 to-amber-400 text-void-950 font-serif font-bold text-xs tracking-[0.14em] uppercase shadow-[0_0_20px_rgba(245,158,11,0.3)] border border-gold-400/80"
                 >
                   <BookOpen className="w-4 h-4" />
-                  <span>Read Prologue</span>
+                  <span>Start Reading</span>
                 </Link>
               </div>
             </div>

@@ -66,7 +66,7 @@ export function Footer() {
             <li><Link to="/empires" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">7 Imperial Hegemonies</Link></li>
             <li><Link to="/timeline" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">4 Eras Timeline</Link></li>
             <li><Link to="/runes" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">Rune Matrix System</Link></li>
-            <li><Link to="/reliquary" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">The Grand Reliquary</Link></li>
+            <li><Link to="/reliquary" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">Weapons &amp; Artifacts</Link></li>
             <li><Link to="/supremes" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">World Leaders & Powers</Link></li>
             <li><Link to="/wars" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">Continental War Map</Link></li>
             <li><Link to="/progression" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">16 Player Ranks</Link></li>

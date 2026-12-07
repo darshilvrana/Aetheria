@@ -116,7 +116,7 @@ const PORTALS = [
     badgeColor: 'bg-sky-500/20 text-sky-300',
   },
   {
-    title: 'The Grand Reliquary',
+    title: 'Weapons & Artifacts',
     subtitle: '535+ Canonical Weapons & Artifacts from Mortal Steel to Primordial Relics',
     href: '/reliquary',
     icon: Swords,
