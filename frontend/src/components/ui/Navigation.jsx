@@ -26,6 +26,7 @@ import {
   Award,
   Crown,
   Building2,
+  Compass,
 } from 'lucide-react';
 import { useAudioContext } from '../../context/AudioContext.jsx';
 import { useTheme } from '../../context/ThemeContext.jsx';
@@ -52,6 +53,7 @@ const NAV_GROUPS = [
       { name: 'Timeline', href: '/timeline', icon: Flame, desc: '4 Historical Eras' },
       { name: 'Runes', href: '/runes', icon: Shield, desc: '6 Elemental Magic Runes' },
       { name: 'Power Ranks', href: '/progression', icon: Award, desc: '0–999 Ascension Ladder' },
+      { name: 'Interactive README', href: '/readme', icon: Compass, desc: '3D Guide & Architecture' },
     ],
   },
 ];

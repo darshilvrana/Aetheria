@@ -31,6 +31,7 @@ const AdminChaptersPage = lazyPage(() => import('./pages/AdminChaptersPage.jsx')
 const ProgressionPage = lazyPage(() => import('./pages/ProgressionPage.jsx'), 'ProgressionPage');
 const AuthPage = lazyPage(() => import('./pages/AuthPage.jsx'), 'AuthPage');
 const DashboardPage = lazyPage(() => import('./pages/DashboardPage.jsx'), 'DashboardPage');
+const ReadmePage = lazyPage(() => import('./pages/ReadmePage.jsx'), 'ReadmePage');
 const NotFoundPage = lazyPage(() => import('./pages/NotFoundPage.jsx'), 'NotFoundPage');
 
 function RouteFallback() {
@@ -73,6 +74,8 @@ export default function App() {
                       <Route path="chapters/:id" element={<ChapterReaderPage />} />
                       <Route path="admin" element={<AdminChaptersPage />} />
                       <Route path="progression" element={<ProgressionPage />} />
+                      <Route path="readme" element={<ReadmePage />} />
+                      <Route path="docs" element={<ReadmePage />} />
                       <Route path="auth" element={<AuthPage />} />
                       <Route path="login" element={<AuthPage defaultMode="login" />} />
                       <Route path="register" element={<AuthPage defaultMode="register" />} />

@@ -71,6 +71,7 @@ export function Footer() {
             <li><Link to="/wars" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">Continental War Map</Link></li>
             <li><Link to="/progression" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">16 Player Ranks</Link></li>
             <li><Link to="/chapters" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">Chapters Library</Link></li>
+            <li><Link to="/readme" onMouseEnter={playHover} className="hover:text-gold-400 transition-colors">Interactive 3D README</Link></li>
           </ul>
         </div>
 
